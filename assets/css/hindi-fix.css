@@ -1,0 +1,27 @@
+/* ManthanBites: Hindi (Devanagari) display fix
+   Isse hindi text ke akshar tootte nahi aur matra (ि ी ु ू) kat'te nahi */
+html:lang(hi) body{
+  font-family:"Noto Sans Devanagari","DM Sans",system-ui,sans-serif;
+  line-height:1.8;
+}
+html:lang(hi) *{letter-spacing:0 !important;}
+html:lang(hi) h1,
+html:lang(hi) h2,
+html:lang(hi) h3{line-height:1.35;}
+html:lang(hi) .hero h1{
+  font-size:clamp(2.6rem,5vw,4.4rem);
+  line-height:1.25;
+}
+html:lang(hi) .hero h1 em,
+html:lang(hi) .feature-copy h2 em,
+html:lang(hi) .community-card h2 em{
+  font-family:inherit;
+  font-weight:700;
+}
+html:lang(hi) .eyebrow,
+html:lang(hi) .topic-number,
+html:lang(hi) .article-meta,
+html:lang(hi) .art-label{
+  text-transform:none;
+  font-weight:700;
+}
