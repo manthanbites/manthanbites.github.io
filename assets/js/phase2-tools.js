@@ -121,7 +121,7 @@
         kg < 20 || kg > 250
       ) {
         alert(
-          'Height 100–230 cm aur weight 20–250 kg ke beech enter karein.'
+          'ऊँचाई 100–230 सेमी और वज़न 20–250 किलो के बीच डालें।'
         );
         return;
       }
@@ -132,21 +132,21 @@
       let message;
 
       if (bmi < 18.5) {
-        category = 'Underweight range';
+        category = 'कम वज़न की सीमा';
         message =
-          'Apne nutrition aur weight history par dhyan dein. Zaroorat par healthcare professional se salah lein.';
+          'अपने पोषण और वज़न के इतिहास पर ध्यान दें। ज़रूरत हो तो किसी हेल्थकेयर प्रोफ़ेशनल से सलाह लें।';
       } else if (bmi < 23) {
-        category = 'Healthy BMI range';
+        category = 'सामान्य BMI सीमा';
         message =
-          'Aapka BMI Asian Indian reference range mein hai. Balanced diet aur healthy lifestyle maintain karein.';
+          'आपका BMI Asian-Indian मानक की सामान्य सीमा में है। संतुलित खानपान और सेहतमंद जीवनशैली बनाए रखें।';
       } else if (bmi < 25) {
-        category = 'Increased risk range';
+        category = 'बढ़े हुए जोखिम की सीमा';
         message =
-          'Sustainable eating habits aur regular physical activity par dhyan dein.';
+          'टिकाऊ खानपान की आदतों और नियमित शारीरिक गतिविधि पर ध्यान दें।';
       } else {
-        category = 'Higher BMI range';
+        category = 'ज़्यादा BMI की सीमा';
         message =
-          'Personal health assessment ke liye doctor ya registered dietitian se salah lein.';
+          'व्यक्तिगत सेहत के आकलन के लिए डॉक्टर या रजिस्टर्ड डायटीशियन से सलाह लें।';
       }
 
       const heightM = cm / 100;
@@ -154,21 +154,21 @@
       const minWeight = 18.5 * heightM * heightM;
       const maxWeight = 22.9 * heightM * heightM;
 
-      const heading = createElement('h2', 'Your BMI Result');
+      const heading = createElement('h2', 'आपका BMI नतीजा');
       const score = createElement('div', bmi.toFixed(1), 'big');
       const categoryEl = createElement('h3', category);
       const guidance = createElement('p', message);
 
       const range = createElement(
         'p',
-        'Estimated healthy BMI weight range: ' +
+        'अनुमानित सामान्य वज़न सीमा: ' +
         minWeight.toFixed(1) + '–' +
-        maxWeight.toFixed(1) + ' kg'
+        maxWeight.toFixed(1) + ' किलो'
       );
 
       const note = createElement(
         'p',
-        'BMI is a screening indicator, not a medical diagnosis.',
+        'BMI एक Screening संकेतक है, मेडिकल निदान नहीं।',
         'note'
       );
 
@@ -183,9 +183,9 @@
 
       lastResult =
         'BMI: ' + bmi.toFixed(1) +
-        ' | Category: ' + category +
-        ' | Height: ' + cm + ' cm' +
-        ' | Weight: ' + kg + ' kg';
+        ' | श्रेणी: ' + category +
+        ' | ऊँचाई: ' + cm + ' सेमी' +
+        ' | वज़न: ' + kg + ' किलो';
 
       output.hidden = false;
       output.classList.remove('hide');
@@ -222,14 +222,14 @@
     if (share) {
       share.addEventListener('click', () => {
         if (!lastResult) {
-          alert('Pehle BMI calculate karein.');
+          alert('पहले BMI की गणना करें।');
           return;
         }
 
         shareText(
-          'My ManthanBites BMI Result\n' +
+          'मेरा ManthanBites BMI नतीजा\n' +
           lastResult +
-          '\nBMI is a screening indicator, not a diagnosis.'
+          '\nBMI एक Screening संकेतक है, निदान नहीं।'
         );
       });
     }
@@ -240,16 +240,16 @@
     if (parent && !reset && !share) {
       const actions = createElement('div', '', 'tool-actions');
 
-      addButton(actions, 'Reset', () => {
+      addButton(actions, 'रीसेट', () => {
         height.value = '';
         weight.value = '';
         output.hidden = true;
         lastResult = '';
       }, 'alt');
 
-      addButton(actions, 'Share Result', () => {
+      addButton(actions, 'नतीजा शेयर करें', () => {
         if (lastResult) shareText(lastResult);
-        else alert('Pehle BMI calculate karein.');
+        else alert('पहले BMI की गणना करें।');
       });
 
       output.insertAdjacentElement('afterend', actions);
@@ -359,7 +359,7 @@
 
       const actions = createElement('div', '', 'tool-actions');
 
-      addButton(actions, 'Share Result', () => {
+      addButton(actions, 'नतीजा शेयर करें', () => {
         shareText(
           'My Mindful Eating Quiz Score: ' +
           score + '/20\n' + title +
