@@ -36,7 +36,7 @@
       return true;
     } catch (error) {
       console.error('ManthanBites: Could not save', key, error);
-      alert('Data save nahi ho paaya. Browser storage check karein.');
+      alert('डेटा सेव नहीं हो पाया। ब्राउज़र स्टोरेज जाँचें।');
       return false;
     }
   }
@@ -70,7 +70,7 @@
   }
 
   function formatDate(date, options) {
-    return date.toLocaleDateString('en-IN', options || {
+    return date.toLocaleDateString('hi-IN', options || {
       day: 'numeric',
       month: 'short'
     });
@@ -298,8 +298,8 @@
 
       cell.title =
         formatDate(item.date) + ': ' +
-        item.count + ' check-ins' +
-        (item.elapsed ? '' : ' (Not elapsed)');
+        item.count + ' चेक-इन' +
+        (item.elapsed ? '' : ' (अभी बीता नहीं)');
 
       const bar = document.createElement('i');
 
@@ -317,7 +317,7 @@
 
     chart.setAttribute(
       'aria-label',
-      'Monthly completion rate ' + data.rate + ' percent'
+      'मासिक पूर्णता दर ' + data.rate + ' प्रतिशत'
     );
   }
 
@@ -365,13 +365,13 @@
 
         const label = document.createElement('span');
         label.className = 'week-day';
-        label.textContent = date.toLocaleDateString('en-IN', {
+        label.textContent = date.toLocaleDateString('hi-IN', {
           weekday: 'short'
         });
 
         column.title =
           formatDate(date) + ': ' + count +
-          '/' + habits.length + ' habits';
+          '/' + habits.length + ' आदतें';
 
         column.append(value, track, label);
         chart.appendChild(column);
@@ -469,25 +469,25 @@
       row.className = 'goal-item';
 
       const title = document.createElement('strong');
-      title.textContent = goal.name || 'Personal Goal';
+      title.textContent = goal.name || 'निजी लक्ष्य';
 
       const meta = document.createElement('span');
       meta.textContent = validTarget
-        ? 'Active days: ' + activeDays + '/' + target +
+        ? 'सक्रिय दिन: ' + activeDays + '/' + target +
           ' · ' + progress + '%'
-        : 'Invalid goal target';
+        : 'लक्ष्य की संख्या सही नहीं है';
 
       const remove = document.createElement('button');
       remove.type = 'button';
       remove.className = 'text-button';
-      remove.textContent = 'Delete';
+      remove.textContent = 'हटाएँ';
       remove.setAttribute(
         'aria-label',
-        'Delete goal ' + (goal.name || '')
+        'लक्ष्य हटाएँ ' + (goal.name || '')
       );
 
       remove.addEventListener('click', () => {
-        if (!confirm('Kya aap is personal goal ko delete karna chahte hain?')) {
+        if (!confirm('क्या आप इस निजी लक्ष्य को हटाना चाहते हैं?')) {
           return;
         }
 
@@ -521,20 +521,20 @@
 
       if (!name || !Number.isInteger(target) ||
           target < 1 || target > 7) {
-        alert('Goal name aur weekly target 1 se 7 ke beech enter karein.');
+        alert('लक्ष्य का नाम लिखें और साप्ताहिक लक्ष्य 1 से 7 के बीच डालें।');
         return;
       }
 
       const goals = safeRead(KEYS.goals, []);
       if (!Array.isArray(goals)) {
-        alert('Goals data read nahi ho paaya. Pehle backup check karein.');
+        alert('लक्ष्य का डेटा पढ़ा नहीं जा सका। पहले बैकअप जाँच लें।');
         return;
       }
 
       if (goals.some(goal =>
         String(goal.name).toLowerCase() === name.toLowerCase()
       )) {
-        alert('Yeh goal pehle se added hai.');
+        alert('यह लक्ष्य पहले से जुड़ा हुआ है।');
         return;
       }
 
@@ -578,10 +578,10 @@
     setText(
       'report-summary',
       habits.length
-        ? 'Pichhle 7 din mein ' + week.checkins +
-          ' of ' + week.possible +
-          ' possible habit check-ins complete hue.'
-        : 'Habit Tracker mein habits add karne ke baad report yahan dikhegi.'
+        ? 'पिछले 7 दिन में ' + week.possible +
+          ' संभावित आदत चेक-इन में से ' + week.checkins +
+          ' पूरे हुए।'
+        : 'Habit Tracker में आदतें जोड़ने के बाद रिपोर्ट यहाँ दिखेगी।'
     );
 
     const download = $('download-report');
@@ -639,13 +639,13 @@
 
   setWidth('challenge-bar', challengeCount / 7 * 100);
 
-  setText('challenge-count', challengeCount + ' / 7 days');
+  setText('challenge-count', challengeCount + ' / 7 दिन');
 
   setText(
     'challenge-message',
     challengeCount === 7
-      ? 'Shabash! Aapne challenge ke sabhi 7 din complete kar liye.'
-      : challengeCount + ' din complete hue. Agla available step challenge page par dekhein.'
+      ? 'शाबाश! आपने चैलेंज के सभी 7 दिन पूरे कर लिए।'
+      : challengeCount + ' दिन पूरे हुए। अगला उपलब्ध स्टेप चैलेंज पेज पर देखें।'
   );
 
   // ---------------------------------------------------------
