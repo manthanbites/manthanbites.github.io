@@ -268,44 +268,44 @@
 
     const questions = [
       {
-        question: 'Khana khate waqt phone ya TV dekhte hain?',
-        options: ['Aksar', 'Kabhi kabhi', 'Lagbhag kabhi nahi']
+        question: 'क्या आप खाते समय फ़ोन या TV देखते हैं?',
+        options: ['अक्सर', 'कभी-कभी', 'लगभग कभी नहीं']
       },
       {
-        question: 'Aap khana kitni speed se khate hain?',
-        options: ['Bahut tez', 'Normal speed', 'Dheere aur dhyan se']
+        question: 'आप खाना कितनी रफ़्तार से खाते हैं?',
+        options: ['बहुत तेज़', 'सामान्य रफ़्तार', 'धीरे और ध्यान से']
       },
       {
-        question: 'Khana shuru karne se pehle bhookh check karte hain?',
-        options: ['Nahi', 'Kabhi kabhi', 'Haan, aksar']
+        question: 'क्या खाना शुरू करने से पहले अपनी भूख जाँचते हैं?',
+        options: ['नहीं', 'कभी-कभी', 'हाँ, अक्सर']
       },
       {
-        question: 'Pet bharne ka signal milne par rukte hain?',
-        options: ['Nahi', 'Kabhi kabhi', 'Haan']
+        question: 'पेट भरने का संकेत मिलने पर क्या आप रुक जाते हैं?',
+        options: ['नहीं', 'कभी-कभी', 'हाँ']
       },
       {
-        question: 'Stress ya boredom mein khana khate hain?',
-        options: ['Aksar', 'Kabhi kabhi', 'Bahut kam']
+        question: 'क्या आप तनाव या ऊब में खाना खाते हैं?',
+        options: ['अक्सर', 'कभी-कभी', 'बहुत कम']
       },
       {
-        question: 'Khana khate waqt taste aur texture notice karte hain?',
-        options: ['Nahi', 'Kabhi kabhi', 'Haan']
+        question: 'क्या खाते समय स्वाद और बनावट पर ध्यान देते हैं?',
+        options: ['नहीं', 'कभी-कभी', 'हाँ']
       },
       {
-        question: 'Aapke meals ka time regular rehta hai?',
-        options: ['Bilkul irregular', 'Thoda irregular', 'Kaafi regular']
+        question: 'क्या आपके खाने का समय नियमित रहता है?',
+        options: ['बिल्कुल अनियमित', 'थोड़ा अनियमित', 'काफ़ी नियमित']
       },
       {
-        question: 'Khana khane ke baad guilt feel hota hai?',
-        options: ['Aksar', 'Kabhi kabhi', 'Lagbhag nahi']
+        question: 'क्या खाना खाने के बाद अपराधबोध महसूस होता है?',
+        options: ['अक्सर', 'कभी-कभी', 'लगभग नहीं']
       },
       {
-        question: 'Kya aap meal ke dauran pause lete hain?',
-        options: ['Kabhi nahi', 'Kabhi kabhi', 'Haan']
+        question: 'क्या आप खाने के दौरान बीच-बीच में रुकते हैं?',
+        options: ['कभी नहीं', 'कभी-कभी', 'हाँ']
       },
       {
-        question: 'Kya aap hunger aur fullness signals samajhte hain?',
-        options: ['Nahi', 'Kabhi kabhi', 'Haan, aksar']
+        question: 'क्या आप भूख और पेट भरने के संकेत समझते हैं?',
+        options: ['नहीं', 'कभी-कभी', 'हाँ, अक्सर']
       }
     ];
 
@@ -328,17 +328,17 @@
       let message;
 
       if (score <= 7) {
-        title = 'Mindful Eating Ki Shuruaat';
+        title = 'Mindful Eating की शुरुआत';
         message =
-          'Ek chhoti aadat se shuru karein. Meal ke waqt phone door rakhein aur dheere khayein.';
+          'एक छोटी आदत से शुरू करें। खाने के समय फ़ोन दूर रखें और धीरे खाएँ।';
       } else if (score <= 14) {
-        title = 'Aap Progress Kar Rahe Hain';
+        title = 'आप प्रगति कर रहे हैं';
         message =
-          'Aapki kuch mindful eating habits achhi hain. Hunger aur fullness signals par aur dhyan dein.';
+          'आपकी कुछ Mindful Eating आदतें अच्छी हैं। भूख और पेट भरने के संकेतों पर और ध्यान दें।';
       } else {
-        title = 'Achhi Mindful Eating Practice';
+        title = 'अच्छी Mindful Eating आदत';
         message =
-          'Aapke answers mein kai positive habits nazar aati hain. Inhe continue rakhein.';
+          'आपके जवाबों में कई अच्छी आदतें दिखती हैं। इन्हें जारी रखें।';
       }
 
       container.hidden = true;
@@ -352,7 +352,7 @@
         createElement('p', message),
         createElement(
           'p',
-          'Yeh self-reflection quiz hai, medical diagnosis nahi.',
+          'यह खुद को समझने वाला क्विज़ है, मेडिकल निदान नहीं।',
           'note'
         )
       );
@@ -361,13 +361,13 @@
 
       addButton(actions, 'नतीजा शेयर करें', () => {
         shareText(
-          'My Mindful Eating Quiz Score: ' +
+          'मेरा Mindful Eating क्विज़ स्कोर: ' +
           score + '/20\n' + title +
           '\nManthanBites'
         );
       });
 
-      addButton(actions, 'Restart Quiz', () => {
+      addButton(actions, 'क्विज़ दोबारा शुरू करें', () => {
         current = 0;
         answers.fill(null);
         result.hidden = true;
@@ -379,7 +379,7 @@
 
       const challenge = createElement(
         'a',
-        '7-Day Healthy Habits Challenge',
+        '7 दिन का सेहतमंद आदतें चैलेंज',
         'button button-primary'
       );
 
@@ -406,8 +406,8 @@
 
       const status = createElement(
         'p',
-        'Question ' + (current + 1) +
-        ' of ' + questions.length,
+        'सवाल ' + (current + 1) +
+        ' / ' + questions.length,
         'note'
       );
 
@@ -448,14 +448,14 @@
       const navigation = createElement('div', '', 'tool-actions');
 
       if (current > 0) {
-        addButton(navigation, '← Previous', () => {
+        addButton(navigation, '← पिछला', () => {
           current--;
           render();
         }, 'alt');
       }
 
       if (answers[current] !== null) {
-        addButton(navigation, 'Next →', () => {
+        addButton(navigation, 'अगला →', () => {
           if (current < questions.length - 1) {
             current++;
             render();
@@ -508,10 +508,10 @@
 
       state = {
         h: [
-          'Dheere chabakar khana',
-          'Paani peena',
-          '10 min walk',
-          'Phone-free meal'
+          'धीरे चबाकर खाना',
+          'पानी पीना',
+          '10 मिनट की सैर',
+          'बिना फ़ोन का खाना'
         ],
         l: {}
       };
@@ -616,20 +616,20 @@
       const data = getSummary();
 
       summary.replaceChildren(
-        createElement('h3', 'Your Progress'),
+        createElement('h3', 'आपकी प्रगति'),
         createElement(
           'p',
-          'Weekly Progress: ' + data.weeklyPercent + '% (' +
+          'साप्ताहिक प्रगति: ' + data.weeklyPercent + '% (' +
           data.weeklyDone + '/' + data.weeklyTotal + ')'
         ),
         createElement(
           'p',
-          'Monthly Progress: ' + data.monthlyPercent + '% (' +
+          'मासिक प्रगति: ' + data.monthlyPercent + '% (' +
           data.monthlyDone + '/' + data.monthlyTotal + ')'
         ),
         createElement(
           'p',
-          'Total Active Habits: ' + state.h.length
+          'कुल सक्रिय आदतें: ' + state.h.length
         )
       );
     }
@@ -647,11 +647,11 @@
 
       const header = createElement('tr', '');
 
-      header.appendChild(createElement('th', 'Habit'));
+      header.appendChild(createElement('th', 'आदत'));
 
       const weekdays = [
-        'Sun', 'Mon', 'Tue', 'Wed',
-        'Thu', 'Fri', 'Sat'
+        'रवि', 'सोम', 'मंगल', 'बुध',
+        'गुरु', 'शुक्र', 'शनि'
       ];
 
       days.forEach(day => {
@@ -660,8 +660,8 @@
         );
       });
 
-      header.appendChild(createElement('th', 'Streak'));
-      header.appendChild(createElement('th', 'Action'));
+      header.appendChild(createElement('th', 'स्ट्रीक'));
+      header.appendChild(createElement('th', 'कार्रवाई'));
 
       table.appendChild(header);
 
@@ -711,21 +711,21 @@
         });
 
         row.appendChild(
-          createElement('td', getStreak(habit) + ' days')
+          createElement('td', getStreak(habit) + ' दिन')
         );
 
         const actionCell = createElement('td', '');
 
         const deleteButton = createElement(
           'button',
-          'Delete',
+          'हटाएँ',
           'mini-delete'
         );
 
         deleteButton.type = 'button';
 
         deleteButton.addEventListener('click', () => {
-          if (!confirm('Kya aap is habit ko delete karna chahte hain?')) {
+          if (!confirm('क्या आप इस आदत को हटाना चाहते हैं?')) {
             return;
           }
 
@@ -749,17 +749,17 @@
       const value = input.value.trim();
 
       if (!value) {
-        alert('Habit ka naam enter karein.');
+        alert('आदत का नाम लिखें।');
         return;
       }
 
       if (state.h.includes(value)) {
-        alert('Yeh habit pehle se added hai.');
+        alert('यह आदत पहले से जुड़ी हुई है।');
         return;
       }
 
       if (state.h.length >= 12) {
-        alert('Maximum 12 habits add kar sakte hain.');
+        alert('अधिकतम 12 आदतें जोड़ सकते हैं।');
         return;
       }
 
@@ -784,7 +784,7 @@
     if (!exportButton) {
       exportButton = createElement(
         'button',
-        'Export CSV',
+        'CSV एक्सपोर्ट',
         'alt'
       );
 
