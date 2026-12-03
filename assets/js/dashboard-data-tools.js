@@ -228,52 +228,52 @@
     section.innerHTML = `
       <div class="dash-heading">
         <div>
-          <p class="eyebrow">PHASE 5 · DATA MANAGEMENT</p>
-          <h2>Reports & Data Safety</h2>
+          <p class="eyebrow">डेटा प्रबंधन</p>
+          <h2>रिपोर्ट और डेटा सुरक्षा</h2>
         </div>
-        <span class="dash-period">Your private data</span>
+        <span class="dash-period">आपका निजी डेटा</span>
       </div>
 
       <div class="mb-data-grid">
         <div class="mb-data-card">
-          <h3>📊 Monthly Report</h3>
-          <p>Selected month ki progress aur previous month se comparison dekhein.</p>
+          <h3>📊 मासिक रिपोर्ट</h3>
+          <p>चुने हुए महीने की प्रगति और पिछले महीने से तुलना देखें।</p>
           <label>
-            Select month
+            महीना चुनें
             <input type="month" id="mb-report-month">
           </label>
           <div class="mb-month-results" aria-live="polite">
-            <div><strong id="mb-month-rate">—</strong><span>Completion</span></div>
-            <div><strong id="mb-month-checkins">—</strong><span>Check-ins</span></div>
-            <div><strong id="mb-month-change">—</strong><span>vs previous month</span></div>
+            <div><strong id="mb-month-rate">—</strong><span>पूर्णता</span></div>
+            <div><strong id="mb-month-checkins">—</strong><span>चेक-इन</span></div>
+            <div><strong id="mb-month-change">—</strong><span>पिछले महीने से तुलना</span></div>
           </div>
           <p class="mb-report-note" id="mb-month-message"></p>
           <button class="button" type="button" id="mb-month-export">
-            Download Monthly CSV
+            मासिक CSV डाउनलोड करें
           </button>
         </div>
 
         <div class="mb-data-card">
-          <h3>💾 Backup Your Data</h3>
-          <p>Apni Habits, Completion History, Goals aur Challenge ka JSON Backup download karein.</p>
+          <h3>💾 अपने डेटा का बैकअप लें</h3>
+          <p>अपनी आदतों, पूरे किए गए दिनों के इतिहास, लक्ष्यों और चैलेंज का JSON बैकअप डाउनलोड करें।</p>
           <button class="button" type="button" id="mb-backup">
-            Download JSON Backup
+            JSON बैकअप डाउनलोड करें
           </button>
-          <p class="mb-report-note">Backup file ko apne computer ya secure drive mein rakhein.</p>
+          <p class="mb-report-note">बैकअप फ़ाइल को अपने कंप्यूटर या सुरक्षित ड्राइव में रखें।</p>
         </div>
 
         <div class="mb-data-card">
-          <h3>♻️ Restore Data</h3>
-          <p>ManthanBites ka pehle download kiya hua JSON Backup select karein.</p>
+          <h3>♻️ डेटा रीस्टोर करें</h3>
+          <p>ManthanBites का पहले डाउनलोड किया हुआ JSON बैकअप चुनें।</p>
           <label>
-            Select backup file
+            बैकअप फ़ाइल चुनें
             <input type="file" id="mb-restore-file" accept=".json,application/json">
           </label>
           <button class="button button-secondary" type="button" id="mb-restore">
-            Validate & Restore
+            जाँचें और रीस्टोर करें
           </button>
           <p class="mb-report-note" id="mb-restore-status" aria-live="polite">
-            Restore se pehle current data ka emergency backup download hoga.
+            रीस्टोर से पहले मौजूदा डेटा का आपातकालीन बैकअप डाउनलोड होगा।
           </p>
         </div>
       </div>
@@ -344,12 +344,12 @@
 
     $('mb-month-message').textContent =
       current.habits.length
-        ? current.elapsed + ' elapsed days · ' +
-          current.habits.length + ' active habits. ' +
+        ? current.elapsed + ' दिन बीते · ' +
+          current.habits.length + ' सक्रिय आदतें। ' +
           (previous.possible
-            ? 'Previous month completion: ' + previous.rate + '%.'
-            : 'Previous month data unavailable.')
-        : 'Habit Tracker mein active habits nahi mili.';
+            ? 'पिछले महीने की पूर्णता: ' + previous.rate + '%।'
+            : 'पिछले महीने का डेटा उपलब्ध नहीं है।')
+        : 'Habit Tracker में कोई सक्रिय आदत नहीं मिली।';
 
   }
 
@@ -386,9 +386,9 @@
       );
 
       $('mb-restore-status').textContent =
-        'JSON Backup download request complete.';
+        'JSON बैकअप डाउनलोड हो गया।';
     } catch (error) {
-      alert('Backup nahi ban paaya. Browser storage check karein.');
+      alert('बैकअप नहीं बन पाया। ब्राउज़र स्टोरेज जाँचें।');
       console.error(error);
     }
   }
@@ -397,7 +397,7 @@
     const file = $('mb-restore-file').files[0];
 
     if (!file) {
-      alert('Pehle JSON Backup file select karein.');
+      alert('पहले JSON बैकअप फ़ाइल चुनें।');
       return;
     }
 
@@ -406,19 +406,19 @@
     try {
       backup = JSON.parse(await file.text());
     } catch (_) {
-      alert('JSON file read nahi ho paayi. Valid backup select karein.');
+      alert('JSON फ़ाइल पढ़ी नहीं जा सकी। सही बैकअप चुनें।');
       return;
     }
 
     if (!validBackup(backup)) {
-      alert('Backup format valid nahi hai. Data restore nahi hua.');
+      alert('बैकअप का फ़ॉर्मेट सही नहीं है। डेटा रीस्टोर नहीं हुआ।');
       return;
     }
 
     const confirmed = confirm(
-      'Kya aap restore karna chahte hain?\n\n' +
-      'Selected backup ke available data keys current data ko replace karenge. ' +
-      'Restore se pehle emergency backup download hoga.'
+      'क्या आप रीस्टोर करना चाहते हैं?\n\n' +
+      'चुने हुए बैकअप का उपलब्ध डेटा मौजूदा डेटा को बदल देगा। ' +
+      'रीस्टोर से पहले आपातकालीन बैकअप डाउनलोड होगा।'
     );
 
     if (!confirmed) return;
@@ -441,7 +441,7 @@
       });
 
       $('mb-restore-status').textContent =
-        'Restore successful. Page reload ho raha hai.';
+        'रीस्टोर सफल रहा। पेज फिर से लोड हो रहा है।';
 
       setTimeout(() => window.location.reload(), 700);
 
@@ -457,7 +457,7 @@
         } catch (_) {}
       });
 
-      alert('Restore fail hua. Current data ko rollback karne ki koshish ki gayi hai.');
+      alert('रीस्टोर विफल रहा। मौजूदा डेटा को वापस लाने की कोशिश की गई है।');
       console.error(error);
     }
   }

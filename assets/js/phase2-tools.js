@@ -846,39 +846,39 @@
 
     const activities = [
       {
-        title: 'Dheere Chabakar Khana',
+        title: 'धीरे चबाकर खाना',
         description:
-          'Aaj ek meal aaram se khayein aur food ke taste par dhyan dein.'
+          'आज एक वक़्त का खाना आराम से खाएँ और खाने के स्वाद पर ध्यान दें।'
       },
       {
-        title: 'Paani Ki Aadat',
+        title: 'पानी की आदत',
         description:
-          'Apni body ki zaroorat aur pyaas ke hisaab se paani piyein.'
+          'अपने शरीर की ज़रूरत और प्यास के हिसाब से पानी पिएँ।'
       },
       {
-        title: 'Phone-Free Meal',
+        title: 'बिना फ़ोन का खाना',
         description:
-          'Aaj ek meal bina phone aur TV ke enjoy karein.'
+          'आज एक वक़्त का खाना बिना फ़ोन और TV के आराम से खाएँ।'
       },
       {
-        title: 'Balanced Plate',
+        title: 'संतुलित थाली',
         description:
-          'Apni plate mein vegetables, grains aur protein sources shamil karein.'
+          'अपनी थाली में सब्ज़ियाँ, अनाज और प्रोटीन के स्रोत शामिल करें।'
       },
       {
-        title: '10 Minute Walk',
+        title: '10 मिनट की सैर',
         description:
-          'Agar comfortable ho to 10 minute halki walk karein.'
+          'अगर आरामदायक लगे तो 10 मिनट हल्की सैर करें।'
       },
       {
-        title: 'Hunger & Fullness',
+        title: 'भूख और पेट भरने के संकेत',
         description:
-          'Meal se pehle aur baad apne hunger aur fullness signals notice karein.'
+          'खाने से पहले और बाद में अपनी भूख और पेट भरने के संकेतों पर ध्यान दें।'
       },
       {
-        title: 'Sleep & Reflection',
+        title: 'नींद और समीक्षा',
         description:
-          'Apni sleep routine par dhyan dein aur pichhle 6 din ki progress review karein.'
+          'अपनी नींद की दिनचर्या पर ध्यान दें और पिछले 6 दिन की प्रगति की समीक्षा करें।'
       }
     ];
 
@@ -937,20 +937,20 @@
       const popup = window.open('', '_blank');
 
       if (!popup) {
-        alert('Certificate ke liye browser pop-ups allow karein.');
+        alert('प्रमाणपत्र के लिए ब्राउज़र में पॉप-अप की अनुमति दें।');
         return;
       }
 
       const documentContent = `
         <!DOCTYPE html>
-        <html lang="en">
+        <html lang="hi">
         <head>
           <meta charset="UTF-8">
           <meta name="viewport" content="width=device-width,initial-scale=1">
-          <title>ManthanBites Certificate</title>
+          <title>ManthanBites प्रमाणपत्र</title>
           <style>
             body {
-              font-family: Arial, sans-serif;
+              font-family: "Noto Sans Devanagari", Arial, sans-serif;
               text-align: center;
               padding: 30px;
               color: #173f35;
@@ -973,14 +973,14 @@
         <body>
           <div class="certificate">
             <h2>MANTHANBITES</h2>
-            <h1>Certificate of Completion</h1>
-            <p>This certificate recognizes successful completion of</p>
-            <h2>7-Day Healthy Habits Challenge</h2>
-            <p>Congratulations on completing seven days of healthy habit practice!</p>
-            <p>Date: ${new Date().toLocaleDateString('en-IN')}</p>
-            <p>Learn with curiosity. Live with balance.</p>
+            <h1>पूर्णता प्रमाणपत्र</h1>
+            <p>यह प्रमाणपत्र इस चैलेंज को सफलतापूर्वक पूरा करने का सम्मान है:</p>
+            <h2>7 दिन का सेहतमंद आदतें चैलेंज</h2>
+            <p>सात दिन तक सेहतमंद आदतों का अभ्यास पूरा करने पर बधाई!</p>
+            <p>तारीख: ${new Date().toLocaleDateString('hi-IN')}</p>
+            <p>जिज्ञासा से सीखें, संतुलन से जिएँ।</p>
           </div>
-          <button onclick="window.print()">Print / Save as PDF</button>
+          <button onclick="window.print()">प्रिंट करें / PDF सेव करें</button>
         </body>
         </html>
       `;
@@ -1010,8 +1010,8 @@
 
         const tag = createElement(
           'div',
-          'DAY ' + (index + 1) +
-          (unlocked ? '' : ' · LOCKED'),
+          'दिन ' + (index + 1) +
+          (unlocked ? '' : ' · बंद'),
           'tag'
         );
 
@@ -1020,7 +1020,7 @@
 
         const button = createElement(
           'button',
-          completed[index] ? 'Completed ✓' : 'Mark as Complete'
+          completed[index] ? 'पूरा हुआ ✓' : 'पूरा हुआ चिह्नित करें'
         );
 
         button.type = 'button';
@@ -1057,12 +1057,12 @@
       progressBar.setAttribute('aria-valuemax', '100');
 
       progressText.textContent =
-        completedCount + ' / 7 Days Completed (' + percent + '%)';
+        completedCount + ' / 7 दिन पूरे (' + percent + '%)';
 
       nextText.textContent =
         completedCount === 7
-          ? 'Congratulations! Aapka challenge complete ho gaya!'
-          : 'Next unlocked step: Day ' + (firstIncomplete + 1);
+          ? 'बधाई हो! आपका चैलेंज पूरा हो गया!'
+          : 'अगला खुला हुआ स्टेप: दिन ' + (firstIncomplete + 1);
 
       let certificateButton = $('challenge-certificate');
 
@@ -1070,7 +1070,7 @@
         if (!certificateButton) {
           certificateButton = createElement(
             'button',
-            'Print Completion Certificate'
+            'पूर्णता प्रमाणपत्र प्रिंट करें'
           );
 
           certificateButton.id = 'challenge-certificate';
@@ -1090,7 +1090,7 @@
       if (!shareButton) {
         shareButton = createElement(
           'button',
-          'Share Challenge Progress',
+          'चैलेंज की प्रगति शेयर करें',
           'alt'
         );
 
@@ -1109,15 +1109,15 @@
           const count = completed.filter(Boolean).length;
 
           shareText(
-            'My ManthanBites 7-Day Healthy Habits Challenge progress: ' +
-            count + '/7 days completed!'
+            'मेरी ManthanBites 7 दिन की सेहतमंद आदतें चैलेंज की प्रगति: ' +
+            count + '/7 दिन पूरे!'
           );
         });
       }
     }
 
     resetButton.addEventListener('click', () => {
-      if (!confirm('Kya aap challenge progress reset karna chahte hain?')) {
+      if (!confirm('क्या आप चैलेंज की प्रगति रीसेट करना चाहते हैं?')) {
         return;
       }
 
