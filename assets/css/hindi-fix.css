@@ -18,6 +18,7 @@ html:lang(hi) .community-card h2 em{
   font-family:inherit;
   font-weight:700;
 }
+html:lang(hi) *{text-transform:none !important;}
 html:lang(hi) .eyebrow,
 html:lang(hi) .topic-number,
 html:lang(hi) .article-meta,
