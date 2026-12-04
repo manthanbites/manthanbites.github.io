@@ -109,7 +109,51 @@
 </script>
 
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23173f35'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-size='38' font-family='Georgia,serif' fill='%23fff'%3EM%3C/text%3E%3C/svg%3E">
-<style>.hero-image{margin:24px 0}.hero-image img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:17px}.hero-image figcaption{font-size:12px;color:var(--mb-muted,#5b6a62);margin-top:8px;text-align:center}</style>
+<style>
+/* ManthanBites article feedback section */
+.mb-feedback {
+  margin: 36px 0 28px;
+  padding: clamp(22px, 4vw, 32px);
+  border: 1px solid rgba(23, 63, 53, .14);
+  border-radius: 18px;
+  background: #f5f8f6;
+  text-align: center;
+}
+.mb-feedback h2 {
+  margin: 0 0 10px;
+  color: #173f35;
+  font-size: clamp(21px, 3vw, 27px);
+}
+.mb-feedback p {
+  max-width: 650px;
+  margin: 0 auto 18px;
+  line-height: 1.8;
+}
+.mb-feedback .mb-feedback-button {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 9px;
+  min-height: 46px;
+  padding: 12px 22px;
+  border-radius: 999px;
+  background: #16a34a;
+  color: #fff;
+  font-weight: 700;
+  text-decoration: none;
+  transition: transform .2s ease, background .2s ease;
+}
+.mb-feedback .mb-feedback-button:hover {
+  background: #12813b;
+  transform: translateY(-1px);
+}
+.mb-feedback .mb-feedback-note {
+  display: block;
+  margin-top: 12px;
+  color: #5b6a62;
+  font-size: 12px;
+}
+.hero-image{margin:24px 0}.hero-image img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:17px}.hero-image figcaption{font-size:12px;color:var(--mb-muted,#5b6a62);margin-top:8px;text-align:center}</style>
 </head>
 
 <body>
@@ -353,6 +397,28 @@
     <a href="disclaimer.html">स्वास्थ्य संबंधी अस्वीकरण</a>
   </p>
 
+
+  <section class="mb-feedback" aria-labelledby="mb-feedback-title">
+    <h2 id="mb-feedback-title">आपकी राय हमारे लिए महत्वपूर्ण है!</h2>
+    <p>
+      क्या इस लेख से आपको कुछ नया सीखने को मिला? आपके मन में कोई सवाल,
+      सुझाव या अनुभव है? हमसे WhatsApp पर साझा करें।
+    </p>
+    <a class="mb-feedback-button"
+       id="mb-article-feedback"
+       href="https://wa.me/919286688044"
+       target="_blank"
+       rel="noopener"
+       aria-label="इस लेख के बारे में WhatsApp पर सवाल या सुझाव भेजें">
+      <span aria-hidden="true">◉</span>
+      WhatsApp पर सवाल या सुझाव भेजें
+      <span aria-hidden="true">↗</span>
+    </a>
+    <small class="mb-feedback-note">
+      आपका संदेश सीधे ManthanBites को WhatsApp पर भेजा जाएगा।
+    </small>
+  </section>
+
 </main>
 
 <footer class="site-footer">
@@ -410,6 +476,27 @@
   </svg>
   <span>WhatsApp</span>
 </a>
+
+
+<script>
+  // Add the current article title and URL to the WhatsApp feedback message.
+  (function () {
+    var feedbackLink = document.getElementById('mb-article-feedback');
+    var articleTitle = document.querySelector('main h1');
+    if (!feedbackLink || !articleTitle) return;
+
+    var title = articleTitle.textContent.trim();
+    var articleUrl = window.location.href.split('#')[0];
+    var message =
+      'नमस्ते ManthanBites, मैंने आपका यह लेख पढ़ा है: ' +
+      title +
+      '\nलेख का लिंक: ' + articleUrl +
+      '\nमेरा सवाल / सुझाव:';
+
+    feedbackLink.href =
+      'https://wa.me/919286688044?text=' + encodeURIComponent(message);
+  })();
+</script>
 
 <script src="assets/js/main.js" defer></script>
 </body>
