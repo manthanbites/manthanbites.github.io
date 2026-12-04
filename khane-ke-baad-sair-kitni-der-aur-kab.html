@@ -214,7 +214,7 @@
   <p>
     खाना खाने के बाद शरीर में Blood Sugar यानी Glucose का स्तर बढ़ता है और फिर
     धीरे-धीरे नीचे आता है। इसे Postprandial Glucose कहते हैं। खाने के बाद की
-    गतिविधि इस उतार-चढ़ाव पर कैसे असर डालती है, इस पर दो बड़ी समीक्षाओं
+    गतिविधि इस उतार-चढ़ाव पर कैसे असर डालती है, इस पर दो समीक्षाओं
     (Systematic Reviews) में काम हुआ है।
   </p>
 
@@ -321,6 +321,182 @@
       हो तो रुक जाएँ और तुरंत चिकित्सा सहायता लें।
     </p>
   </div>
+
+<!-- ===== ManthanBites: Walk Timer + 7-din Tracker + Share (START) ===== -->
+<section class="mb-tools" aria-labelledby="mb-tools-title">
+  <h2 id="mb-tools-title">अभी आज़माइए: सैर का टाइमर</h2>
+  <p class="mb-tools-lead">खाना खा लिया? टाइमर चलाइए और हल्की रफ़्तार से टहलिए।</p>
+
+  <div class="mb-timer">
+    <div class="mb-time" id="mb-time" role="timer" aria-live="off">05:00</div>
+    <div class="mb-row">
+      <button type="button" class="mb-chip is-on" data-min="5">5 मिनट</button>
+      <button type="button" class="mb-chip" data-min="10">10 मिनट</button>
+    </div>
+    <div class="mb-row">
+      <button type="button" class="mb-btn" id="mb-start">शुरू करें</button>
+      <button type="button" class="mb-btn mb-btn-ghost" id="mb-reset">फिर से</button>
+    </div>
+    <p class="mb-msg" id="mb-msg" aria-live="polite"></p>
+    <p class="mb-small">चक्कर, सीने में दर्द या साँस फूले तो तुरंत रुक जाएँ।</p>
+  </div>
+
+  <h3 class="mb-sub">7 दिन का सैर ट्रैकर</h3>
+  <p class="mb-tools-lead">आज की सैर पूरी हो गई? आज के गोले को दबाकर टिक लगाइए।</p>
+  <div class="mb-days" id="mb-days"></div>
+  <p class="mb-streak" id="mb-streak" aria-live="polite"></p>
+  <p class="mb-small">यह आपके फ़ोन के ब्राउज़र में ही सेव होता है। किसी को भेजा नहीं जाता।</p>
+
+  <a class="mb-share" id="mb-share" href="https://wa.me/" target="_blank" rel="noopener">
+    इस लेख को WhatsApp पर शेयर करें
+  </a>
+</section>
+
+<style>
+.mb-tools{margin:32px 0;padding:clamp(20px,4vw,30px);border:1px solid rgba(23,63,53,.14);border-radius:18px;background:#f5f8f6}
+.mb-tools h2{margin:0 0 6px;color:#173f35;font-size:clamp(21px,3vw,26px)}
+.mb-sub{margin:28px 0 6px;color:#173f35}
+.mb-tools-lead{margin:0 0 14px;line-height:1.7}
+.mb-timer{text-align:center;padding:18px 12px;background:#fff;border-radius:14px;border:1px solid rgba(23,63,53,.1)}
+.mb-time{font-size:clamp(46px,12vw,64px);font-weight:800;color:#173f35;letter-spacing:2px;font-variant-numeric:tabular-nums}
+.mb-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:10px 0}
+.mb-chip{min-height:42px;padding:8px 18px;border-radius:999px;border:1.5px solid #173f35;background:#fff;color:#173f35;font:inherit;font-weight:700;cursor:pointer}
+.mb-chip.is-on{background:#173f35;color:#fff}
+.mb-btn{min-height:46px;padding:10px 24px;border-radius:999px;border:0;background:#16a34a;color:#fff;font:inherit;font-weight:700;cursor:pointer}
+.mb-btn:hover{background:#12813b}
+.mb-btn-ghost{background:#fff;color:#173f35;border:1.5px solid #173f35}
+.mb-btn-ghost:hover{background:#eef3f0}
+.mb-chip:focus-visible,.mb-btn:focus-visible,.mb-day:focus-visible,.mb-share:focus-visible{outline:3px solid #f59e0b;outline-offset:2px}
+.mb-msg{min-height:24px;margin:6px 0 0;font-weight:700;color:#12813b}
+.mb-small{margin:8px 0 0;font-size:12.5px;color:#5b6a62}
+.mb-days{display:flex;gap:8px;justify-content:space-between;max-width:460px}
+.mb-day{flex:1;display:flex;flex-direction:column;align-items:center;gap:6px;background:none;border:0;font:inherit;font-size:12px;color:#5b6a62;padding:0;cursor:default}
+.mb-dot{width:42px;height:42px;border-radius:50%;border:2px solid #b8c7bf;background:#fff;display:flex;align-items:center;justify-content:center;font-size:20px;color:#fff}
+.mb-day.is-done .mb-dot{background:#16a34a;border-color:#16a34a}
+.mb-day.is-today{cursor:pointer;color:#173f35;font-weight:700}
+.mb-day.is-today .mb-dot{border-color:#173f35}
+.mb-streak{margin:12px 0 0;font-weight:700;color:#173f35}
+.mb-share{display:inline-block;margin-top:22px;padding:11px 22px;border-radius:999px;background:#173f35;color:#fff;font-weight:700;text-decoration:none}
+.mb-share:hover{background:#0f2c24}
+</style>
+
+<script>
+(function () {
+  /* ---------- Walk Timer ---------- */
+  var timeEl = document.getElementById('mb-time');
+  var startBtn = document.getElementById('mb-start');
+  var resetBtn = document.getElementById('mb-reset');
+  var msgEl = document.getElementById('mb-msg');
+  var chips = document.querySelectorAll('.mb-chip');
+  if (!timeEl) return;
+
+  var minutes = 5, remaining = 300, endAt = 0, timer = null;
+
+  function fmt(s) {
+    var m = Math.floor(s / 60), r = s % 60;
+    return (m < 10 ? '0' : '') + m + ':' + (r < 10 ? '0' : '') + r;
+  }
+  function show() { timeEl.textContent = fmt(remaining); }
+  function stop() { if (timer) { clearInterval(timer); timer = null; } }
+  function beep() {
+    try {
+      var Ctx = window.AudioContext || window.webkitAudioContext;
+      var ctx = new Ctx();
+      [0, 0.35, 0.7].forEach(function (t) {
+        var o = ctx.createOscillator(), g = ctx.createGain();
+        o.frequency.value = 880; o.connect(g); g.connect(ctx.destination);
+        g.gain.setValueAtTime(0.15, ctx.currentTime + t);
+        o.start(ctx.currentTime + t); o.stop(ctx.currentTime + t + 0.2);
+      });
+    } catch (e) {}
+    try { if (navigator.vibrate) navigator.vibrate([200, 100, 200]); } catch (e) {}
+  }
+  function tick() {
+    remaining = Math.max(0, Math.round((endAt - Date.now()) / 1000));
+    show();
+    if (remaining <= 0) {
+      stop(); startBtn.textContent = 'शुरू करें'; beep();
+      msgEl.textContent = 'शाबाश! सैर पूरी हुई। अब नीचे आज का गोला टिक कर दीजिए।';
+    }
+  }
+  startBtn.addEventListener('click', function () {
+    if (timer) { // pause
+      stop(); startBtn.textContent = 'जारी रखें'; return;
+    }
+    if (remaining <= 0) remaining = minutes * 60;
+    msgEl.textContent = '';
+    endAt = Date.now() + remaining * 1000;
+    timer = setInterval(tick, 500);
+    startBtn.textContent = 'रोकें';
+  });
+  resetBtn.addEventListener('click', function () {
+    stop(); remaining = minutes * 60; show();
+    startBtn.textContent = 'शुरू करें'; msgEl.textContent = '';
+  });
+  chips.forEach(function (c) {
+    c.addEventListener('click', function () {
+      minutes = parseInt(c.getAttribute('data-min'), 10);
+      chips.forEach(function (x) { x.classList.remove('is-on'); });
+      c.classList.add('is-on');
+      stop(); remaining = minutes * 60; show();
+      startBtn.textContent = 'शुरू करें'; msgEl.textContent = '';
+    });
+  });
+
+  /* ---------- 7-din Tracker ---------- */
+  var KEY = 'mb_walk_days_v1';
+  var daysEl = document.getElementById('mb-days');
+  var streakEl = document.getElementById('mb-streak');
+  var names = ['रवि', 'सोम', 'मंगल', 'बुध', 'गुरु', 'शुक्र', 'शनि'];
+  var done = {};
+
+  try { done = JSON.parse(localStorage.getItem(KEY) || '{}') || {}; } catch (e) { done = {}; }
+
+  function key(d) {
+    return d.getFullYear() + '-' + String(d.getMonth() + 1).padStart(2, '0') + '-' + String(d.getDate()).padStart(2, '0');
+  }
+  function save() { try { localStorage.setItem(KEY, JSON.stringify(done)); } catch (e) {} }
+
+  function render() {
+    daysEl.innerHTML = '';
+    var today = new Date(), count = 0;
+    for (var i = 6; i >= 0; i--) {
+      var d = new Date(today.getFullYear(), today.getMonth(), today.getDate() - i);
+      var k = key(d), isToday = i === 0, isDone = !!done[k];
+      var b = document.createElement('button');
+      b.type = 'button';
+      b.className = 'mb-day' + (isDone ? ' is-done' : '') + (isToday ? ' is-today' : '');
+      b.setAttribute('aria-label', (isToday ? 'आज' : names[d.getDay()]) + (isDone ? ': सैर हो गई' : ': सैर बाकी'));
+      b.innerHTML = '<span class="mb-dot">' + (isDone ? '✓' : '') + '</span><span>' + (isToday ? 'आज' : names[d.getDay()]) + '</span>';
+      if (isToday) {
+        b.addEventListener('click', function () {
+          var kk = key(new Date());
+          if (done[kk]) { delete done[kk]; } else { done[kk] = 1; }
+          save(); render();
+        });
+      } else { b.disabled = true; }
+      if (isDone) count++;
+      daysEl.appendChild(b);
+    }
+    // lagatar din (aaj ya kal se peeche ki taraf)
+    var streak = 0, cur = new Date(today.getFullYear(), today.getMonth(), today.getDate());
+    if (!done[key(cur)]) cur.setDate(cur.getDate() - 1);
+    while (done[key(cur)]) { streak++; cur.setDate(cur.getDate() - 1); }
+    streakEl.textContent = count + '/7 दिन पूरे' + (streak > 1 ? ' | लगातार ' + streak + ' दिन' : '');
+  }
+  render();
+
+  /* ---------- WhatsApp Share ---------- */
+  var share = document.getElementById('mb-share');
+  var h1 = document.querySelector('main h1');
+  if (share && h1) {
+    var url = window.location.href.split('#')[0];
+    var text = h1.textContent.trim() + '\n' + url;
+    share.href = 'https://wa.me/?text=' + encodeURIComponent(text);
+  }
+})();
+</script>
+<!-- ===== ManthanBites: Walk Timer + 7-din Tracker + Share (END) ===== -->
 
   <h2>खाने के बाद सैर से जुड़े आम सवाल</h2>
 
