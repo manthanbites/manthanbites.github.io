@@ -231,6 +231,7 @@
         <li><a href="#meal-ideas">आसान Indian Dinner Ideas</a></li>
         <li><a href="#timing">Dinner का समय कैसे तय करें?</a></li>
         <li><a href="#observe">अपनी Dinner Routine को समझें</a></li>
+        <li><a href="#gap-tool">Dinner–Bedtime Gap कैलकुलेटर</a></li>
         <li><a href="#doctor">Doctor से कब सलाह लें?</a></li>
         <li><a href="#faq">अक्सर पूछे जाने वाले सवाल</a></li>
       </ol>
@@ -377,6 +378,113 @@
       </div>
     </section>
 
+    <!-- ===== ManthanBites: Dinner-Bedtime Gap Calculator (START) ===== -->
+    <section id="gap-tool" class="mb-gap" aria-labelledby="mb-gap-title">
+      <h2 id="mb-gap-title">अपना Dinner–Bedtime Gap जाँचें</h2>
+      <p class="mb-gap-lead">अपना Dinner का समय और लेटने (सोने) का समय भरिए। आपको दोनों के बीच का अंतर दिख जाएगा।</p>
+
+      <div class="mb-gap-box">
+        <div class="mb-gap-fields">
+          <label class="mb-gap-field">
+            <span>🍽️ Dinner का समय</span>
+            <input type="time" id="mb-gap-dinner" value="21:00">
+          </label>
+          <label class="mb-gap-field">
+            <span>🛏️ लेटने / सोने का समय</span>
+            <input type="time" id="mb-gap-bed" value="23:00">
+          </label>
+        </div>
+        <button type="button" class="mb-gap-btn" id="mb-gap-go">अंतर देखें</button>
+
+        <div class="mb-gap-result" id="mb-gap-result" aria-live="polite" hidden>
+          <div class="mb-gap-big" id="mb-gap-big"></div>
+          <div class="mb-gap-bar" aria-hidden="true"><span id="mb-gap-fill"></span><i title="3 घंटे"></i></div>
+          <p class="mb-gap-text" id="mb-gap-text"></p>
+        </div>
+        <p class="mb-gap-small">यह सिर्फ़ समझने का एक आसान साधन है, कोई Medical सलाह नहीं। आपकी जानकारी कहीं भेजी या सेव नहीं होती।</p>
+      </div>
+    </section>
+
+    <style>
+    .mb-gap-lead{margin-bottom:14px!important}
+    .mb-gap-box{padding:20px;border:1px solid var(--mb-border);border-radius:18px;background:#fff}
+    .mb-gap-fields{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:14px}
+    .mb-gap-field{display:flex;flex-direction:column;gap:6px;font-size:14px;font-weight:700;color:var(--mb-green)}
+    .mb-gap-field input{min-height:46px;padding:8px 12px;border:1.5px solid #b8c7bf;border-radius:10px;font:inherit;font-size:17px;color:var(--mb-text);background:#fff}
+    .mb-gap-field input:focus-visible,.mb-gap-btn:focus-visible,.mb-vote-btn:focus-visible{outline:3px solid #f59e0b;outline-offset:2px}
+    .mb-gap-btn{min-height:46px;padding:10px 26px;border:0;border-radius:999px;background:#16a34a;color:#fff;font:inherit;font-weight:700;cursor:pointer}
+    .mb-gap-btn:hover{background:#12813b}
+    .mb-gap-result{margin-top:18px;padding:16px;border-radius:14px;background:var(--mb-green-light)}
+    .mb-gap-big{font-size:clamp(24px,5vw,32px);font-weight:800;color:var(--mb-green);margin-bottom:10px}
+    .mb-gap-bar{position:relative;height:12px;border-radius:20px;background:#d6e6da;overflow:visible;margin-bottom:6px}
+    .mb-gap-bar span{display:block;height:100%;width:0;border-radius:20px;background:#43815e;transition:width .35s ease}
+    .mb-gap-bar i{position:absolute;top:-4px;bottom:-4px;left:25%;width:2px;background:#173f35}
+    .mb-gap-text{margin:10px 0 0!important;font-size:15px!important}
+    .mb-gap-small{margin:12px 0 0!important;font-size:12.5px!important;color:var(--mb-muted)}
+    .mb-vote{margin:32px 0 8px;padding:20px;border:1px solid var(--mb-border);border-radius:18px;background:#fff;text-align:center}
+    .mb-vote h2{margin:0 0 12px;font-size:clamp(19px,3vw,24px)}
+    .mb-vote-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+    .mb-vote-btn{min-height:46px;padding:10px 22px;border-radius:999px;border:1.5px solid #173f35;background:#fff;color:#173f35;font:inherit;font-weight:700;cursor:pointer}
+    .mb-vote-btn:hover{background:#eef3f0}
+    .mb-vote-btn.is-picked{background:#173f35;color:#fff}
+    .mb-vote-msg{min-height:24px;margin:12px 0 0!important;font-weight:700;color:#12813b}
+    @media(max-width:650px){.mb-gap-fields{grid-template-columns:1fr}.mb-gap-box{padding:16px}}
+    </style>
+
+    <script>
+    (function () {
+      var dinner = document.getElementById('mb-gap-dinner');
+      var bed = document.getElementById('mb-gap-bed');
+      var go = document.getElementById('mb-gap-go');
+      var box = document.getElementById('mb-gap-result');
+      var big = document.getElementById('mb-gap-big');
+      var fill = document.getElementById('mb-gap-fill');
+      var text = document.getElementById('mb-gap-text');
+      if (!dinner || !bed || !go) return;
+
+      function toMin(v) {
+        var p = (v || '').split(':');
+        if (p.length < 2) return NaN;
+        return parseInt(p[0], 10) * 60 + parseInt(p[1], 10);
+      }
+      function calc() {
+        var d = toMin(dinner.value), b = toMin(bed.value);
+        if (isNaN(d) || isNaN(b)) {
+          box.hidden = false;
+          big.textContent = 'समय भरिए';
+          fill.style.width = '0';
+          text.textContent = 'कृपया Dinner और लेटने, दोनों का समय चुनिए।';
+          return;
+        }
+        var gap = (b - d + 1440) % 1440; // आधी रात पार करने पर भी सही
+        var h = Math.floor(gap / 60), m = gap % 60;
+        var label = h + ' घंटे' + (m ? ' ' + m + ' मिनट' : '');
+        if (gap === 0) label = '0 मिनट';
+        big.textContent = label;
+        // 3 घंटे = बार का 25% निशान; बार 12 घंटे तक दिखाता है
+        fill.style.width = Math.min(100, (gap / 720) * 100) + '%';
+
+        var msg;
+        if (gap > 600) {
+          msg = 'अंतर काफ़ी लंबा है। एक बार जाँच लीजिए कि Dinner और सोने का समय (AM/PM) सही चुना है।';
+        } else if (gap < 180) {
+          msg = 'आपका अंतर 3 घंटे से कम है। अगर आपको रात में Heartburn या खट्टी डकार होती है, तो लेख के अनुसार लेटने से पहले अंतर बढ़ाकर देखना मदद कर सकता है। NIDDK Night-time GERD Symptoms में लगभग 3 घंटे का अंतर सुझाता है। अगर आपको कोई लक्षण नहीं होते, तो यह सबके लिए ज़रूरी नियम नहीं है। हल्का Portion और खाने के बाद सीधे बैठना भी मदद कर सकता है।';
+        } else {
+          msg = 'आपका अंतर लगभग 3 घंटे या उससे ज़्यादा है। अगर इसके बाद भी रात में लक्षण होते हैं, तो Meal Size और अपने Food Triggers पर ध्यान दीजिए, और बार-बार परेशानी हो तो Doctor से सलाह लीजिए।';
+        }
+        text.textContent = msg;
+        box.hidden = false;
+        try {
+          if (typeof gtag === 'function') {
+            gtag('event', 'gap_calculator_used', { gap_hours: Math.round(gap / 6) / 10 });
+          }
+        } catch (e) {}
+      }
+      go.addEventListener('click', calc);
+    })();
+    </script>
+    <!-- ===== ManthanBites: Dinner-Bedtime Gap Calculator (END) ===== -->
+
     <section id="doctor">
       <h2>8. Doctor से कब सलाह लेनी चाहिए?</h2>
       <p>कभी-कभी Acidity होना और बार-बार लक्षण होना अलग बातें हैं। अगर Heartburn अक्सर होता है, रात में नींद खराब करता है या Lifestyle Changes के बाद भी ठीक नहीं होता, तो Doctor से सलाह लें।</p>
@@ -451,6 +559,64 @@
     </section>
 
     <p class="disc">अस्वीकरण: यह लेख केवल सामान्य शैक्षणिक जानकारी के लिए है। यह व्यक्तिगत Medical, Nutrition या Dietetic Advice का विकल्प नहीं है। किसी बीमारी, दवा, लगातार लक्षण या विशेष Dietary आवश्यकता के लिए योग्य Doctor या Registered Dietitian से सलाह लें। <a href="disclaimer.html">Health Disclaimer</a></p>
+
+    <!-- ===== ManthanBites: Kya ye lekh kaam ka tha? (START) ===== -->
+    <section class="mb-vote" aria-labelledby="mb-vote-title">
+      <h2 id="mb-vote-title">क्या यह लेख आपके काम आया?</h2>
+      <div class="mb-vote-row" id="mb-vote-row">
+        <button type="button" class="mb-vote-btn" data-vote="haan">👍 हाँ</button>
+        <button type="button" class="mb-vote-btn" data-vote="thoda">🙂 थोड़ा</button>
+        <button type="button" class="mb-vote-btn" data-vote="nahi">👎 नहीं</button>
+      </div>
+      <p class="mb-vote-msg" id="mb-vote-msg" aria-live="polite"></p>
+    </section>
+    <script>
+    (function () {
+      var row = document.getElementById('mb-vote-row');
+      var msg = document.getElementById('mb-vote-msg');
+      if (!row || !msg) return;
+      var KEY = 'mb_helpful:' + location.pathname;
+      var btns = row.querySelectorAll('.mb-vote-btn');
+      var replies = {
+        haan: 'धन्यवाद! 🙏 आज अपना Dinner–Bedtime Gap एक बार देखिए।',
+        thoda: 'धन्यवाद! 🙏 अगर कोई बात और साफ़ समझाई जा सकती है, तो हमें बताइए।',
+        nahi: 'बताने के लिए धन्यवाद। आपको क्या कमी लगी?'
+      };
+      function show(v) {
+        btns.forEach(function (b) {
+          b.classList.toggle('is-picked', b.getAttribute('data-vote') === v);
+          b.disabled = true;
+        });
+        msg.textContent = replies[v] || '';
+        if (v !== 'haan') {
+          var t = document.querySelector('main h1');
+          var text = 'नमस्ते ManthanBites, मैंने यह लेख पढ़ा: ' + (t ? t.textContent.trim() : '') +
+                     '\nमुझे लगा कि इसमें यह कमी है / यह बात और साफ़ होनी चाहिए:';
+          var a = document.createElement('a');
+          a.href = 'https://wa.me/919286688044?text=' + encodeURIComponent(text);
+          a.target = '_blank'; a.rel = 'noopener';
+          a.textContent = ' WhatsApp पर बताइए';
+          msg.appendChild(a);
+        }
+      }
+      var saved = null;
+      try { saved = localStorage.getItem(KEY); } catch (e) {}
+      if (saved) show(saved);
+      btns.forEach(function (b) {
+        b.addEventListener('click', function () {
+          var v = b.getAttribute('data-vote');
+          try { localStorage.setItem(KEY, v); } catch (e) {}
+          try {
+            if (typeof gtag === 'function') {
+              gtag('event', 'article_helpful', { vote: v, article_path: location.pathname });
+            }
+          } catch (e) {}
+          show(v);
+        });
+      });
+    })();
+    </script>
+    <!-- ===== ManthanBites: Kya ye lekh kaam ka tha? (END) ===== -->
 
     <div class="share-row" aria-label="लेख साझा करें">
       <a href="https://wa.me/?text=रात%20को%20देर%20से%20खाना%20-%20ManthanBites%20https%3A%2F%2Fmanthanbites.github.io%2Fraat-ko-late-khana-sahi-ya-galat.html" target="_blank" rel="noopener">WhatsApp</a>
