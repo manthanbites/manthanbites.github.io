@@ -68,6 +68,40 @@
   }
   </script>
 <style>.hero-image{margin:24px 0}.hero-image img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:17px}.hero-image figcaption{font-size:12px;color:var(--mb-muted,#5b6a62);margin-top:8px;text-align:center}</style>
+<style>
+/* ManthanBites: urine-colour guide, glass tracker, helpful vote */
+.mb-tool{margin:28px 0;padding:clamp(18px,4vw,26px);border:1px solid rgba(23,63,53,.14);border-radius:18px;background:#f5f8f6}
+.mb-tool h2{margin:0 0 6px;color:#173f35}
+.mb-tool-lead{margin:0 0 14px;line-height:1.7}
+.mb-small{margin:10px 0 0;font-size:12.5px;color:#5b6a62;line-height:1.6}
+.mb-swatches{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.mb-swatch{display:flex;flex-direction:column;align-items:center;gap:8px;padding:10px 6px;border:2px solid transparent;border-radius:14px;background:#fff;font:inherit;font-size:13px;color:#173f35;cursor:pointer}
+.mb-swatch i{display:block;width:100%;height:44px;border-radius:10px;border:1px solid rgba(0,0,0,.12)}
+.mb-swatch[aria-pressed="true"]{border-color:#173f35;font-weight:700}
+.mb-swatch:focus-visible,.mb-btn:focus-visible,.mb-goal input:focus-visible,.mb-vote-btn:focus-visible{outline:3px solid #f59e0b;outline-offset:2px}
+.mb-answer{margin-top:14px;padding:14px 16px;border-radius:12px;background:#fff;line-height:1.7}
+.mb-count{font-size:clamp(28px,6vw,38px);font-weight:800;color:#173f35;text-align:center;margin:4px 0}
+.mb-count small{display:block;font-size:14px;font-weight:600;color:#5b6a62}
+.mb-bar{height:12px;border-radius:20px;background:#d6e6da;overflow:hidden;margin:10px 0 14px}
+.mb-bar span{display:block;height:100%;width:0;background:#43815e;border-radius:20px;transition:width .3s ease}
+.mb-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap;margin:8px 0}
+.mb-btn{min-height:46px;padding:10px 22px;border-radius:999px;border:0;background:#16a34a;color:#fff;font:inherit;font-weight:700;cursor:pointer}
+.mb-btn:hover{background:#12813b}
+.mb-btn-ghost{background:#fff;color:#173f35;border:1.5px solid #173f35}
+.mb-btn-ghost:hover{background:#eef3f0}
+.mb-goal{display:flex;align-items:center;justify-content:center;gap:8px;flex-wrap:wrap;margin-top:6px;font-size:14px;color:#173f35;font-weight:600}
+.mb-goal input{width:76px;min-height:42px;padding:6px 10px;border:1.5px solid #b8c7bf;border-radius:10px;font:inherit;font-size:16px;text-align:center}
+.mb-track-msg{min-height:24px;margin:10px 0 0;text-align:center;font-weight:700;color:#12813b}
+.mb-vote{margin:28px 0 8px;padding:20px;border:1px solid rgba(23,63,53,.14);border-radius:18px;background:#fff;text-align:center}
+.mb-vote h2{margin:0 0 12px;color:#173f35;font-size:clamp(19px,3vw,24px)}
+.mb-vote-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.mb-vote-btn{min-height:46px;padding:10px 22px;border-radius:999px;border:1.5px solid #173f35;background:#fff;color:#173f35;font:inherit;font-weight:700;cursor:pointer}
+.mb-vote-btn:hover{background:#eef3f0}
+.mb-vote-btn.is-picked{background:#173f35;color:#fff}
+.mb-vote-msg{min-height:24px;margin:12px 0 0;font-weight:700;color:#12813b}
+.mb-vote-msg a{color:#173f35}
+@media(max-width:560px){.mb-swatches{grid-template-columns:repeat(2,1fr)}}
+</style>
 </head>
 
 <body>
@@ -278,6 +312,49 @@
     Dehydration का निदान नहीं किया जा सकता।
   </p>
 
+  <!-- ===== ManthanBites: Urine colour guide (START) ===== -->
+  <section class="mb-tool" id="rang-tool" aria-labelledby="mb-rang-title">
+    <h2 id="mb-rang-title">आज आपके पेशाब का रंग कैसा था?</h2>
+    <p class="mb-tool-lead">नीचे से सबसे मिलता-जुलता रंग चुनिए। आपको सामान्य संकेत और अगला कदम दिखेगा।</p>
+
+    <div class="mb-swatches" id="mb-swatches" role="group" aria-label="पेशाब का रंग चुनें">
+      <button type="button" class="mb-swatch" data-k="light" aria-pressed="false"><i style="background:#f6efb0"></i>बहुत हल्का पीला</button>
+      <button type="button" class="mb-swatch" data-k="yellow" aria-pressed="false"><i style="background:#f1d34d"></i>पीला</button>
+      <button type="button" class="mb-swatch" data-k="dark" aria-pressed="false"><i style="background:#d9a21b"></i>गहरा पीला</button>
+      <button type="button" class="mb-swatch" data-k="amber" aria-pressed="false"><i style="background:#a45f12"></i>भूरा / अंबर</button>
+    </div>
+
+    <div class="mb-answer" id="mb-rang-answer" aria-live="polite" hidden></div>
+    <p class="mb-small">रंग देखकर Dehydration का निदान नहीं हो सकता। दवाएँ, Supplements (खासकर विटामिन B) और कुछ खाद्य पदार्थ भी रंग बदल सकते हैं। आपकी चुनी हुई जानकारी कहीं भेजी या सेव नहीं होती।</p>
+  </section>
+
+  <script>
+  (function () {
+    var wrap = document.getElementById('mb-swatches');
+    var box = document.getElementById('mb-rang-answer');
+    if (!wrap || !box) return;
+    var msgs = {
+      light: 'यह आमतौर पर पर्याप्त Hydration का अच्छा संकेत माना जाता है। प्यास के हिसाब से पानी पीते रहिए, ज़बरदस्ती ज़्यादा पीने की ज़रूरत नहीं है।',
+      yellow: 'यह भी सामान्य दायरे में हो सकता है। अगर आपने कम तरल पदार्थ लिए हैं या गर्मी/पसीना ज़्यादा रहा है, तो अगले कुछ घंटों में पानी या दूसरे तरल पदार्थ ले सकते हैं।',
+      dark: 'गहरा पीला रंग कभी-कभी शरीर में पानी की कमी का संकेत हो सकता है। आज कुछ तरल पदार्थ बढ़ाकर देखिए। अगर रंग लगातार गहरा रहे, पेशाब बहुत कम आए या चक्कर और असामान्य थकान हो, तो डॉक्टर से सलाह लीजिए।',
+      amber: 'भूरा या अंबर रंग सिर्फ़ पानी की कमी से भी हो सकता है, लेकिन दवा, खाने या दूसरी वजहों से भी। अगर यह रंग बना रहे, या साथ में दर्द, बुखार, बहुत कम पेशाब या खून जैसा रंग हो, तो जल्द डॉक्टर को दिखाइए। अगर आपको Kidney, Heart या Liver की बीमारी है और तरल पदार्थों की सीमा तय है, तो डॉक्टर की बात ही मानिए।'
+    };
+    var btns = wrap.querySelectorAll('.mb-swatch');
+    btns.forEach(function (b) {
+      b.addEventListener('click', function () {
+        var k = b.getAttribute('data-k');
+        btns.forEach(function (x) { x.setAttribute('aria-pressed', x === b ? 'true' : 'false'); });
+        box.textContent = msgs[k] || '';
+        box.hidden = false;
+        try {
+          if (typeof gtag === 'function') { gtag('event', 'urine_color_guide_used', { color: k }); }
+        } catch (e) {}
+      });
+    });
+  })();
+  </script>
+  <!-- ===== ManthanBites: Urine colour guide (END) ===== -->
+
   <h2>6. Hydration के लिए कौन से पेय और खाद्य पदार्थ मददगार हैं?</h2>
 
   <p>
@@ -330,6 +407,101 @@
       समझना है।
     </p>
   </div>
+
+  <!-- ===== ManthanBites: Glass tracker (START) ===== -->
+  <section class="mb-tool" id="glass-tool" aria-labelledby="mb-glass-title">
+    <h2 id="mb-glass-title">आज का तरल पदार्थ ट्रैकर</h2>
+    <p class="mb-tool-lead">हर गिलास पानी (या चाय, दूध, छाछ जैसे पेय) के बाद बटन दबाइए। एक गिलास को लगभग 250 ml माना गया है।</p>
+
+    <div class="mb-count" id="mb-count">0 गिलास<small id="mb-ml">लगभग 0 ml</small></div>
+    <div class="mb-bar" aria-hidden="true"><span id="mb-fill"></span></div>
+
+    <div class="mb-row">
+      <button type="button" class="mb-btn" id="mb-plus">+ एक गिलास</button>
+      <button type="button" class="mb-btn mb-btn-ghost" id="mb-minus">− एक कम</button>
+      <button type="button" class="mb-btn mb-btn-ghost" id="mb-clear">साफ़ करें</button>
+    </div>
+
+    <label class="mb-goal">
+      मेरा आज का अंदाज़ा (गिलास):
+      <input type="number" id="mb-goal" min="1" max="20" step="1" value="8" inputmode="numeric">
+    </label>
+    <p class="mb-track-msg" id="mb-track-msg" aria-live="polite"></p>
+
+    <p class="mb-small">8 गिलास (करीब 2 लीटर, अन्य पेय सहित) ICMR-NIN का सामान्य सुझाव है, हर किसी के लिए ज़रूरी लक्ष्य नहीं। गर्मी, पसीना और Exercise में ज़रूरत बढ़ सकती है। अगर डॉक्टर ने आपके लिए तरल पदार्थों की सीमा तय की है, तो अपना अंदाज़ा उसी के हिसाब से रखिए। यह जानकारी सिर्फ़ आपके फ़ोन के ब्राउज़र में सेव होती है और हर नए दिन शून्य से शुरू होती है।</p>
+  </section>
+
+  <script>
+  (function () {
+    var KEY = 'mb_water_v1';
+    var countEl = document.getElementById('mb-count');
+    var mlEl = document.getElementById('mb-ml');
+    var fill = document.getElementById('mb-fill');
+    var msg = document.getElementById('mb-track-msg');
+    var goalEl = document.getElementById('mb-goal');
+    var plus = document.getElementById('mb-plus');
+    var minus = document.getElementById('mb-minus');
+    var clear = document.getElementById('mb-clear');
+    if (!countEl || !plus) return;
+
+    function pad(n) { return String(n).padStart(2, '0'); }
+    function today() {
+      var d = new Date();
+      return d.getFullYear() + '-' + pad(d.getMonth() + 1) + '-' + pad(d.getDate());
+    }
+    function clamp(v, lo, hi, dflt) {
+      v = parseInt(v, 10);
+      if (isNaN(v)) return dflt;
+      return Math.min(hi, Math.max(lo, v));
+    }
+
+    var state = { day: today(), count: 0, goal: 8 };
+    try {
+      var s = JSON.parse(localStorage.getItem(KEY) || 'null');
+      if (s && typeof s === 'object') {
+        state.goal = clamp(s.goal, 1, 20, 8);
+        if (s.day === today()) state.count = clamp(s.count, 0, 30, 0);
+      }
+    } catch (e) {}
+
+    function save() { try { localStorage.setItem(KEY, JSON.stringify(state)); } catch (e) {} }
+
+    function render() {
+      countEl.firstChild.nodeValue = state.count + ' गिलास';
+      mlEl.textContent = 'लगभग ' + (state.count * 250) + ' ml';
+      fill.style.width = Math.min(100, (state.count / state.goal) * 100) + '%';
+      goalEl.value = state.goal;
+      if (state.count >= state.goal) {
+        msg.textContent = 'आपका आज का अंदाज़ा पूरा हुआ। अब ज़बरदस्ती पानी पीने की ज़रूरत नहीं, प्यास के हिसाब से पिएँ।';
+      } else if (state.count > 0) {
+        msg.textContent = 'बढ़िया चल रहा है। दिनभर थोड़ा-थोड़ा पीते रहिए।';
+      } else {
+        msg.textContent = '';
+      }
+    }
+
+    plus.addEventListener('click', function () {
+      state.day = today();
+      state.count = Math.min(30, state.count + 1);
+      save(); render();
+    });
+    minus.addEventListener('click', function () {
+      state.day = today();
+      state.count = Math.max(0, state.count - 1);
+      save(); render();
+    });
+    clear.addEventListener('click', function () {
+      state.day = today(); state.count = 0;
+      save(); render();
+    });
+    goalEl.addEventListener('change', function () {
+      state.goal = clamp(goalEl.value, 1, 20, 8);
+      save(); render();
+    });
+    render();
+  })();
+  </script>
+  <!-- ===== ManthanBites: Glass tracker (END) ===== -->
 
   <h2>9. अक्सर पूछे जाने वाले सवाल (FAQs)</h2>
 
@@ -479,6 +651,64 @@
     अपने डॉक्टर या योग्य Dietitian की सलाह का पालन करें।
     <a href="disclaimer.html">स्वास्थ्य संबंधी Disclaimer</a>
   </p>
+
+  <!-- ===== ManthanBites: Kya ye lekh kaam ka tha? (START) ===== -->
+  <section class="mb-vote" aria-labelledby="mb-vote-title">
+    <h2 id="mb-vote-title">क्या यह लेख आपके काम आया?</h2>
+    <div class="mb-vote-row" id="mb-vote-row">
+      <button type="button" class="mb-vote-btn" data-vote="haan">👍 हाँ</button>
+      <button type="button" class="mb-vote-btn" data-vote="thoda">🙂 थोड़ा</button>
+      <button type="button" class="mb-vote-btn" data-vote="nahi">👎 नहीं</button>
+    </div>
+    <p class="mb-vote-msg" id="mb-vote-msg" aria-live="polite"></p>
+  </section>
+  <script>
+  (function () {
+    var row = document.getElementById('mb-vote-row');
+    var msg = document.getElementById('mb-vote-msg');
+    if (!row || !msg) return;
+    var KEY = 'mb_helpful:' + location.pathname;
+    var btns = row.querySelectorAll('.mb-vote-btn');
+    var replies = {
+      haan: 'धन्यवाद! 🙏 आज पानी की बोतल अपने पास रखिए।',
+      thoda: 'धन्यवाद! 🙏 अगर कोई बात और साफ़ समझाई जा सकती है, तो हमें बताइए।',
+      nahi: 'बताने के लिए धन्यवाद। आपको क्या कमी लगी?'
+    };
+    function show(v) {
+      btns.forEach(function (b) {
+        b.classList.toggle('is-picked', b.getAttribute('data-vote') === v);
+        b.disabled = true;
+      });
+      msg.textContent = replies[v] || '';
+      if (v !== 'haan') {
+        var t = document.querySelector('main h1');
+        var text = 'नमस्ते ManthanBites, मैंने यह लेख पढ़ा: ' + (t ? t.textContent.trim() : '') +
+                   '\nमुझे लगा कि इसमें यह कमी है / यह बात और साफ़ होनी चाहिए:';
+        var a = document.createElement('a');
+        a.href = 'https://wa.me/919286688044?text=' + encodeURIComponent(text);
+        a.target = '_blank'; a.rel = 'noopener';
+        a.textContent = ' WhatsApp पर बताइए';
+        msg.appendChild(a);
+      }
+    }
+    var saved = null;
+    try { saved = localStorage.getItem(KEY); } catch (e) {}
+    if (saved) show(saved);
+    btns.forEach(function (b) {
+      b.addEventListener('click', function () {
+        var v = b.getAttribute('data-vote');
+        try { localStorage.setItem(KEY, v); } catch (e) {}
+        try {
+          if (typeof gtag === 'function') {
+            gtag('event', 'article_helpful', { vote: v, article_path: location.pathname });
+          }
+        } catch (e) {}
+        show(v);
+      });
+    });
+  })();
+  </script>
+  <!-- ===== ManthanBites: Kya ye lekh kaam ka tha? (END) ===== -->
 
 </main>
 
