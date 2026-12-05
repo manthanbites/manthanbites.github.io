@@ -209,7 +209,30 @@
     </p>
   </div>
 
-  <h2>1. शोध क्या कहता है?</h2>
+  <style>
+  .mb-toc{margin:22px 0;padding:16px 18px;border:1px solid rgba(23,63,53,.14);border-radius:14px;background:#f5f8f6}
+  .mb-toc strong{display:block;margin-bottom:8px;color:#173f35}
+  .mb-toc ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+  .mb-toc a{display:inline-block;padding:7px 14px;border-radius:999px;background:#fff;border:1px solid rgba(23,63,53,.2);color:#173f35;font-size:14px;font-weight:600;text-decoration:none}
+  .mb-toc a:hover{background:#173f35;color:#fff}
+  html{scroll-behavior:smooth}
+  #shodh,#seemayen,#kitni-der,#kab,#kaise,#doctor,#faq,#mb-tools-title{scroll-margin-top:84px}
+  </style>
+  <nav class="mb-toc" aria-label="इस लेख में">
+    <strong>इस लेख में</strong>
+    <ul>
+      <li><a href="#shodh">शोध क्या कहता है</a></li>
+      <li><a href="#seemayen">सीमाएँ</a></li>
+      <li><a href="#kitni-der">कितनी देर</a></li>
+      <li><a href="#kab">कब चलें</a></li>
+      <li><a href="#kaise">कैसे अपनाएँ</a></li>
+      <li><a href="#doctor">डॉक्टर की सलाह</a></li>
+      <li><a href="#mb-tools-title">सैर का टाइमर</a></li>
+      <li><a href="#faq">आम सवाल</a></li>
+    </ul>
+  </nav>
+
+  <h2 id="shodh">1. शोध क्या कहता है?</h2>
 
   <p>
     खाना खाने के बाद शरीर में Blood Sugar यानी Glucose का स्तर बढ़ता है और फिर
@@ -235,7 +258,7 @@
     ज़्यादा अंतर रहा, असर उतना कमज़ोर होता दिखा।
   </p>
 
-  <h2>2. इस शोध की सीमाएँ</h2>
+  <h2 id="seemayen">2. इस शोध की सीमाएँ</h2>
 
   <p>
     ये अध्ययन <strong>कुछ ही घंटों के असर</strong> को नापते हैं। इनसे यह साबित
@@ -250,7 +273,7 @@
     चाहिए।
   </p>
 
-  <h2>3. कितनी देर चलें?</h2>
+  <h2 id="kitni-der">3. कितनी देर चलें?</h2>
 
   <p>
     समीक्षा किए गए अध्ययनों में 2–5 मिनट के छोटे ब्रेक भी थे, और कुछ में लगभग
@@ -270,7 +293,7 @@
     कुल गतिविधि का एक हिस्सा बन सकती है।
   </p>
 
-  <h2>4. कब चलें?</h2>
+  <h2 id="kab">4. कब चलें?</h2>
 
   <p>
     2023 की समीक्षा के अनुसार खाने के बाद जितनी जल्दी हल्की सैर शुरू की गई,
@@ -285,7 +308,7 @@
     कि आप आराम से और नियमित रूप से चल सकें।
   </p>
 
-  <h2>5. रोज़ की ज़िंदगी में कैसे अपनाएँ?</h2>
+  <h2 id="kaise">5. रोज़ की ज़िंदगी में कैसे अपनाएँ?</h2>
 
   <ul>
     <li>दोपहर के खाने के बाद सीधे कुर्सी पर बैठने की जगह गलियारे या सीढ़ियों तक एक छोटा चक्कर लगाएँ।</li>
@@ -307,7 +330,7 @@
     </p>
   </div>
 
-  <div class="box doctor">
+  <div class="box doctor" id="doctor">
     <h3>डॉक्टर से कब सलाह लें?</h3>
     <p>
       अगर आपको Diabetes है और आप Insulin या Blood Sugar घटाने वाली दवाइयाँ लेते
@@ -498,7 +521,7 @@
 </script>
 <!-- ===== ManthanBites: Walk Timer + 7-din Tracker + Share (END) ===== -->
 
-  <h2>खाने के बाद सैर से जुड़े आम सवाल</h2>
+  <h2 id="faq">खाने के बाद सैर से जुड़े आम सवाल</h2>
 
   <h3>खाने के बाद कितनी देर टहलना चाहिए?</h3>
   <p>
@@ -574,11 +597,83 @@
   </p>
 
 
+  <!-- ===== ManthanBites: Kya ye lekh kaam ka tha? (START) ===== -->
+  <section class="mb-helpful" aria-labelledby="mb-helpful-title">
+    <h2 id="mb-helpful-title">क्या यह लेख आपके काम आया?</h2>
+    <div class="mb-helpful-row" id="mb-helpful-row">
+      <button type="button" class="mb-helpful-btn" data-vote="haan">👍 हाँ</button>
+      <button type="button" class="mb-helpful-btn" data-vote="thoda">🙂 थोड़ा</button>
+      <button type="button" class="mb-helpful-btn" data-vote="nahi">👎 नहीं</button>
+    </div>
+    <p class="mb-helpful-msg" id="mb-helpful-msg" aria-live="polite"></p>
+  </section>
+  <style>
+  .mb-helpful{margin:32px 0 8px;padding:20px;border:1px solid rgba(23,63,53,.14);border-radius:18px;background:#fff;text-align:center}
+  .mb-helpful h2{margin:0 0 12px;color:#173f35;font-size:clamp(19px,3vw,24px)}
+  .mb-helpful-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+  .mb-helpful-btn{min-height:46px;padding:10px 22px;border-radius:999px;border:1.5px solid #173f35;background:#fff;color:#173f35;font:inherit;font-weight:700;cursor:pointer}
+  .mb-helpful-btn:hover{background:#eef3f0}
+  .mb-helpful-btn.is-picked{background:#173f35;color:#fff}
+  .mb-helpful-btn:focus-visible{outline:3px solid #f59e0b;outline-offset:2px}
+  .mb-helpful-msg{min-height:24px;margin:12px 0 0;font-weight:700;color:#12813b}
+  .mb-helpful-msg a{color:#173f35}
+  </style>
+  <script>
+  (function () {
+    var row = document.getElementById('mb-helpful-row');
+    var msg = document.getElementById('mb-helpful-msg');
+    if (!row || !msg) return;
+    var KEY = 'mb_helpful:' + location.pathname;
+    var btns = row.querySelectorAll('.mb-helpful-btn');
+    var replies = {
+      haan: 'धन्यवाद! 🙏 आज रात खाने के बाद 5 मिनट ज़रूर टहलिए।',
+      thoda: 'धन्यवाद! 🙏 अगर कोई बात और साफ़ समझाई जा सकती है, तो हमें बताइए।',
+      nahi: 'बताने के लिए धन्यवाद। आपको क्या कमी लगी?'
+    };
+    function show(v) {
+      btns.forEach(function (b) {
+        b.classList.toggle('is-picked', b.getAttribute('data-vote') === v);
+        b.disabled = true;
+      });
+      msg.textContent = replies[v] || '';
+      if (v !== 'haan') {
+        var t = document.querySelector('main h1');
+        var text = 'नमस्ते ManthanBites, मैंने यह लेख पढ़ा: ' + (t ? t.textContent.trim() : '') +
+                   '\nमुझे लगा कि इसमें यह कमी है / यह बात और साफ़ होनी चाहिए:';
+        var a = document.createElement('a');
+        a.href = 'https://wa.me/919286688044?text=' + encodeURIComponent(text);
+        a.target = '_blank'; a.rel = 'noopener';
+        a.textContent = ' WhatsApp पर बताइए';
+        msg.appendChild(a);
+      }
+    }
+    var saved = null;
+    try { saved = localStorage.getItem(KEY); } catch (e) {}
+    if (saved) show(saved);
+    btns.forEach(function (b) {
+      b.addEventListener('click', function () {
+        var v = b.getAttribute('data-vote');
+        try { localStorage.setItem(KEY, v); } catch (e) {}
+        try {
+          if (typeof gtag === 'function') {
+            gtag('event', 'article_helpful', { vote: v, article_path: location.pathname });
+          }
+        } catch (e) {}
+        show(v);
+      });
+    });
+  })();
+  </script>
+  <!-- ===== ManthanBites: Kya ye lekh kaam ka tha? (END) ===== -->
+
   <section class="mb-feedback" aria-labelledby="mb-feedback-title">
     <h2 id="mb-feedback-title">आपकी राय हमारे लिए महत्वपूर्ण है!</h2>
     <p>
-      क्या इस लेख से आपको कुछ नया सीखने को मिला? आपके मन में कोई सवाल,
-      सुझाव या अनुभव है? हमसे WhatsApp पर साझा करें।
+      आप खाने के बाद कहाँ टहलते हैं: छत, आँगन या गली में? और कितनी देर?
+      अपना अनुभव, सवाल या सुझाव हमसे WhatsApp पर साझा करें।
+    </p>
+    <p class="mb-feedback-note" style="margin-top:-6px">
+      कृपया दवाइयों या Blood Sugar की व्यक्तिगत सलाह के लिए अपने डॉक्टर से पूछें।
     </p>
     <a class="mb-feedback-button"
        id="mb-article-feedback"
