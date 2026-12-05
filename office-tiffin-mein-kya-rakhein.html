@@ -62,6 +62,37 @@
 
   <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='16' fill='%23173f35'/%3E%3Ctext x='32' y='45' text-anchor='middle' font-size='38' font-family='Georgia,serif' fill='%23fff'%3EM%3C/text%3E%3C/svg%3E">
 <style>.hero-image{margin:24px 0}.hero-image img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:17px}.hero-image figcaption{font-size:12px;color:var(--mb-muted,#5b6a62);margin-top:8px;text-align:center}</style>
+<style>
+/* ManthanBites: tiffin builder + helpful vote */
+.mb-tool{margin:28px 0;padding:clamp(18px,4vw,26px);border:1px solid rgba(23,63,53,.14);border-radius:18px;background:#f5f8f6}
+.mb-tool h2{margin:0 0 6px;color:#173f35}
+.mb-tool-lead{margin:0 0 14px;line-height:1.7}
+.mb-small{margin:10px 0 0;font-size:12.5px;color:#5b6a62;line-height:1.6}
+.mb-idea{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:16px;padding:14px;border-radius:14px;background:#fff}
+.mb-idea-text{flex:1 1 220px;font-weight:700;color:#173f35;line-height:1.6}
+.mb-btn{min-height:46px;padding:10px 22px;border-radius:999px;border:0;background:#16a34a;color:#fff;font:inherit;font-weight:700;cursor:pointer}
+.mb-btn:hover{background:#12813b}
+.mb-btn-ghost{background:#fff;color:#173f35;border:1.5px solid #173f35}
+.mb-btn-ghost:hover{background:#eef3f0}
+.mb-group{margin:0 0 14px}
+.mb-group-title{display:block;margin:0 0 8px;font-weight:700;color:#173f35}
+.mb-chips{display:flex;flex-wrap:wrap;gap:8px}
+.mb-chip{min-height:42px;padding:8px 16px;border-radius:999px;border:1.5px solid #173f35;background:#fff;color:#173f35;font:inherit;font-size:14.5px;font-weight:600;cursor:pointer}
+.mb-chip[aria-pressed="true"]{background:#173f35;color:#fff}
+.mb-chip:focus-visible,.mb-btn:focus-visible,.mb-vote-btn:focus-visible{outline:3px solid #f59e0b;outline-offset:2px}
+.mb-result{margin-top:16px;padding:16px;border-radius:14px;background:#fff;line-height:1.75}
+.mb-result strong{color:#173f35}
+.mb-result p{margin:0 0 8px}
+.mb-result p:last-child{margin-bottom:0}
+.mb-vote{margin:28px 0 8px;padding:20px;border:1px solid rgba(23,63,53,.14);border-radius:18px;background:#fff;text-align:center}
+.mb-vote h2{margin:0 0 12px;color:#173f35;font-size:clamp(19px,3vw,24px)}
+.mb-vote-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.mb-vote-btn{min-height:46px;padding:10px 22px;border-radius:999px;border:1.5px solid #173f35;background:#fff;color:#173f35;font:inherit;font-weight:700;cursor:pointer}
+.mb-vote-btn:hover{background:#eef3f0}
+.mb-vote-btn.is-picked{background:#173f35;color:#fff}
+.mb-vote-msg{min-height:24px;margin:12px 0 0;font-weight:700;color:#12813b}
+.mb-vote-msg a{color:#173f35}
+</style>
 </head>
 
 <body>
@@ -219,6 +250,143 @@
     यह उन लोगों के लिए उपयोगी विकल्प हो सकता है
     जिन्हें ऑफिस में आसानी से ले जाने वाला भोजन पसंद है।
   </p>
+
+  <!-- ===== ManthanBites: Tiffin builder (START) ===== -->
+  <section class="mb-tool" id="tiffin-tool" aria-labelledby="mb-tiffin-title">
+    <h2 id="mb-tiffin-title">अपना टिफिन खुद बनाइए</h2>
+    <p class="mb-tool-lead">कल के टिफिन में जो रखना चाहते हैं, उसे चुनिए। आपको दिखेगा कि 5 में से कितने Food Groups शामिल हुए।</p>
+
+    <div class="mb-idea">
+      <div class="mb-idea-text" id="mb-idea-text">समझ नहीं आ रहा कि क्या रखें? बटन दबाइए।</div>
+      <button type="button" class="mb-btn mb-btn-ghost" id="mb-idea-btn">आज का आइडिया</button>
+    </div>
+
+    <div id="mb-groups"></div>
+
+    <div class="mb-result" id="mb-result" aria-live="polite">ऊपर से अपने टिफिन की चीज़ें चुनिए।</div>
+
+    <p class="mb-small">हर दिन सब कुछ शामिल होना ज़रूरी नहीं है, यह सिर्फ़ विविधता सोचने का एक आसान तरीका है। मात्रा अपनी भूख और ज़रूरत के हिसाब से रखिए। Diabetes, Kidney की बीमारी, Allergy, Pregnancy या किसी और स्वास्थ्य स्थिति में डॉक्टर या Dietitian की सलाह लीजिए। आपकी चुनी हुई चीज़ें कहीं भेजी या सेव नहीं होतीं।</p>
+  </section>
+
+  <script>
+  (function () {
+    var groups = [
+      { k: 'anaj',    name: '🌾 अनाज',          hint: 'रोटी, चावल, दलिया या Millets',
+        items: ['गेहूँ की रोटी', 'चावल', 'दलिया', 'Oats', 'Millets'] },
+      { k: 'protein', name: '🫘 Protein Food',   hint: 'दाल, चना, राजमा, पनीर या दही',
+        items: ['दाल', 'राजमा', 'चना', 'लोबिया', 'पनीर', 'Tofu', 'दही', 'अंडे'] },
+      { k: 'sabzi',   name: '🥦 सब्जियाँ',       hint: 'कोई मौसमी पकी सब्जी या सलाद',
+        items: ['मौसमी पकी सब्जी', 'सलाद (खीरा आदि)'] },
+      { k: 'fal',     name: '🍎 फल',             hint: 'एक मौसमी साबुत फल',
+        items: ['मौसमी साबुत फल'] },
+      { k: 'nuts',    name: '🥜 Nuts और Seeds',  hint: 'थोड़ी मात्रा में मेवे या बीज (अगर Allergy न हो)',
+        items: ['थोड़े मेवे या बीज'] }
+    ];
+    var cold = ['दही', 'पनीर', 'अंडे'];
+    var ideas = [
+      'रोटी, दाल और मौसमी सब्जी',
+      'सब्जियों वाली खिचड़ी और दही',
+      'मूंग दाल या बेसन का चीला (चटनी और फल के साथ)',
+      'राजमा या छोले-चावल',
+      'पनीर भुर्जी और रोटी',
+      'सब्जियों वाला दलिया',
+      'रोटी रोल या Homemade Wrap'
+    ];
+
+    var wrap = document.getElementById('mb-groups');
+    var result = document.getElementById('mb-result');
+    var ideaText = document.getElementById('mb-idea-text');
+    var ideaBtn = document.getElementById('mb-idea-btn');
+    if (!wrap || !result) return;
+
+    var selected = {};   // { 'दाल': true, ... }
+    var used = false, lastIdea = -1;
+
+    groups.forEach(function (g) {
+      var box = document.createElement('div');
+      box.className = 'mb-group';
+      var title = document.createElement('span');
+      title.className = 'mb-group-title';
+      title.textContent = g.name;
+      box.appendChild(title);
+      var chips = document.createElement('div');
+      chips.className = 'mb-chips';
+      g.items.forEach(function (it) {
+        var b = document.createElement('button');
+        b.type = 'button';
+        b.className = 'mb-chip';
+        b.setAttribute('aria-pressed', 'false');
+        b.textContent = it;
+        b.addEventListener('click', function () {
+          var on = b.getAttribute('aria-pressed') !== 'true';
+          b.setAttribute('aria-pressed', on ? 'true' : 'false');
+          if (on) { selected[it] = true; } else { delete selected[it]; }
+          if (!used) {
+            used = true;
+            try { if (typeof gtag === 'function') { gtag('event', 'tiffin_builder_used'); } } catch (e) {}
+          }
+          render();
+        });
+        chips.appendChild(b);
+      });
+      box.appendChild(chips);
+      wrap.appendChild(box);
+    });
+
+    function p(html, strongText, rest) {
+      var el = document.createElement('p');
+      if (strongText) {
+        var s = document.createElement('strong');
+        s.textContent = strongText;
+        el.appendChild(s);
+      }
+      el.appendChild(document.createTextNode(rest || ''));
+      return el;
+    }
+
+    function render() {
+      result.innerHTML = '';
+      var names = Object.keys(selected);
+      if (!names.length) {
+        result.textContent = 'ऊपर से अपने टिफिन की चीज़ें चुनिए।';
+        return;
+      }
+      var covered = 0, missing = [];
+      groups.forEach(function (g) {
+        var has = g.items.some(function (it) { return selected[it]; });
+        if (has) { covered++; } else { missing.push(g); }
+      });
+
+      result.appendChild(p('', 'आपका टिफिन: ', names.join(' + ')));
+      result.appendChild(p('', 'Food Groups: ', '5 में से ' + covered + ' शामिल'));
+
+      if (!missing.length) {
+        result.appendChild(p('', '', 'बहुत बढ़िया, इसमें सभी 5 Food Groups की विविधता है।'));
+      } else {
+        var txt = missing.map(function (g) {
+          return g.name.replace(/^\S+\s/, '') + ' (' + g.hint + ')';
+        }).join('; ');
+        result.appendChild(p('', 'अभी शामिल नहीं: ', txt + '। चाहें तो इनमें से कुछ जोड़ सकते हैं, पर हर दिन ज़रूरी नहीं।'));
+      }
+
+      var needCold = names.some(function (n) { return cold.indexOf(n) !== -1; });
+      if (needCold) {
+        result.appendChild(p('', 'सुरक्षा याद रखें: ', 'दही, पनीर या अंडे जैसी जल्दी खराब होने वाली चीज़ें Insulated Lunch Bag और Ice Pack के साथ ले जाइए, या ऑफिस के Refrigerator में रखिए। इन्हें कई घंटों तक सामान्य कमरे के तापमान पर न छोड़ें।'));
+      }
+    }
+
+    if (ideaBtn) {
+      ideaBtn.addEventListener('click', function () {
+        var i;
+        do { i = Math.floor(Math.random() * ideas.length); } while (i === lastIdea && ideas.length > 1);
+        lastIdea = i;
+        ideaText.textContent = '👉 ' + ideas[i];
+        try { if (typeof gtag === 'function') { gtag('event', 'tiffin_idea_clicked'); } } catch (e) {}
+      });
+    }
+  })();
+  </script>
+  <!-- ===== ManthanBites: Tiffin builder (END) ===== -->
 
   <h2>ऑफिस में बीच के समय क्या Snacks लें?</h2>
 
@@ -487,6 +655,64 @@
     अपनी स्वास्थ्य स्थिति के अनुसार योग्य Doctor या Dietitian से सलाह लें।
     <a href="disclaimer.html">Health Disclaimer</a>
   </p>
+
+  <!-- ===== ManthanBites: Kya ye lekh kaam ka tha? (START) ===== -->
+  <section class="mb-vote" aria-labelledby="mb-vote-title">
+    <h2 id="mb-vote-title">क्या यह लेख आपके काम आया?</h2>
+    <div class="mb-vote-row" id="mb-vote-row">
+      <button type="button" class="mb-vote-btn" data-vote="haan">👍 हाँ</button>
+      <button type="button" class="mb-vote-btn" data-vote="thoda">🙂 थोड़ा</button>
+      <button type="button" class="mb-vote-btn" data-vote="nahi">👎 नहीं</button>
+    </div>
+    <p class="mb-vote-msg" id="mb-vote-msg" aria-live="polite"></p>
+  </section>
+  <script>
+  (function () {
+    var row = document.getElementById('mb-vote-row');
+    var msg = document.getElementById('mb-vote-msg');
+    if (!row || !msg) return;
+    var KEY = 'mb_helpful:' + location.pathname;
+    var btns = row.querySelectorAll('.mb-vote-btn');
+    var replies = {
+      haan: 'धन्यवाद! 🙏 कल के टिफिन में एक नई चीज़ आज़माइए।',
+      thoda: 'धन्यवाद! 🙏 अगर कोई बात और साफ़ समझाई जा सकती है, तो हमें बताइए।',
+      nahi: 'बताने के लिए धन्यवाद। आपको क्या कमी लगी?'
+    };
+    function show(v) {
+      btns.forEach(function (b) {
+        b.classList.toggle('is-picked', b.getAttribute('data-vote') === v);
+        b.disabled = true;
+      });
+      msg.textContent = replies[v] || '';
+      if (v !== 'haan') {
+        var t = document.querySelector('main h1');
+        var text = 'नमस्ते ManthanBites, मैंने यह लेख पढ़ा: ' + (t ? t.textContent.trim() : '') +
+                   '\nमुझे लगा कि इसमें यह कमी है / यह बात और साफ़ होनी चाहिए:';
+        var a = document.createElement('a');
+        a.href = 'https://wa.me/919286688044?text=' + encodeURIComponent(text);
+        a.target = '_blank'; a.rel = 'noopener';
+        a.textContent = ' WhatsApp पर बताइए';
+        msg.appendChild(a);
+      }
+    }
+    var saved = null;
+    try { saved = localStorage.getItem(KEY); } catch (e) {}
+    if (saved) show(saved);
+    btns.forEach(function (b) {
+      b.addEventListener('click', function () {
+        var v = b.getAttribute('data-vote');
+        try { localStorage.setItem(KEY, v); } catch (e) {}
+        try {
+          if (typeof gtag === 'function') {
+            gtag('event', 'article_helpful', { vote: v, article_path: location.pathname });
+          }
+        } catch (e) {}
+        show(v);
+      });
+    });
+  })();
+  </script>
+  <!-- ===== ManthanBites: Kya ye lekh kaam ka tha? (END) ===== -->
 
 </main>
 
