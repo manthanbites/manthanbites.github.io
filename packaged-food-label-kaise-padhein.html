@@ -21,16 +21,6 @@
 
   <link rel="canonical" href="https://manthanbites.github.io/packaged-food-label-kaise-padhein.html">
 
-  <meta property="og:type" content="article">
-  <meta property="og:url" content="https://manthanbites.github.io/packaged-food-label-kaise-padhein.html">
-  <meta property="og:title" content="Packaged Food Label कैसे पढ़ें? | ManthanBites">
-  <meta property="og:description" content="Packaged Food खरीदते समय Ingredients, Serving Size, Added Sugar, Sodium और Fibre का Label कैसे पढ़ें? भारतीय खाद्य पदार्थों के उदाहरणों के साथ आसान गाइड।">
-  <meta property="og:locale" content="hi_IN">
-
-  <meta name="twitter:card" content="summary">
-  <meta name="twitter:title" content="Packaged Food Label कैसे पढ़ें? | ManthanBites">
-  <meta name="twitter:description" content="Packaged Food खरीदते समय Ingredients, Serving Size, Added Sugar, Sodium और Fibre का Label कैसे पढ़ें? भारतीय खाद्य पदार्थों के उदाहरणों के साथ आसान गाइड।">
-
   <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -84,6 +74,34 @@ footer{margin-top:48px;border-top:1px solid var(--border);background:var(--surfa
 @media(max-width:600px){article{padding:26px 19px}.nav{align-items:flex-start}.nav-links{gap:12px}}
   </style>
 <style>.hero-image{margin:24px 0}.hero-image img{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:17px}.hero-image figcaption{font-size:12px;color:var(--mb-muted,#5b6a62);margin-top:8px;text-align:center}</style>
+<style>
+/* ManthanBites: Label calculator + helpful vote */
+.mb-lb{margin:28px 0;padding:22px;border:1px solid var(--border);border-radius:16px;background:#fff}
+.mb-lb h2{margin:0 0 6px}
+.mb-lb-lead{color:var(--muted);margin-bottom:14px}
+.mb-lb-grid{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-bottom:14px}
+.mb-lb-field{display:flex;flex-direction:column;gap:6px;font-size:.92rem;font-weight:600;color:var(--primary)}
+.mb-lb-field small{font-weight:400;color:var(--muted);font-size:.78rem;line-height:1.5}
+.mb-lb-field input,.mb-lb-field select{min-height:46px;padding:8px 12px;border:1.5px solid #b8c7bf;border-radius:10px;font:inherit;font-size:1rem;color:var(--text);background:#fff}
+.mb-lb-wide{grid-column:1 / -1}
+.mb-lb-btn{min-height:46px;padding:10px 26px;border:0;border-radius:999px;background:var(--primary);color:#fff;font:inherit;font-weight:700;cursor:pointer}
+.mb-lb-btn:hover{background:#174a36}
+.mb-lb-field input:focus-visible,.mb-lb-field select:focus-visible,.mb-lb-btn:focus-visible,.mb-vote-btn:focus-visible{outline:3px solid #f59e0b;outline-offset:2px}
+.mb-lb-out{margin-top:16px;padding:16px;border-radius:12px;background:var(--primary-light)}
+.mb-lb-out h3{margin:0 0 8px}
+.mb-lb-out ul{margin:0 0 8px 20px}
+.mb-lb-out li{margin-bottom:6px}
+.mb-lb-small{margin:10px 0 0;font-size:.82rem;color:var(--muted)}
+.mb-vote{margin:28px 0 8px;padding:20px;border:1px solid var(--border);border-radius:16px;background:#fff;text-align:center}
+.mb-vote h2{margin:0 0 12px}
+.mb-vote-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.mb-vote-btn{min-height:46px;padding:10px 22px;border-radius:999px;border:1.5px solid var(--primary);background:#fff;color:var(--primary);font:inherit;font-weight:700;cursor:pointer}
+.mb-vote-btn:hover{background:var(--primary-light)}
+.mb-vote-btn.is-picked{background:var(--primary);color:#fff}
+.mb-vote-msg{min-height:24px;margin:12px 0 0;font-weight:700;color:var(--primary)}
+.mb-vote-msg a{color:var(--primary)}
+@media(max-width:600px){.mb-lb{padding:16px}.mb-lb-grid{grid-template-columns:1fr}}
+</style>
 </head>
 
 <body>
@@ -242,6 +260,123 @@ footer{margin-top:48px;border-top:1px solid var(--border);background:var(--surfa
         इसके बाद अपनी जरूरत, बजट और Portion Size के अनुसार चुनाव करें।
       </div>
 
+      <!-- ===== ManthanBites: Label Calculator (START) ===== -->
+      <section class="mb-lb" id="label-tool" aria-labelledby="mb-lb-title">
+        <h2 id="mb-lb-title">खुद आज़माएँ: पूरे पैकेट में कितना?</h2>
+        <p class="mb-lb-lead">Label की संख्याएँ भरिए। जितना आप खाएँगे, उसके हिसाब से Calories, Sugar और Sodium निकल आएँगे। जो जानकारी Label पर न हो, उसे खाली छोड़ दीजिए।</p>
+
+        <div class="mb-lb-grid">
+          <label class="mb-lb-field mb-lb-wide">
+            <span>Label में जानकारी किस आधार पर है?</span>
+            <select id="mb-lb-mode">
+              <option value="serving">प्रति Serving</option>
+              <option value="100g">प्रति 100 ग्राम</option>
+            </select>
+          </label>
+
+          <label class="mb-lb-field">
+            <span>Energy (kcal)</span>
+            <input type="number" id="mb-lb-kcal" inputmode="decimal" min="0" step="any" placeholder="जैसे 150">
+          </label>
+          <label class="mb-lb-field">
+            <span>Sugar (ग्राम)</span>
+            <input type="number" id="mb-lb-sugar" inputmode="decimal" min="0" step="any" placeholder="जैसे 12">
+            <small>Added Sugar लिखा हो तो वही भरिए, वरना Total Sugar।</small>
+          </label>
+          <label class="mb-lb-field">
+            <span>Sodium (mg)</span>
+            <input type="number" id="mb-lb-sod" inputmode="decimal" min="0" step="any" placeholder="जैसे 450">
+          </label>
+          <label class="mb-lb-field">
+            <span id="mb-lb-qty-label">आप कितनी Serving खाएँगे?</span>
+            <input type="number" id="mb-lb-qty" inputmode="decimal" min="0" step="any" value="1">
+            <small id="mb-lb-qty-hint">पूरा पैकेट खाएँ तो पैकेट की कुल Servings लिखिए।</small>
+          </label>
+        </div>
+
+        <button type="button" class="mb-lb-btn" id="mb-lb-go">हिसाब लगाएँ</button>
+
+        <div class="mb-lb-out" id="mb-lb-out" aria-live="polite" hidden>
+          <h3>आपकी मात्रा में:</h3>
+          <ul id="mb-lb-list"></ul>
+          <p class="mb-lb-small" id="mb-lb-note"></p>
+        </div>
+
+        <p class="mb-lb-small">यह सिर्फ़ Label की संख्याओं को आपकी मात्रा से गुणा करता है। यह Medical सलाह नहीं है। भरी हुई जानकारी कहीं भेजी या सेव नहीं होती।</p>
+      </section>
+
+      <script>
+      (function () {
+        var $ = function (id) { return document.getElementById(id); };
+        var mode = $('mb-lb-mode'), kcal = $('mb-lb-kcal'), sugar = $('mb-lb-sugar'), sod = $('mb-lb-sod');
+        var qty = $('mb-lb-qty'), qtyLabel = $('mb-lb-qty-label'), qtyHint = $('mb-lb-qty-hint');
+        var go = $('mb-lb-go'), out = $('mb-lb-out'), list = $('mb-lb-list'), note = $('mb-lb-note');
+        if (!mode || !go) return;
+
+        function setMode() {
+          if (mode.value === '100g') {
+            qtyLabel.textContent = 'आप कितने ग्राम खाएँगे?';
+            qtyHint.textContent = 'पूरा पैकेट खाएँ तो पैकेट का वज़न (ग्राम) लिखिए।';
+            qty.value = '100';
+          } else {
+            qtyLabel.textContent = 'आप कितनी Serving खाएँगे?';
+            qtyHint.textContent = 'पूरा पैकेट खाएँ तो पैकेट की कुल Servings लिखिए।';
+            qty.value = '1';
+          }
+          out.hidden = true;
+        }
+        mode.addEventListener('change', setMode);
+
+        function num(el) {
+          var v = parseFloat(el.value);
+          return (isNaN(v) || v < 0) ? null : v;
+        }
+        function add(text) {
+          var li = document.createElement('li');
+          li.textContent = text;
+          list.appendChild(li);
+        }
+        function r1(x) { return Math.round(x * 10) / 10; }
+
+        go.addEventListener('click', function () {
+          list.innerHTML = '';
+          var q = num(qty), k = num(kcal), s = num(sugar), n = num(sod);
+          out.hidden = false;
+          if (q === null || q === 0) {
+            add('कृपया बताइए कि आप कितनी मात्रा खाएँगे।');
+            note.textContent = '';
+            return;
+          }
+          if (k === null && s === null && n === null) {
+            add('Energy, Sugar या Sodium में से कम-से-कम एक संख्या भरिए।');
+            note.textContent = '';
+            return;
+          }
+          var f = mode.value === '100g' ? q / 100 : q;
+          var notes = [];
+          if (k !== null) add('Energy: लगभग ' + Math.round(k * f) + ' kcal');
+          if (s !== null) {
+            var g = r1(s * f);
+            add('Sugar: लगभग ' + g + ' ग्राम (करीब ' + r1(g / 4) + ' चम्मच, 1 चम्मच ≈ 4 ग्राम)');
+            notes.push('Total Sugar में दूध या फल जैसी प्राकृतिक Sugar भी शामिल हो सकती है, इसलिए यह पूरी तरह Added Sugar नहीं भी हो सकती।');
+          }
+          if (n !== null) {
+            var mg = Math.round(n * f);
+            var pct = Math.round(mg / 2000 * 100);
+            add('Sodium: लगभग ' + mg + ' mg। यह WHO की वयस्कों के लिए रोज़ की 2 ग्राम (2000 mg) से कम वाली सलाह का करीब ' + pct + '% है।');
+            notes.push('अगर Label पर Sodium की जगह Salt लिखा है, तो Salt को लगभग 2.5 से भाग देने पर Sodium मिलता है।');
+          }
+          note.textContent = notes.join(' ');
+          try {
+            if (typeof gtag === 'function') {
+              gtag('event', 'label_calculator_used', { mode: mode.value });
+            }
+          } catch (e) {}
+        });
+      })();
+      </script>
+      <!-- ===== ManthanBites: Label Calculator (END) ===== -->
+
       <h2>भारतीय बाजार में मिलने वाले खाद्य पदार्थों के उदाहरण</h2>
 
       <ul>
@@ -311,21 +446,6 @@ footer{margin-top:48px;border-top:1px solid var(--border);background:var(--surfa
         की बाकी जानकारी भी आसानी से समझने लगेंगे।
       </p>
 
-      <h2>यह भी पढ़ें</h2>
-
-      <ul>
-        <li>
-          <a href="indian-diet-protein-gap.html">
-            भारतीय भोजन में Protein कैसे बढ़ाएं?
-          </a>
-        </li>
-        <li>
-          <a href="meal-timing-gut-health-body-clock.html">
-            Meal Timing और Gut Health का संबंध
-          </a>
-        </li>
-      </ul>
-
       <div class="cta-box">
         <h3>ManthanBites के साथ Healthy Habits को समझें</h3>
 
@@ -391,8 +511,67 @@ footer{margin-top:48px;border-top:1px solid var(--border);background:var(--surfa
         योग्य Healthcare Professional से सलाह लें।
       </p>
 
+      <!-- ===== ManthanBites: Kya ye lekh kaam ka tha? (START) ===== -->
+      <section class="mb-vote" aria-labelledby="mb-vote-title">
+        <h2 id="mb-vote-title">क्या यह लेख आपके काम आया?</h2>
+        <div class="mb-vote-row" id="mb-vote-row">
+          <button type="button" class="mb-vote-btn" data-vote="haan">👍 हाँ</button>
+          <button type="button" class="mb-vote-btn" data-vote="thoda">🙂 थोड़ा</button>
+          <button type="button" class="mb-vote-btn" data-vote="nahi">👎 नहीं</button>
+        </div>
+        <p class="mb-vote-msg" id="mb-vote-msg" aria-live="polite"></p>
+      </section>
+      <script>
+      (function () {
+        var row = document.getElementById('mb-vote-row');
+        var msg = document.getElementById('mb-vote-msg');
+        if (!row || !msg) return;
+        var KEY = 'mb_helpful:' + location.pathname;
+        var btns = row.querySelectorAll('.mb-vote-btn');
+        var replies = {
+          haan: 'धन्यवाद! 🙏 अगली खरीदारी में दो Products के Label मिलाकर देखिए।',
+          thoda: 'धन्यवाद! 🙏 अगर कोई बात और साफ़ समझाई जा सकती है, तो हमें बताइए।',
+          nahi: 'बताने के लिए धन्यवाद। आपको क्या कमी लगी?'
+        };
+        function show(v) {
+          btns.forEach(function (b) {
+            b.classList.toggle('is-picked', b.getAttribute('data-vote') === v);
+            b.disabled = true;
+          });
+          msg.textContent = replies[v] || '';
+          if (v !== 'haan') {
+            var t = document.querySelector('main h1');
+            var text = 'नमस्ते ManthanBites, मैंने यह लेख पढ़ा: ' + (t ? t.textContent.trim() : '') +
+                       '\nमुझे लगा कि इसमें यह कमी है / यह बात और साफ़ होनी चाहिए:';
+            var a = document.createElement('a');
+            a.href = 'https://wa.me/919286688044?text=' + encodeURIComponent(text);
+            a.target = '_blank'; a.rel = 'noopener';
+            a.textContent = ' WhatsApp पर बताइए';
+            msg.appendChild(a);
+          }
+        }
+        var saved = null;
+        try { saved = localStorage.getItem(KEY); } catch (e) {}
+        if (saved) show(saved);
+        btns.forEach(function (b) {
+          b.addEventListener('click', function () {
+            var v = b.getAttribute('data-vote');
+            try { localStorage.setItem(KEY, v); } catch (e) {}
+            try {
+              if (typeof gtag === 'function') {
+                gtag('event', 'article_helpful', { vote: v, article_path: location.pathname });
+              }
+            } catch (e) {}
+            show(v);
+          });
+        });
+      })();
+      </script>
+      <!-- ===== ManthanBites: Kya ye lekh kaam ka tha? (END) ===== -->
+
       <div class="related"><h2>यह भी पढ़ें</h2>
 <a href="indian-diet-protein-gap.html">भारतीय भोजन में Protein कैसे बढ़ाएँ?</a>
+<a href="meal-timing-gut-health-body-clock.html">Meal Timing और Gut Health का संबंध</a>
 <a href="office-tiffin-mein-kya-rakhein.html">ऑफिस टिफिन में क्या रखें?</a>
 <a href="mithe-ki-craving-kyun-hoti-hai.html">मीठे की Craving क्यों होती है?</a>
 <a href="7-day-healthy-habits-challenge.html">Free 7-Day Healthy Habits Challenge</a>
