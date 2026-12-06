@@ -1,6 +1,6 @@
 /*! ManthanBites Article Plus v1
    Ek hi file se sabhi articles me: reading progress, "इस लेख में" TOC,
-   Free Tools card, Author card, Share buttons, "क्या यह लेख काम आया?" + WhatsApp feedback.
+   Free Tools card, WhatsApp Channel card, Author card, Share buttons, "क्या यह लेख काम आया?" + WhatsApp feedback.
    Agar article me pehle se koi cheez hai to wo dobara nahi judti. */
 (function () {
   'use strict';
@@ -10,6 +10,7 @@
     whatsapp: '919286688044',
     authorName: 'Rajni Pant',
     authorBio: 'ManthanBites Health & Nutrition Contributor। Wellness Coach & Content Creator। Nutrition, Mindful Eating और रोजमर्रा की Healthy Habits से जुड़ी सरल, उपयोगी जानकारी साझा करती हैं।',
+    channelUrl: 'https://whatsapp.com/channel/0029Vb9auDaGehEKg9tXzT3p',
     authorUrl: 'author.html',
     policyUrl: 'editorial-policy.html'
   };
@@ -256,12 +257,27 @@
     return s;
   }
 
+  /* 3c. WhatsApp Channel card */
+  function buildChannel() {
+    var s = el('section', 'mbx-card mbx-channel');
+    s.setAttribute('aria-labelledby', 'mbx-channel-title');
+    s.innerHTML =
+      '<h2 id="mbx-channel-title">रोज़ की छोटी सेहत-टिप्स पाएँ</h2>' +
+      '<p>ManthanBites WhatsApp Channel से जुड़ें और नए लेख व आसान Healthy Habits टिप्स सीधे अपने फ़ोन में पाएँ।</p>' +
+      '<a class="mbx-btn mbx-btn-green" target="_blank" rel="noopener" href="' + CFG.channelUrl + '">WhatsApp Channel से जुड़ें <span aria-hidden="true">↗</span></a>';
+    s.addEventListener('click', function (e) {
+      if (e.target.closest('a')) track('whatsapp_channel_click', { page_path: location.pathname, placement: 'article_end' });
+    });
+    return s;
+  }
+
   function initEndBlocks() {
     var main = $('main');
     if (!main) return;
     var host = $('article', main) || main;
     var frag = document.createDocumentFragment();
     if (!$('.mb-tools, .mbx-tools', main)) frag.appendChild(buildTools());
+    if (!$('.mbx-channel', main)) frag.appendChild(buildChannel());
     if (!$('.author-card, .mbx-author', main)) frag.appendChild(buildAuthor());
     if (!$('.article-share, .mbx-share', main)) frag.appendChild(buildShare());
     if (!$('.mb-helpful, .mb-feedback, .mbx-feedback', main)) frag.appendChild(buildFeedback());
