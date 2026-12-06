@@ -1,6 +1,6 @@
 /*! ManthanBites Article Plus v1
    Ek hi file se sabhi articles me: reading progress, "इस लेख में" TOC,
-   Author card, Share buttons, "क्या यह लेख काम आया?" + WhatsApp feedback.
+   Free Tools card, Author card, Share buttons, "क्या यह लेख काम आया?" + WhatsApp feedback.
    Agar article me pehle se koi cheez hai to wo dobara nahi judti. */
 (function () {
   'use strict';
@@ -229,11 +229,39 @@
     return s;
   }
 
+  /* 3b. "मुफ्त Tools" card (sabhi articles me, agar pehle se na ho) */
+  var TOOLS = [
+    { url: 'bmi-calculator.html', icon: '⚖️', name: 'BMI कैलकुलेटर', text: 'ऊँचाई और वज़न से अपना BMI जानें।' },
+    { url: 'mindful-eating-quiz.html', icon: '🧘', name: 'Mindful Eating क्विज़', text: '10 सवालों में अपनी खाने की आदतें समझें।' },
+    { url: 'habit-tracker.html', icon: '✅', name: 'Habit Tracker', text: 'रोज़ की छोटी आदतों पर टिक लगाएँ।' },
+    { url: '7-day-healthy-habits-challenge.html', icon: '🗓️', name: '7 दिन का Challenge', text: 'एक हफ़्ते में छोटी, आसान शुरुआत करें।' }
+  ];
+
+  function buildTools() {
+    var s = el('section', 'mbx-card mbx-tools');
+    s.setAttribute('aria-labelledby', 'mbx-tools-title');
+    var items = TOOLS.map(function (t) {
+      return '<a class="mbx-tool" data-tool="' + t.url + '" href="' + t.url + '">' +
+        '<span class="mbx-tool-icon" aria-hidden="true">' + t.icon + '</span>' +
+        '<span class="mbx-tool-body"><strong>' + t.name + '</strong><small>' + t.text + '</small></span></a>';
+    }).join('');
+    s.innerHTML =
+      '<h2 id="mbx-tools-title">अपनी आदतों को आज़माएँ: मुफ्त Tools</h2>' +
+      '<p>लेख पढ़ने के बाद इन Free Tools से अपनी रोज़ की आदतों को समझें।</p>' +
+      '<div class="mbx-tools-grid">' + items + '</div>';
+    s.addEventListener('click', function (e) {
+      var a = e.target.closest('[data-tool]');
+      if (a) track('tool_click', { tool: a.getAttribute('data-tool'), article_path: location.pathname });
+    });
+    return s;
+  }
+
   function initEndBlocks() {
     var main = $('main');
     if (!main) return;
     var host = $('article', main) || main;
     var frag = document.createDocumentFragment();
+    if (!$('.mb-tools, .mbx-tools', main)) frag.appendChild(buildTools());
     if (!$('.author-card, .mbx-author', main)) frag.appendChild(buildAuthor());
     if (!$('.article-share, .mbx-share', main)) frag.appendChild(buildShare());
     if (!$('.mb-helpful, .mb-feedback, .mbx-feedback', main)) frag.appendChild(buildFeedback());
