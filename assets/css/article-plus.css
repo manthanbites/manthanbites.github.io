@@ -61,3 +61,18 @@ main .mbx-card a.mbx-share-btn,main .mbx-card a.mbx-btn,main .mbx-toc a{text-dec
 main .mbx-card a.mbx-btn{color:#fff}
 main .mbx-card a.mbx-share-btn{color:var(--mbx-green)}
 main .mbx-card a.mbx-share-btn:hover{color:#fff}
+
+/* Free tools card */
+.mbx-tools{background:var(--mbx-soft)}
+.mbx-tools p{margin:0 0 14px;line-height:1.7}
+.mbx-tools-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:12px}
+.mbx-tool{display:flex;gap:12px;align-items:flex-start;padding:14px 16px;border:1px solid var(--mbx-border);border-radius:14px;background:#fff;color:var(--mbx-green);text-decoration:none;transition:transform .2s ease,box-shadow .2s ease}
+.mbx-tool:hover{transform:translateY(-2px);box-shadow:0 6px 16px rgba(23,63,53,.12)}
+.mbx-tool-icon{font-size:24px;line-height:1.2;flex-shrink:0}
+.mbx-tool-body{display:flex;flex-direction:column;gap:3px}
+.mbx-tool-body strong{font-size:15px;color:var(--mbx-green)}
+.mbx-tool-body small{font-size:13px;line-height:1.55;color:var(--mbx-muted)}
+.mbx-tool:focus-visible{outline:3px solid var(--mbx-focus);outline-offset:2px}
+main .mbx-card a.mbx-tool{text-decoration:none;border-bottom:0;box-shadow:none;background-image:none;color:var(--mbx-green)}
+@media (max-width:560px){.mbx-tools-grid{grid-template-columns:1fr}}
+@media (prefers-reduced-motion:reduce){.mbx-tool{transition:none}}
