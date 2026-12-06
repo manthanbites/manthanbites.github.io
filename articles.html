@@ -75,6 +75,16 @@
     "inLanguage": "hi"
   }
   </script>
+<style>
+.mb-search{margin:18px 0 26px}
+.mb-search-label{display:block;margin-bottom:8px;font-weight:700;color:var(--forest,#173f35)}
+.mb-search-input{width:100%;max-width:560px;min-height:50px;padding:12px 18px;border:1.5px solid rgba(23,63,53,.28);border-radius:999px;background:#fff;font:inherit;font-size:1rem;color:#1d2b24}
+.mb-search-input:focus{outline:3px solid #f59e0b;outline-offset:2px;border-color:var(--forest,#173f35)}
+.mb-search-status{min-height:1.4em;margin:8px 4px 0;font-size:.9rem;color:var(--muted,#5b6a62)}
+.mb-search-empty{margin:10px 0 40px;padding:18px 20px;border:1px dashed rgba(23,63,53,.3);border-radius:14px;line-height:1.8}
+.mb-search-empty a{color:var(--forest,#173f35);text-decoration:underline;font-weight:600}
+.article-card[hidden]{display:none}
+</style>
 </head>
 
 <body>
@@ -139,11 +149,17 @@
   </p>
 
 
-  <div class="article-grid">
+  <div class="mb-search" role="search">
+    <label class="mb-search-label" for="mb-search-input">लेख खोजें</label>
+    <input id="mb-search-input" class="mb-search-input" type="search" inputmode="search" autocomplete="off" placeholder="जैसे: पानी, गैस, नींद, protein, tiffin...">
+    <p class="mb-search-status" id="mb-search-status" role="status" aria-live="polite"></p>
+  </div>
+
+  <div class="article-grid" id="mb-article-grid">
 
 
     <!-- ARTICLE 1 -->
-    <article class="article-card">
+    <article class="article-card" data-keywords="walk walking sair tahalna post meal walk digestion">
       <a class="article-art art-bite" href="khane-ke-baad-sair-kitni-der-aur-kab.html" aria-label="खाने के बाद सैर: कितनी देर और कब?">
         <span class="art-label">रोज़ की आदत</span>
         <img class="article-photo" src="assets/img/articles/khane-ke-baad-sair.jpg" alt="रात में घर की छत पर हाथ थामे धीरे-धीरे टहलता एक भारतीय दंपति, पास में तुलसी और गेंदे के गमले" width="1200" height="675" loading="lazy" decoding="async" onerror="this.style.display='none'">
@@ -156,7 +172,7 @@
       </div>
     </article>
 
-    <article class="article-card">
+    <article class="article-card" data-keywords="gas bloating pet phoolna acidity digestion">
 
       <a class="article-art art-bite"
          href="khane-ke-baad-bloating-kyun-hoti-hai.html"
@@ -191,7 +207,7 @@
 
 
     <!-- ARTICLE 2 -->
-    <article class="article-card">
+    <article class="article-card" data-keywords="late dinner raat ka khana night dinner">
 
       <a class="article-art art-balance"
          href="raat-ko-late-khana-sahi-ya-galat.html"
@@ -226,7 +242,7 @@
 
 
     <!-- ARTICLE 3 -->
-    <article class="article-card">
+    <article class="article-card" data-keywords="sugar craving meetha sweet mithai">
 
       <a class="article-art art-water"
          href="mithe-ki-craving-kyun-hoti-hai.html"
@@ -261,7 +277,7 @@
 
 
     <!-- ARTICLE 4 -->
-    <article class="article-card">
+    <article class="article-card" data-keywords="tiffin lunch office dabba">
 
       <a class="article-art art-bite"
          href="office-tiffin-mein-kya-rakhein.html"
@@ -296,7 +312,7 @@
 
 
     <!-- ARTICLE 5 -->
-    <article class="article-card">
+    <article class="article-card" data-keywords="tea chai coffee">
 
       <a class="article-art art-water"
          href="chai-ke-saath-kya-dhyan-rakhein.html"
@@ -331,7 +347,7 @@
 
 
     <!-- ARTICLE 6 -->
-    <article class="article-card">
+    <article class="article-card" data-keywords="slow eating chew chabana mindful eating dheere">
 
       <a class="article-art art-bite"
          href="dheere-chabakar-khane-ki-aadat.html"
@@ -366,7 +382,7 @@
 
 
     <!-- ARTICLE 7 -->
-    <article class="article-card">
+    <article class="article-card" data-keywords="water pani paani hydration">
 
       <a class="article-art art-water"
          href="paani-peene-ka-sahi-tarika.html"
@@ -401,7 +417,7 @@
 
 
     <!-- ARTICLE 8 -->
-    <article class="article-card">
+    <article class="article-card" data-keywords="weight vajan wajan weight loss stress balance">
 
       <a class="article-art art-balance"
          href="bina-stress-ke-weight-balance.html"
@@ -436,7 +452,7 @@
 
 
     <!-- ARTICLE 9 -->
-    <article class="article-card">
+    <article class="article-card" data-keywords="food label packet packaged nutrition label calories sugar sodium">
 
       <a class="article-art art-balance"
          href="packaged-food-label-kaise-padhein.html"
@@ -471,7 +487,7 @@
 
 
     <!-- ARTICLE 10 -->
-    <article class="article-card">
+    <article class="article-card" data-keywords="protein dal paneer egg anda">
 
       <a class="article-art art-bite"
          href="indian-diet-protein-gap.html"
@@ -506,7 +522,7 @@
 
 
     <!-- ARTICLE 11 -->
-    <article class="article-card">
+    <article class="article-card" data-keywords="meal timing gut health body clock circadian">
 
       <a class="article-art art-water"
          href="meal-timing-gut-health-body-clock.html"
@@ -541,7 +557,7 @@
 
 
     <!-- ARTICLE 12 -->
-    <article class="article-card">
+    <article class="article-card" data-keywords="sleep neend nind diet and sleep">
 
       <a class="article-art art-balance"
          href="diet-and-sleep-quality.html"
@@ -576,6 +592,7 @@
 
 
   </div>
+  <p class="mb-search-empty" id="mb-search-empty" hidden>इस शब्द से कोई लेख नहीं मिला। कोई दूसरा शब्द आज़माएँ, या <a href="articles.html">सभी लेख देखें</a>।</p>
 </main>
 
 
@@ -653,5 +670,34 @@
 
 <script src="assets/js/main.js" defer></script>
 
+<script>
+(function(){
+  var input=document.getElementById('mb-search-input');
+  var grid=document.getElementById('mb-article-grid');
+  if(!input||!grid)return;
+  var cards=Array.prototype.slice.call(grid.querySelectorAll('.article-card'));
+  var status=document.getElementById('mb-search-status');
+  var empty=document.getElementById('mb-search-empty');
+  var total=cards.length;
+  var index=cards.map(function(c){
+    return ((c.getAttribute('data-keywords')||'')+' '+c.textContent).toLowerCase().replace(/\s+/g,' ');
+  });
+  function run(){
+    var q=input.value.toLowerCase().replace(/\s+/g,' ').trim();
+    var words=q?q.split(' '):[];
+    var shown=0;
+    cards.forEach(function(c,i){
+      var ok=words.every(function(w){return index[i].indexOf(w)!==-1;});
+      c.hidden=!ok;
+      if(ok)shown++;
+    });
+    empty.hidden=shown!==0;
+    status.textContent=q?(shown+' लेख मिले'):'';
+  }
+  input.addEventListener('input',run);
+  var p=new URLSearchParams(location.search).get('q');
+  if(p){input.value=p;run();}
+})();
+</script>
 </body>
 </html>
