@@ -1,0 +1,63 @@
+/* ManthanBites Article Plus v1 - sabhi articles ke liye ek hi extra CSS */
+:root{--mbx-green:#173f35;--mbx-green-dark:#0f2c24;--mbx-ok:#16a34a;--mbx-ok-dark:#12813b;--mbx-soft:#f5f8f6;--mbx-border:rgba(23,63,53,.14);--mbx-muted:#5b6a62;--mbx-focus:#f59e0b}
+html{scroll-behavior:smooth}
+main h2[id]{scroll-margin-top:90px}
+
+/* Reading progress bar */
+.mbx-progress{position:fixed;top:0;left:0;width:100%;height:4px;z-index:9999;pointer-events:none;background:transparent}
+.mbx-progress span{display:block;height:100%;width:0;background:#4e9470}
+
+/* Table of contents (chips + chhipane ka button) */
+.mbx-toc{margin:24px 0;padding:16px 18px;border:1px solid var(--mbx-border);border-radius:14px;background:var(--mbx-soft)}
+.mbx-toc-head{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-bottom:10px}
+.mbx-toc-head strong{color:var(--mbx-green);font-size:16px}
+.mbx-toc-toggle{min-height:40px;padding:6px 14px;border:1px solid var(--mbx-border);border-radius:8px;background:#fff;color:var(--mbx-green);font:inherit;font-size:13px;font-weight:600;cursor:pointer}
+.mbx-toc ul{margin:0;padding:0;list-style:none;display:flex;flex-wrap:wrap;gap:8px}
+.mbx-toc ul[hidden]{display:none}
+.mbx-toc a{display:inline-block;padding:7px 14px;border-radius:999px;background:#fff;border:1px solid rgba(23,63,53,.2);color:var(--mbx-green);font-size:14px;font-weight:600;text-decoration:none}
+.mbx-toc a:hover{background:var(--mbx-green);color:#fff}
+
+/* Common card */
+.mbx-card{margin:30px 0;padding:clamp(18px,4vw,28px);border:1px solid var(--mbx-border);border-radius:18px;background:#fff}
+.mbx-card h2{margin:0 0 10px;color:var(--mbx-green);font-size:clamp(20px,3vw,25px)}
+
+/* Author card */
+.mbx-author{display:flex;gap:16px;align-items:flex-start}
+.mbx-avatar{width:56px;height:56px;flex-shrink:0;border-radius:50%;background:var(--mbx-green);color:#fff;display:grid;place-items:center;font-size:24px;font-weight:800}
+.mbx-author h3{margin:0 0 4px;font-size:17px;color:var(--mbx-green)}
+.mbx-author p{margin:0 0 6px;font-size:14px;line-height:1.7}
+.mbx-author a{color:#176b50;font-weight:600}
+
+/* Share */
+.mbx-share{background:var(--mbx-soft);text-align:center}
+.mbx-share p{margin:0 0 14px;line-height:1.7}
+.mbx-share-row{display:flex;flex-wrap:wrap;gap:10px;justify-content:center}
+.mbx-share-btn{display:inline-flex;align-items:center;gap:8px;min-height:44px;padding:9px 16px;border:1.5px solid var(--mbx-green);border-radius:999px;background:#fff;color:var(--mbx-green);font:inherit;font-size:14px;font-weight:700;text-decoration:none;cursor:pointer}
+.mbx-share-btn:hover{background:var(--mbx-green);color:#fff}
+.mbx-share-btn svg{width:18px;height:18px;flex-shrink:0}
+.mbx-share-msg{display:block;min-height:1.5em;margin-top:10px;font-size:13px;color:var(--mbx-ok-dark);font-weight:600}
+
+/* Feedback */
+.mbx-feedback{text-align:center}
+.mbx-vote-row{display:flex;gap:10px;justify-content:center;flex-wrap:wrap}
+.mbx-vote{min-height:46px;padding:10px 22px;border-radius:999px;border:1.5px solid var(--mbx-green);background:#fff;color:var(--mbx-green);font:inherit;font-weight:700;cursor:pointer}
+.mbx-vote:hover:not(:disabled){background:#eef3f0}
+.mbx-vote.is-picked{background:var(--mbx-green);color:#fff}
+.mbx-vote:disabled:not(.is-picked){opacity:.55;cursor:default}
+.mbx-vote-msg{min-height:24px;margin:12px 0;font-weight:700;color:var(--mbx-ok-dark)}
+.mbx-fb-text{max-width:620px;margin:0 auto 14px;line-height:1.8}
+.mbx-btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;min-height:46px;padding:12px 22px;border-radius:999px;color:#fff;font-weight:700;text-decoration:none;transition:transform .2s ease,background .2s ease}
+.mbx-btn-green{background:var(--mbx-ok)}
+.mbx-btn-green:hover{background:var(--mbx-ok-dark);transform:translateY(-1px)}
+.mbx-note{display:block;margin-top:12px;color:var(--mbx-muted);font-size:12px}
+
+/* Accessibility */
+.mbx-toc a:focus-visible,.mbx-toc-toggle:focus-visible,.mbx-share-btn:focus-visible,.mbx-vote:focus-visible,.mbx-btn:focus-visible{outline:3px solid var(--mbx-focus);outline-offset:2px}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}.mbx-btn{transition:none}}
+@media (max-width:560px){.mbx-author{flex-direction:column}.mbx-share-btn{flex:1 1 calc(50% - 10px);justify-content:center}}
+
+/* Site ki article.css ke link-underline se bachav */
+main .mbx-card a.mbx-share-btn,main .mbx-card a.mbx-btn,main .mbx-toc a{text-decoration:none;border-bottom:0;box-shadow:none;background-image:none}
+main .mbx-card a.mbx-btn{color:#fff}
+main .mbx-card a.mbx-share-btn{color:var(--mbx-green)}
+main .mbx-card a.mbx-share-btn:hover{color:#fff}
