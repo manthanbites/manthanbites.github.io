@@ -1,0 +1,91 @@
+=====================================================================
+MANTHANBITES - COPY-PASTE BLOCKS (article me jahan chahiye wahan paste karo)
+Sirf text badlo. Class ke naam (mbx-...) mat badlo.
+=====================================================================
+
+
+---------- 1. INSIGHT BOX (hari highlight wali baat) ----------
+<div class="mbx-insight">
+  <strong>व्यावहारिक उदाहरण:</strong>
+  यहाँ अपनी बात लिखें।
+</div>
+
+
+---------- 2. RESEARCH CARDS (3 shodh ek saath) ----------
+<div class="mbx-research-grid">
+  <div class="mbx-research">
+    <div class="mbx-r-year">2014</div>
+    <div class="mbx-r-num">22 Studies</div>
+    <p>यहाँ शोध का छोटा सार लिखें।</p>
+    <a href="https://pubmed.ncbi.nlm.nih.gov/XXXXXXXX/" target="_blank" rel="noopener noreferrer">मूल शोध पढ़ें ↗</a>
+  </div>
+  <div class="mbx-research">
+    <div class="mbx-r-year">2024</div>
+    <div class="mbx-r-num">66 Participants</div>
+    <p>यहाँ शोध का छोटा सार लिखें।</p>
+    <a href="https://pubmed.ncbi.nlm.nih.gov/XXXXXXXX/" target="_blank" rel="noopener noreferrer">मूल शोध पढ़ें ↗</a>
+  </div>
+</div>
+(2 se 4 cards rakh sakte ho. Card hatana ho to pura <div class="mbx-research"> ... </div> hata do.)
+
+
+---------- 3. VISUAL GUIDE (steps wala graphic) ----------
+<div class="mbx-guide">
+  <div class="mbx-guide-head">
+    <span class="mbx-guide-tag">MANTHANBITES • VISUAL GUIDE</span>
+    <h3>एक Mindful Meal कैसे खाएँ?</h3>
+    <p>भोजन से पहले, खाते समय और भोजन के बाद</p>
+  </div>
+  <div class="mbx-steps">
+    <div class="mbx-step"><span class="mbx-step-n">1</span><span class="mbx-step-i">🧘</span><strong>भोजन से पहले</strong><p>आराम से बैठें। फ़ोन एक तरफ रखें।</p></div>
+    <div class="mbx-step"><span class="mbx-step-n">2</span><span class="mbx-step-i">🥣</span><strong>खाते समय</strong><p>स्वाद महसूस करें और बीच में विराम लें।</p></div>
+    <div class="mbx-step"><span class="mbx-step-n">3</span><span class="mbx-step-i">💚</span><strong>भोजन के बाद</strong><p>अपने आराम और संतुष्टि को महसूस करें।</p></div>
+  </div>
+  <div class="mbx-guide-tip">याद रखें: कोई सख्त नियम नहीं, बस थोड़ी अधिक जागरूकता।</div>
+</div>
+(Steps 2 se 7 tak rakh sakte ho. Ek step = ek <div class="mbx-step"> ... </div>)
+
+
+---------- 4. COMPARE (do taraf ki tulna) ----------
+<div class="mbx-compare">
+  <div class="mbx-compare-panel is-bad">
+    <h4>📱 Distracted Eating</h4>
+    <ul>
+      <li>मोबाइल या TV देखते हुए खाना</li>
+      <li>स्वाद पर कम ध्यान</li>
+      <li>जल्दी-जल्दी निवाले लेना</li>
+    </ul>
+  </div>
+  <div class="mbx-compare-panel is-good">
+    <h4>🌿 Mindful Eating</h4>
+    <ul>
+      <li>भोजन पर ध्यान बनाए रखना</li>
+      <li>स्वाद और बनावट महसूस करना</li>
+      <li>आरामदायक गति से खाना</li>
+    </ul>
+  </div>
+</div>
+
+
+---------- 5. 7-DIN CHALLENGE (checkbox, progress bar, apne aap save) ----------
+<div class="mbx-challenge" data-start-msg="आपने अभी तक 0 दिन पूरे किए हैं। छोटी शुरुआत करें!" data-done-msg="बधाई हो! आपने 7 दिन का चैलेंज पूरा कर लिया।">
+  <h3>मेरा 7-दिन का चैलेंज</h3>
+  <p>हर दिन पूरा होने पर बॉक्स पर टिक लगाएँ।</p>
+  <ul class="mbx-challenge-list">
+    <li><strong>Day 1:</strong> एक भोजन बिना मोबाइल के खाएँ।</li>
+    <li><strong>Day 2:</strong> भोजन का स्वाद ध्यान से महसूस करें।</li>
+    <li><strong>Day 3:</strong> दो निवालों के बीच थोड़ा विराम लें।</li>
+    <li><strong>Day 4:</strong> भोजन के दौरान TV से दूर रहें।</li>
+    <li><strong>Day 5:</strong> भूख और पेट भरने के संकेतों पर ध्यान दें।</li>
+    <li><strong>Day 6:</strong> बिना जल्दबाज़ी भोजन का आनंद लें।</li>
+    <li><strong>Day 7:</strong> पिछले 6 दिनों के अनुभव की समीक्षा करें।</li>
+  </ul>
+</div>
+(Din kam/zyada karne ho to bas <li> lines kam/zyada karo. Gintii apne aap badal jayegi.)
+(Ek article me ek se zyada challenge bhi rakh sakte ho.)
+
+
+---------- 6. TIMER (kisi bhi article me) ----------
+<div class="mbx-timer" data-minutes="5,10" data-title="अभी आज़माइए: सैर का टाइमर" data-done="शाबाश! सैर पूरी हुई।" data-note="चक्कर, सीने में दर्द या साँस फूले तो तुरंत रुक जाएँ."></div>
+(data-minutes="5,10" me jo minute likhoge wahi buttons banenge. Jaise "2,5,10".)
+(Ye block khali rehta hai, andar kuch nahi likhna.)
