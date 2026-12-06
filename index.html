@@ -575,7 +575,11 @@
           <p class="eyebrow">आइए साथ सीखें</p>
           <h2>आपकी अगली सेहतमंद आदत<br>शुरू होती है <em>एक छोटे कदम से।</em></h2>
           <p>नए वीडियो, व्यावहारिक जानकारी और आसान wellness आइडिया के लिए ManthanBites कम्युनिटी से जुड़ें।</p>
-          <a class="button button-primary" href="https://www.youtube.com/@manthanbites" target="_blank" rel="noopener">YouTube पर Subscribe करें <span>↗</span></a>
+          <div style="display:flex;flex-wrap:wrap;gap:12px">
+            <a class="button button-primary" href="https://www.youtube.com/@manthanbites" target="_blank" rel="noopener">YouTube पर Subscribe करें <span>↗</span></a>
+            <a class="button button-primary" id="wa-channel-btn" href="https://whatsapp.com/channel/0029Vb9auDaGehEKg9tXzT3p" target="_blank" rel="noopener">WhatsApp Channel से जुड़ें <span>↗</span></a>
+          </div>
+          <p style="margin:12px 0 0;font-size:.92rem">WhatsApp Channel पर रोज़ की छोटी सेहत-टिप्स और नए लेख सीधे अपने फ़ोन में पाएँ।</p>
         </div>
         <div class="community-stamp">
           <span>अच्छी<br>आदतें</span>
@@ -617,6 +621,7 @@
         <h4>जुड़ें</h4>
         <a href="https://www.youtube.com/@manthanbites" target="_blank" rel="noopener">YouTube ↗</a>
         <a href="https://wa.me/919286688044" target="_blank" rel="noopener">WhatsApp ↗</a>
+        <a href="https://whatsapp.com/channel/0029Vb9auDaGehEKg9tXzT3p" target="_blank" rel="noopener">WhatsApp Channel ↗</a>
       </div>
 
       <div class="footer-col">
@@ -650,7 +655,7 @@
 
   <script src="assets/js/main.js" defer></script>
 <script>
-document.addEventListener('click',function(e){var a=e.target.closest&&e.target.closest('a[href^="https://wa.me/"]');if(a&&typeof gtag==='function'){gtag('event','whatsapp_click',{page_path:location.pathname});}});
+document.addEventListener('click',function(e){var c=e.target.closest&&e.target.closest('a[href^="https://whatsapp.com/channel/"]');if(c&&typeof gtag==='function'){gtag('event','whatsapp_channel_click',{page_path:location.pathname});}var a=e.target.closest&&e.target.closest('a[href^="https://wa.me/"]');if(a&&typeof gtag==='function'){gtag('event','whatsapp_click',{page_path:location.pathname});}});
 </script>
 </body>
 </html>
