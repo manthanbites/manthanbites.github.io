@@ -63,6 +63,7 @@
   <!-- Main Stylesheet -->
   <link rel="stylesheet" href="assets/css/style.css">
   <link rel="stylesheet" href="assets/css/hindi-fix.css">
+  <link rel="stylesheet" href="assets/css/polish.css?v=1">
 
   <!-- Structured Data -->
   <script type="application/ld+json">
@@ -91,7 +92,7 @@
   </script>
 </head>
 
-<body>
+<body class="mb-home">
   <a class="skip-link" href="#main">मुख्य सामग्री पर जाएँ</a>
 
   <div class="announcement">
@@ -181,6 +182,45 @@
         <div><b>व्यावहारिक</b> आदतें</div>
         <div><b>संतुलित</b> नज़रिया</div>
         <div><b>मुफ्त</b> साप्ताहिक Program</div>
+      </div>
+    </section>
+
+
+    <!-- STATS -->
+    <section class="mb-stats" aria-label="ManthanBites एक नज़र में">
+      <div class="container mb-stats-in">
+        <div><b data-count="13">13</b><span>सरल हिंदी लेख</span></div>
+        <div><b data-count="5">5</b><span>मुफ्त Tools</span></div>
+        <div><b data-count="7">7</b><span>दिन का मुफ्त चैलेंज</span></div>
+        <div><b data-count="100">100</b><span>% मुफ्त जानकारी</span></div>
+      </div>
+    </section>
+
+    <!-- TODAY: DAILY TIP + CHECK-IN -->
+    <section class="section container" id="today">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">रोज़ आएँ • रोज़ सीखें</p>
+          <h2>आज की सेहतमंद शुरुआत</h2>
+        </div>
+        <p>हर दिन एक नई टिप, और 5 छोटी आदतों का चेकलिस्ट। रोज़ टिक करें और अपनी स्ट्रीक बनाएँ।</p>
+      </div>
+      <div class="mb-today-grid">
+        <div class="mb-card mb-tip">
+          <span class="mb-chip">आज की टिप</span>
+          <p class="mb-tip-text" id="mb-tip-text">पहला निवाला लेने से पहले 3 गहरी साँसें लें। भूख और पेट भरने के संकेत समझना आसान हो जाता है।</p>
+          <div class="mb-actions">
+            <button type="button" class="mb-btn mb-btn-alt" id="mb-tip-next">अगली टिप →</button>
+            <a class="mb-btn" id="mb-tip-share" href="https://wa.me/?text=https%3A%2F%2Fmanthanbites.github.io%2F" target="_blank" rel="noopener">WhatsApp पर शेयर करें</a>
+          </div>
+        </div>
+        <div class="mb-card mb-checkin">
+          <div class="mb-ci-head"><span class="mb-chip">आज की आदतें</span><span class="mb-streak" id="mb-streak"></span></div>
+          <ul class="mb-ci-list" id="mb-ci-list"></ul>
+          <div class="mb-bar"><i id="mb-bar-fill"></i></div>
+          <p class="mb-ci-msg" id="mb-ci-msg"></p>
+          <a class="mb-ci-more" href="habit-tracker.html">पूरा Habit Tracker देखें →</a>
+        </div>
       </div>
     </section>
 
@@ -489,6 +529,19 @@
       </p>
     </section>
 
+
+    <!-- QUIZ BAND -->
+    <section class="container">
+      <div class="mb-quiz-band">
+        <div>
+          <p class="eyebrow">सिर्फ़ 2 मिनट • मुफ्त</p>
+          <h2>आप कितने ध्यान से खाते हैं?</h2>
+          <p>10 आसान सवालों का Mindful Eating क्विज़ लें और जानें।</p>
+        </div>
+        <a class="button button-primary" href="mindful-eating-quiz.html">क्विज़ शुरू करें <span>→</span></a>
+      </div>
+    </section>
+
     <!-- FREE PROGRAM -->
     <section class="section container" id="program">
       <div class="section-heading">
@@ -654,6 +707,7 @@
   </a>
 
   <script src="assets/js/main.js" defer></script>
+  <script src="assets/js/engage-plus.js?v=1" defer></script>
 <script>
 document.addEventListener('click',function(e){var c=e.target.closest&&e.target.closest('a[href^="https://whatsapp.com/channel/"]');if(c&&typeof gtag==='function'){gtag('event','whatsapp_channel_click',{page_path:location.pathname});}var a=e.target.closest&&e.target.closest('a[href^="https://wa.me/"]');if(a&&typeof gtag==='function'){gtag('event','whatsapp_click',{page_path:location.pathname});}});
 </script>
