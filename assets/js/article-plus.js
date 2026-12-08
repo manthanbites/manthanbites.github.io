@@ -271,12 +271,60 @@
     return s;
   }
 
+
+  /* 3d. Save article for later (local-only, no account required) */
+  function buildSave() {
+    var s = el('section', 'mbx-card mbx-save');
+    s.setAttribute('aria-labelledby', 'mbx-save-title');
+    s.innerHTML =
+      '<div class="mbx-save-copy"><span class="mbx-save-icon" aria-hidden="true">🔖</span>' +
+      '<div><h2 id="mbx-save-title">इस लेख को बाद में पढ़ें</h2>' +
+      '<p>इसे अपनी निजी Reading List में सेव करें। आपकी सूची इसी Browser में सुरक्षित रहेगी।</p></div></div>' +
+      '<div class="mbx-save-actions"><button type="button" class="mbx-save-btn" aria-pressed="false">＋ लेख सेव करें</button>' +
+      '<a href="saved-articles.html" class="mbx-save-link">मेरी Reading List देखें →</a></div>' +
+      '<p class="mbx-save-status" role="status" aria-live="polite"></p>';
+    var btn = $('.mbx-save-btn', s), status = $('.mbx-save-status', s);
+    var key = 'mb_saved_articles';
+    var path = location.pathname.split('/').pop() || 'index.html';
+    function read() {
+      try { var v = JSON.parse(localStorage.getItem(key) || '[]'); return Array.isArray(v) ? v : []; }
+      catch (e) { return []; }
+    }
+    function isSaved(items) { return items.some(function (x) { return x && x.url === path; }); }
+    function paint() {
+      var yes = isSaved(read());
+      btn.setAttribute('aria-pressed', String(yes));
+      btn.classList.toggle('is-saved', yes);
+      btn.textContent = yes ? '✓ Reading List में सेव है' : '＋ लेख सेव करें';
+      status.textContent = yes ? 'यह लेख आपकी Reading List में है।' : '';
+    }
+    btn.addEventListener('click', function () {
+      var items = read(), i = items.findIndex(function (x) { return x && x.url === path; });
+      if (i >= 0) {
+        items.splice(i, 1);
+        status.textContent = 'लेख Reading List से हटा दिया गया।';
+        track('article_unsave', { article_path: path });
+      } else {
+        items.unshift({ url: path, title: pageTitle, savedAt: new Date().toISOString() });
+        items = items.slice(0, 100);
+        status.textContent = 'लेख आपकी Reading List में सेव हो गया।';
+        track('article_save', { article_path: path });
+      }
+      try { localStorage.setItem(key, JSON.stringify(items)); }
+      catch (e) { status.textContent = 'Browser Storage उपलब्ध नहीं है।'; }
+      paint();
+    });
+    paint();
+    return s;
+  }
+
   function initEndBlocks() {
     var main = $('main');
     if (!main) return;
     var host = $('article', main) || main;
     var frag = document.createDocumentFragment();
     if (!$('.mb-tools, .mbx-tools', main)) frag.appendChild(buildTools());
+    if (!$('.mbx-save', main)) frag.appendChild(buildSave());
     if (!$('.mbx-channel', main)) frag.appendChild(buildChannel());
     if (!$('.author-card, .mbx-author', main)) frag.appendChild(buildAuthor());
     if (!$('.article-share, .mbx-share', main)) frag.appendChild(buildShare());
