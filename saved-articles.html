@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="hi-IN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>मेरी Reading List | ManthanBites</title>
+<meta name="description" content="ManthanBites पर सेव किए गए अपने पसंदीदा Health और Nutrition लेख एक जगह देखें।">
+<meta name="robots" content="noindex, follow">
+<link rel="canonical" href="https://manthanbites.github.io/saved-articles.html">
+<meta name="theme-color" content="#173f35">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/css/style.css">
+<link rel="stylesheet" href="assets/css/hindi-fix.css">
+<link rel="stylesheet" href="assets/css/polish.css?v=1">
+<style>
+.reading-list{max-width:900px;margin:0 auto;padding:58px 20px 90px;min-height:65vh}
+.reading-list h1{color:#173f35;font-size:clamp(2rem,5vw,3rem);margin:0 0 8px}
+.reading-list .intro{color:#627168;margin:0 0 28px;line-height:1.7}
+.saved-list{display:grid;gap:14px}
+.saved-item{display:flex;align-items:center;justify-content:space-between;gap:18px;padding:20px 22px;background:#fff;border:1px solid rgba(23,63,53,.14);border-radius:18px;box-shadow:0 8px 28px rgba(23,63,53,.05)}
+.saved-item h2{font-size:1.12rem;margin:0 0 6px;color:#173f35}
+.saved-item p{margin:0;color:#68766e;font-size:.88rem}
+.saved-actions{display:flex;gap:10px;align-items:center;flex-shrink:0}
+.saved-actions a,.saved-actions button{font:inherit;font-weight:700;font-size:.85rem;border-radius:999px;padding:10px 15px}
+.saved-actions a{background:#173f35;color:#fff;text-decoration:none}
+.saved-actions button{border:1px solid #d8e2dc;background:#fff;color:#7c3932;cursor:pointer}
+.empty-state{text-align:center;padding:42px 22px;border:1px dashed rgba(23,63,53,.25);border-radius:20px;background:#f7faf8}
+.empty-state .emoji{font-size:2.4rem}
+.empty-state h2{color:#173f35;margin:10px 0}
+.empty-state p{color:#627168;line-height:1.7}
+.empty-state a{display:inline-block;margin-top:10px;background:#173f35;color:#fff;padding:12px 20px;border-radius:999px;text-decoration:none;font-weight:700}
+@media(max-width:600px){.saved-item{display:block}.saved-actions{margin-top:14px}.saved-actions>*{flex:1;text-align:center}}
+</style>
+</head>
+<body>
+<a class="skip-link" href="#main">मुख्य सामग्री पर जाएँ</a>
+<header class="site-header"><div class="container nav-wrap">
+<a class="brand" href="index.html" aria-label="ManthanBites होम"><span class="brand-mark">M</span><span>Manthan<span class="brand-accent">Bites</span><small>HEALTH • HABITS • HARMONY</small></span></a>
+<button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="मेन्यू खोलें"><span></span><span></span><span></span></button>
+<nav id="primary-nav" class="nav-links" aria-label="मुख्य Navigation">
+<a href="index.html#explore">जानें</a><a href="index.html#tools">मुफ्त Tools</a><a href="articles.html">सभी लेख</a><a href="saved-articles.html" aria-current="page">मेरी Reading List</a><a class="nav-cta" href="https://www.youtube.com/@manthanbites" target="_blank" rel="noopener">Subscribe करें ↗</a>
+</nav></div></header>
+<main id="main" class="reading-list">
+<p class="eyebrow">आपकी निजी लाइब्रेरी</p>
+<h1>मेरी Reading List 🔖</h1>
+<p class="intro">यहाँ वे लेख दिखेंगे जिन्हें आपने बाद में पढ़ने के लिए सेव किया है। सूची इसी Browser और Device में रहती है; किसी Account की ज़रूरत नहीं।</p>
+<div id="saved-list" class="saved-list" aria-live="polite"></div>
+</main>
+<footer class="site-footer"><div class="container"><p>Learn with curiosity. Live with balance.</p><p>© <span id="year"></span> ManthanBites</p></div></footer>
+<script src="assets/js/main.js"></script>
+<script>
+(function(){
+ var KEY='mb_saved_articles', box=document.getElementById('saved-list');
+ function read(){try{var a=JSON.parse(localStorage.getItem(KEY)||'[]');return Array.isArray(a)?a:[]}catch(e){return[]}}
+ function render(){
+  var items=read();
+  if(!items.length){box.innerHTML='<div class="empty-state"><div class="emoji">📚</div><h2>आपकी Reading List अभी खाली है</h2><p>किसी भी Health Article के अंत में “लेख सेव करें” दबाएँ। वह यहाँ दिखाई देगा।</p><a href="articles.html">लेख पढ़ना शुरू करें</a></div>';return}
+  box.innerHTML='';
+  items.forEach(function(item){
+   if(!item||!item.url||!item.title)return;
+   var row=document.createElement('article');row.className='saved-item';
+   var info=document.createElement('div'),h=document.createElement('h2'),p=document.createElement('p');
+   h.textContent=item.title;p.textContent='ManthanBites लेख';
+   info.appendChild(h);info.appendChild(p);
+   var actions=document.createElement('div');actions.className='saved-actions';
+   var link=document.createElement('a');link.href=item.url;link.textContent='लेख पढ़ें →';
+   var del=document.createElement('button');del.type='button';del.textContent='हटाएँ';del.setAttribute('aria-label',item.title+' को Reading List से हटाएँ');
+   del.addEventListener('click',function(){var next=read().filter(function(x){return x&&x.url!==item.url});try{localStorage.setItem(KEY,JSON.stringify(next))}catch(e){}render()});
+   actions.appendChild(link);actions.appendChild(del);row.appendChild(info);row.appendChild(actions);box.appendChild(row);
+  });
+ }
+ render();document.getElementById('year').textContent=new Date().getFullYear();
+})();
+</script>
+</body></html>
