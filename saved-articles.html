@@ -43,15 +43,87 @@
 <a class="brand" href="index.html" aria-label="ManthanBites होम"><span class="brand-mark">M</span><span>Manthan<span class="brand-accent">Bites</span><small>HEALTH • HABITS • HARMONY</small></span></a>
 <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="मेन्यू खोलें"><span></span><span></span><span></span></button>
 <nav id="primary-nav" class="nav-links" aria-label="मुख्य Navigation">
-<a href="index.html#explore">जानें</a><a href="index.html#tools">मुफ्त Tools</a><a href="articles.html">सभी लेख</a><a href="saved-articles.html" aria-current="page">मेरी Reading List</a><a class="nav-cta" href="https://www.youtube.com/@manthanbites" target="_blank" rel="noopener">Subscribe करें ↗</a>
-</nav></div></header>
+        <a href="articles.html">सभी लेख</a>
+        <a href="index.html#tools">मुफ्त Tools</a>
+        <a href="index.html#approach">हमारा तरीका</a>
+        <a href="index.html#community">समुदाय</a>
+        <a class="nav-cta" href="index.html#program">मुफ्त Program</a>
+      </nav></div></header>
 <main id="main" class="reading-list">
 <p class="eyebrow">आपकी निजी लाइब्रेरी</p>
 <h1>मेरी Reading List 🔖</h1>
 <p class="intro">यहाँ वे लेख दिखेंगे जिन्हें आपने बाद में पढ़ने के लिए सेव किया है। सूची इसी Browser और Device में रहती है; किसी Account की ज़रूरत नहीं।</p>
 <div id="saved-list" class="saved-list" aria-live="polite"></div>
 </main>
-<footer class="site-footer"><div class="container"><p>Learn with curiosity. Live with balance.</p><p>© <span id="year"></span> ManthanBites</p></div></footer>
+<footer class="site-footer">
+
+  <div class="container footer-main">
+
+    <div class="footer-brand">
+
+      <a class="brand brand-footer" href="index.html">
+        <span class="brand-mark">M</span>
+        <span>
+          Manthan<span class="brand-accent">Bites</span>
+          <small>HEALTH • HABITS • HARMONY</small>
+        </span>
+      </a>
+
+      <p>
+        रोज़मर्रा के बेहतर विकल्पों के लिए Nutrition से जुड़ी सरल और उपयोगी जानकारी।
+      </p>
+
+    </div>
+
+
+    <div class="footer-col">
+
+      <h4>जानें</h4>
+      <a href="articles.html">सभी लेख</a>
+      <a href="index.html#tools">मुफ्त Tools</a>
+      <a href="index.html#program">मुफ्त Program</a>
+
+    </div>
+
+
+    <div class="footer-col">
+
+      <h4>भरोसा</h4>
+      <a href="author.html">लेखक</a>
+      <a href="editorial-policy.html">संपादकीय नीति</a>
+      <a href="references.html">संदर्भ</a>
+
+    </div>
+
+
+    <div class="footer-col">
+
+      <h4>जानकारी</h4>
+      <a href="disclaimer.html">स्वास्थ्य अस्वीकरण</a>
+      <a href="contact.html">संपर्क</a>
+      <a href="privacy.html">गोपनीयता नीति</a>
+
+    </div>
+
+  </div>
+
+
+  <div class="container footer-bottom">
+
+    <span>© 2026 ManthanBites. सर्वाधिकार सुरक्षित।</span>
+
+    <span>जिज्ञासा से सीखें, संतुलन से जिएँ।</span>
+
+  </div>
+
+
+  <div class="container footer-disclaimer">
+
+    इस वेबसाइट की सामग्री केवल सामान्य शैक्षिक जानकारी के लिए है। यह किसी व्यक्तिगत मेडिकल या डाइट सलाह का विकल्प नहीं है।
+
+  </div>
+
+</footer>
 <script src="assets/js/main.js"></script>
 <script>
 (function(){
@@ -74,7 +146,7 @@
    actions.appendChild(link);actions.appendChild(del);row.appendChild(info);row.appendChild(actions);box.appendChild(row);
   });
  }
- render();document.getElementById('year').textContent=new Date().getFullYear();
+ render();(function(y){if(y)y.textContent=new Date().getFullYear();})(document.getElementById('year'));
 })();
 </script>
 </body></html>
