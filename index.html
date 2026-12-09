@@ -90,6 +90,7 @@
     ]
   }
   </script>
+  <link rel="stylesheet" href="assets/css/homepage-premium.css?v=1">
 </head>
 
 <body class="mb-home">
@@ -113,6 +114,7 @@
 
       <nav id="primary-nav" class="nav-links" aria-label="मुख्य Navigation">
         <a href="#explore">जानें</a>
+        <a href="#popular">लोकप्रिय लेख</a>
         <a href="#tools">मुफ्त Tools</a>
         <a href="#program">मुफ्त Program</a>
         <a href="articles.html">लेख</a>
@@ -197,6 +199,50 @@
       </div>
     </section>
 
+
+    <!-- PREMIUM: EDITORIAL PICKS / TRENDING -->
+    <section class="mb-premium-picks" id="popular" aria-labelledby="popular-title">
+      <div class="container">
+        <div class="mb-premium-section-head">
+          <div>
+            <p class="eyebrow">पाठकों के लिए चुने गए लेख</p>
+            <h2 id="popular-title">आज क्या पढ़ें?</h2>
+            <p>रोज़मर्रा की सेहत से जुड़े उपयोगी विषयों से शुरुआत करें।</p>
+          </div>
+          <a class="mb-premium-viewall" href="articles.html">सभी लेख देखें <span>→</span></a>
+        </div>
+        <div class="mb-premium-pick-grid">
+          <a class="mb-premium-pick mb-premium-pick-feature" href="khane-ke-baad-sair-kitni-der-aur-kab.html">
+            <img src="assets/img/articles/khane-ke-baad-sair.jpg" alt="खाने के बाद हल्की सैर करते हुए भारतीय दंपति" width="1200" height="675" fetchpriority="high">
+            <span class="mb-premium-pick-shade"></span>
+            <span class="mb-premium-pick-content">
+              <span class="mb-premium-tag">रोज़ की आदत</span>
+              <strong>खाने के बाद सैर: कितनी देर और कब?</strong>
+              <small>5 मिनट में पढ़ें · लेख पढ़ें →</small>
+            </span>
+          </a>
+          <a class="mb-premium-pick" href="indian-diet-protein-gap.html">
+            <img src="assets/img/articles/protein-spread.jpg" alt="दाल, चना, पनीर और अन्य प्रोटीन स्रोतों की थाली" width="1200" height="675" loading="lazy">
+            <span class="mb-premium-pick-shade"></span>
+            <span class="mb-premium-pick-content">
+              <span class="mb-premium-tag">भारतीय पोषण</span>
+              <strong>रोटी-दाल खाते हैं, फिर भी Protein कम हो सकता है?</strong>
+              <small>लेख पढ़ें →</small>
+            </span>
+          </a>
+          <a class="mb-premium-pick" href="dheere-chabakar-khane-ki-aadat.html">
+            <img src="assets/img/articles/dheere-hero.jpg" alt="परिवार के साथ शांति से भोजन करते हुए लोग" width="1200" height="675" loading="lazy">
+            <span class="mb-premium-pick-shade"></span>
+            <span class="mb-premium-pick-content">
+              <span class="mb-premium-tag">Mindful Eating</span>
+              <strong>धीरे चबाकर खाने की आदत</strong>
+              <small>लेख पढ़ें →</small>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
     <!-- TODAY: DAILY TIP + CHECK-IN -->
     <section class="section container" id="today">
       <div class="section-heading">
@@ -221,6 +267,41 @@
           <div class="mb-bar"><i id="mb-bar-fill"></i></div>
           <p class="mb-ci-msg" id="mb-ci-msg"></p>
           <a class="mb-ci-more" href="habit-tracker.html">पूरा Habit Tracker देखें →</a>
+        </div>
+      </div>
+    </section>
+
+
+    <!-- PREMIUM: PERSONAL READER SNAPSHOT -->
+    <section class="mb-reader-section container" aria-labelledby="mb-reader-title">
+      <div class="mb-reader-panel">
+        <div class="mb-reader-copy">
+          <p class="eyebrow">आपकी अपनी जगह</p>
+          <h2 id="mb-reader-title">आपकी Wellness प्रगति</h2>
+          <p>आपकी आदतों और सेव किए गए लेखों का छोटा-सा निजी सारांश। यह जानकारी इसी Browser में रहती है।</p>
+          <a class="button button-light" href="dashboard.html">पूरा Dashboard देखें <span>→</span></a>
+        </div>
+        <div class="mb-reader-stats" aria-live="polite">
+          <div class="mb-reader-stat">
+            <span class="mb-reader-icon" aria-hidden="true">✓</span>
+            <strong id="mb-home-habits">—</strong>
+            <small>आज पूरी आदतें</small>
+          </div>
+          <div class="mb-reader-stat">
+            <span class="mb-reader-icon" aria-hidden="true">🔥</span>
+            <strong id="mb-home-streak">—</strong>
+            <small>दिन की स्ट्रीक</small>
+          </div>
+          <div class="mb-reader-stat">
+            <span class="mb-reader-icon" aria-hidden="true">🔖</span>
+            <strong id="mb-home-saved">—</strong>
+            <small>सेव किए लेख</small>
+          </div>
+          <div class="mb-reader-progress">
+            <div class="mb-reader-progress-head"><span>आज की आदतें</span><b id="mb-home-percent">0%</b></div>
+            <div class="mb-reader-progress-track"><i id="mb-home-progress"></i></div>
+            <a href="saved-articles.html">मेरी Reading List खोलें →</a>
+          </div>
         </div>
       </div>
     </section>
@@ -709,6 +790,8 @@
 
   <script src="assets/js/main.js" defer></script>
   <script src="assets/js/engage-plus.js?v=1" defer></script>
+  <script src="assets/js/homepage-premium.js?v=1" defer></script>
+
 <script>
 document.addEventListener('click',function(e){var c=e.target.closest&&e.target.closest('a[href^="https://whatsapp.com/channel/"]');if(c&&typeof gtag==='function'){gtag('event','whatsapp_channel_click',{page_path:location.pathname});}var a=e.target.closest&&e.target.closest('a[href^="https://wa.me/"]');if(a&&typeof gtag==='function'){gtag('event','whatsapp_click',{page_path:location.pathname});}});
 </script>
