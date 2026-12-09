@@ -1,0 +1,39 @@
+/* ManthanBites premium: Dashboard, Habit Tracker, Quiz, Challenge */
+body .tool-main .card,body .dashboard-main .card{border-radius:20px;padding:28px;box-shadow:none;border:1px solid #dbe5de;background:#fff}
+body .dashboard-main .eyebrow{color:#2f6f58;font-weight:700}
+body .dash-notice{background:#edf3ee;border:0;border-left:4px solid #e5a823;border-radius:0 14px 14px 0;color:#2c4a3e}
+
+/* dashboard: one dark band of four numbers */
+body .dash-stats{gap:0;background:#0d3027;border-radius:24px;padding:8px;margin:26px 0}
+body .dash-stat{background:transparent;border:0;border-left:1px solid rgba(255,255,255,.14);border-radius:0;box-shadow:none;padding:22px 26px;color:#b9cfc3;overflow:visible}
+body .dash-stat:first-child{border-left:0}
+body .dash-stat::before,body .dash-stat::after{display:none}
+body .dash-stat span{color:#b9cfc3;font-size:.9rem}
+body .dash-stat strong{font:400 2.5rem/1.2 "Tiro Devanagari Hindi",Georgia,serif;color:#e5a823}
+body .dash-stat small{color:#8fb0a0}
+body .month-kpis strong,body .report-grid strong{font:400 2rem/1.2 "Tiro Devanagari Hindi",Georgia,serif;color:#17493b}
+body .month-kpis>div,body .report-grid>div{background:#f3f7f4;border:0;border-radius:14px}
+body .dash-period{background:#edf3ee;color:#2f6f58;border-radius:999px}
+body .dash-actions .dash-action{background:#fff;border:1px solid #dbe5de;border-radius:18px;box-shadow:none;transition:border-color .2s,background .2s}
+body .dash-actions .dash-action:hover{background:#edf3ee;border-color:#2f6f58}
+body .dash-actions .dash-action strong{font:400 1.3rem "Tiro Devanagari Hindi",Georgia,serif;color:#0d3027}
+body .button.button-secondary{background:transparent;border:1.5px solid #17493b;color:#17493b}
+body .bar{background:#edf3ee;border-radius:99px}
+body .bar i{background:#e5a823;border-radius:99px}
+
+/* habit tracker */
+body .tool-summary{display:grid;grid-template-columns:repeat(3,1fr);gap:12px}
+body .tool-summary h3{grid-column:1/-1;margin:0 0 4px}
+body .tool-summary p{margin:0;background:#edf3ee;border-radius:14px;padding:14px 18px;font-weight:700;color:#17493b;font-size:.95rem}
+body .tw th{color:#566860;font-weight:600;font-size:.8rem;border-bottom:2px solid #dbe5de}
+body .tw td button.cell{width:36px;height:36px;border-radius:50%;border:1.5px solid #b9cdc1;background:#fff;color:#9db5a9;font-size:1rem;cursor:pointer;transition:background .15s}
+body .tool-main button.cell.on{background:#17493b;border-color:#17493b;color:#fff}
+body .tw td button.mini-delete{background:none;border:0;color:#9a4a3a;text-decoration:underline;text-underline-offset:3px;font-weight:600}
+
+/* quiz + challenge options */
+body .opt{display:block;width:100%;text-align:left;border-radius:14px;border:1.5px solid #dbe5de;background:#fff;padding:14px 18px;margin:0 0 10px;font:inherit;cursor:pointer;transition:border-color .2s,background .2s}
+body .opt:hover{border-color:#2f6f58;background:#f3f7f4}
+body .opt.selected{background:#17493b;border-color:#17493b;color:#fff}
+body .day{border-radius:18px;border:1px solid #dbe5de;background:#fff}
+body .day.done{border-color:#e5a823;background:#fffaf0}
+@media(max-width:700px){body .dash-stats{grid-template-columns:1fr 1fr}body .dash-stat:nth-child(odd){border-left:0}body .tool-summary{grid-template-columns:1fr}}

@@ -40,3 +40,4 @@ body .mb-chip,body .mb-filter{border-radius:999px}
 body main .empty-state a{color:#fff;border-bottom:0}
 html body main .empty-state a{color:#fff!important}
 html body a.share-btn,html body a.mb-share{color:#fff!important}
+body:has(.mbx-feedback) section.mb-vote{display:none}
