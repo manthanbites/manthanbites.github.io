@@ -718,19 +718,25 @@
 
 
 <script src="assets/js/main.js" defer></script>
+<script src="assets/js/latest-posts.js?v=1" defer></script>
 
 <script>
 (function(){
   var input=document.getElementById('mb-search-input');
   var grid=document.getElementById('mb-article-grid');
   if(!input||!grid)return;
-  var cards=Array.prototype.slice.call(grid.querySelectorAll('.article-card'));
+  var cards,index,total;
   var status=document.getElementById('mb-search-status');
   var empty=document.getElementById('mb-search-empty');
-  var total=cards.length;
-  var index=cards.map(function(c){
-    return ((c.getAttribute('data-keywords')||'')+' '+c.textContent).toLowerCase().replace(/\s+/g,' ');
-  });
+  function collect(){
+    cards=Array.prototype.slice.call(grid.querySelectorAll('.article-card'));
+    total=cards.length;
+    index=cards.map(function(c){
+      return ((c.getAttribute('data-keywords')||'')+' '+c.textContent).toLowerCase().replace(/\s+/g,' ');
+    });
+  }
+  collect();
+  document.addEventListener('mb:posts-ready',function(){collect();run();});
   function run(){
     var q=input.value.toLowerCase().replace(/\s+/g,' ').trim();
     var words=q?q.split(' '):[];

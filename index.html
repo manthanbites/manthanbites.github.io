@@ -61,6 +61,7 @@
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="assets/img/articles/dheere-thali-top.jpg" fetchpriority="high">
   <link rel="stylesheet" href="assets/css/home-v2.css?v=1">
+  <link rel="stylesheet" href="assets/css/home-premium-plus.css?v=1">
 
   <!-- Main Stylesheet -->
   
@@ -122,6 +123,7 @@
       <div class="container">
         <div class="hero-grid">
           <div class="hero-copy">
+            <a class="mb-hero-latest" id="mb-hero-latest" href="articles.html" hidden><b>नया लेख</b><span></span></a>
             <h1>सेहतमंद आदतें,<br>बेहतर जीवन।</h1>
             <p class="hero-lead">सरल हिंदी में Nutrition की जानकारी, Mindful Eating और छोटी-छोटी आदतें, भारतीय थाली और रोज़ की दिनचर्या के हिसाब से।</p>
             <div class="hero-actions">
@@ -131,12 +133,14 @@
             <p class="hero-note">क्रैश डाइट वाली सोच नहीं। अपनी रफ़्तार से सीखें और आदतें बनाएँ।</p>
           </div>
           <div class="hero-art">
+            <div class="hero-chip hero-chip-a"><i>7</i><span>दिन, 7 छोटी आदतें<br>मुफ्त चैलेंज</span></div>
+            <div class="hero-chip hero-chip-b"><i>✓</i><span>भारतीय थाली के<br>हिसाब से</span></div>
             <div class="thali"><img src="assets/img/articles/dheere-thali-top.jpg" alt="स्टील की थाली में दाल, चावल, रोटी, सब्ज़ियाँ, दही और सलाद का संतुलित भारतीय भोजन" width="1000" height="562" fetchpriority="high"></div>
             <p class="thali-cap">परफेक्शन नहीं, संतुलन।</p>
           </div>
         </div>
         <div class="hero-stats" aria-label="ManthanBites एक नज़र में">
-          <div><b data-count="13">13</b><span>सरल हिंदी लेख</span></div>
+          <div><b data-posts-count>14</b><span>सरल हिंदी लेख</span></div>
           <div><b data-count="5">5</b><span>मुफ्त Tools</span></div>
           <div><b data-count="7">7</b><span>दिन का मुफ्त चैलेंज</span></div>
           <div><b><i data-count="100">100</i>%</b><span>मुफ्त जानकारी</span></div>
@@ -144,145 +148,74 @@
       </div>
     </section>
 
-<!-- LATEST GUIDES: EXISTING 3 + NEW 4 -->
+<!-- LATEST ARTICLES: ye cards assets/data/posts.json se apne-aap badalte hain (assets/js/latest-posts.js). Neeche ke cards sirf backup hain. -->
     <section class="section container" id="latest">
       <div class="section-heading">
         <div>
-          <h2>इन लेखों से शुरुआत करें</h2>
+          <h2>ताज़ा लेख</h2>
         </div>
-        <p>छोटे बदलाव अच्छी शुरुआत हो सकते हैं। कोई एक विचार चुनें और उसे अपना बनाएँ।</p>
+        <p>सबसे नया लेख सबसे ऊपर। कोई एक विचार चुनें और आज से अपनाएँ।</p>
       </div>
 
-      <div class="article-grid">
-
-        <!-- EXISTING ARTICLE 1 -->
+      <div class="article-grid" id="mb-latest-grid">
         <article class="article-card">
-          <a class="article-art art-bite" href="khane-ke-baad-sair-kitni-der-aur-kab.html" aria-label="खाने के बाद सैर: कितनी देर और कब?">
-            <span class="art-label">रोज़ की आदत</span>
-            <img class="article-photo" src="assets/img/articles/khane-ke-baad-sair.jpg" alt="रात में घर की छत पर हाथ थामे धीरे-धीरे टहलता एक भारतीय दंपति, पास में तुलसी और गेंदे के गमले" width="1200" height="675" loading="lazy" decoding="async" onerror="this.style.display='none'">
-          </a>
+          <a class="article-art" href="phal-khane-ka-sahi-samay.html" aria-label="फल खाने का सही समय क्या है? खाली पेट, भोजन के बाद या रात में?" tabindex="-1"><img class="article-photo" src="assets/img/articles/mithe-jamun-fruit.jpg" alt="" width="1200" height="675" loading="lazy" decoding="async"></a>
           <div class="article-body">
-            <p class="article-meta">रोज़ की आदत <span>•</span> 5 मिनट में पढ़ें</p>
+            <p class="article-meta"><b class="mb-pill">संतुलित पोषण</b><time datetime="2026-12-09">9 दिसंबर 2026</time><small>6 मिनट</small></p>
+            <h3><a href="phal-khane-ka-sahi-samay.html">फल खाने का सही समय क्या है? खाली पेट, भोजन के बाद या रात में?</a></h3>
+            <p>फल सुबह खाली पेट, भोजन के बाद या रात में कब खाना चाहिए? जानें फल खाने के समय से जुड़े मिथक, Whole Fruit के फायदे और Diabetes में Portion का महत्व।</p>
+            <a class="read-link" href="phal-khane-ka-sahi-samay.html">लेख पढ़ें</a>
+          </div>
+        </article>
+        <article class="article-card">
+          <a class="article-art" href="khane-ke-baad-sair-kitni-der-aur-kab.html" aria-label="खाने के बाद सैर: कितनी देर और कब?" tabindex="-1"><img class="article-photo" src="assets/img/articles/khane-ke-baad-sair.jpg" alt="" width="1200" height="675" loading="lazy" decoding="async"></a>
+          <div class="article-body">
+            <p class="article-meta"><b class="mb-pill">रोज़ की आदत</b><time datetime="2026-12-03">3 दिसंबर 2026</time><small>5 मिनट</small></p>
             <h3><a href="khane-ke-baad-sair-kitni-der-aur-kab.html">खाने के बाद सैर: कितनी देर और कब?</a></h3>
-            <p>खाने के बाद की हल्की सैर पर शोध क्या कहता है, और कितनी देर व कब चलें।</p>
+            <p>खाने के बाद कितनी देर टहलना चाहिए? जानिए शोध क्या कहता है: 2–5 मिनट की हल्की सैर, सही समय और किन्हें पहले डॉक्टर से पूछना चाहिए।</p>
             <a class="read-link" href="khane-ke-baad-sair-kitni-der-aur-kab.html">लेख पढ़ें</a>
           </div>
         </article>
-
         <article class="article-card">
-          <a class="article-art art-bite" href="dheere-chabakar-khane-ki-aadat.html" aria-label="Mindful Eating का लेख पढ़ें">
-            <span class="art-label">Mindful Eating</span>
-            <img class="article-photo" src="assets/img/articles/dheere-hero.jpg" alt="परिवार के साथ घर पर शांति से भोजन करते हुए तीन पीढ़ियाँ" width="1200" height="675" loading="lazy" decoding="async">
-          </a>
+          <a class="article-art" href="dheere-chabakar-khane-ki-aadat.html" aria-label="धीरे चबाकर खाना: क्या Eating Speed आपकी सेहत को प्रभावित करती है?" tabindex="-1"><img class="article-photo" src="assets/img/articles/dheere-hero.jpg" alt="" width="1200" height="675" loading="lazy" decoding="async"></a>
           <div class="article-body">
-            <p class="article-meta">रोज़ की आदत <span>•</span> 5 मिनट में पढ़ें</p>
-            <h3><a href="dheere-chabakar-khane-ki-aadat.html">धीरे चबाकर खाने की आदत</a></h3>
-            <p>खाने के दौरान रफ़्तार धीमी करना और खाने पर ध्यान देना कैसे शुरू करें।</p>
+            <p class="article-meta"><b class="mb-pill">Mindful Eating</b><time datetime="2026-11-27">27 नवंबर 2026</time><small>5 मिनट</small></p>
+            <h3><a href="dheere-chabakar-khane-ki-aadat.html">धीरे चबाकर खाना: क्या Eating Speed आपकी सेहत को प्रभावित करती है?</a></h3>
+            <p>धीरे चबाकर खाना, Mindful Eating और Eating Speed के वैज्ञानिक फायदे जानें। Research, 5 व्यावहारिक आदतें और मुफ्त 7-Day Mindful Eating Challenge।</p>
             <a class="read-link" href="dheere-chabakar-khane-ki-aadat.html">लेख पढ़ें</a>
           </div>
         </article>
-
-        <!-- EXISTING ARTICLE 2 -->
         <article class="article-card">
-          <a class="article-art art-water" href="paani-peene-ka-sahi-tarika.html" aria-label="पानी पीने का लेख पढ़ें">
-            <span class="art-label">पानी की आदत</span>
-            <img class="article-photo" src="assets/img/articles/paani-bottle-copper.jpg" alt="मेज पर रखी स्टील की पानी की बोतल और नींबू-पुदीने वाला तांबे का गिलास" width="1200" height="675" loading="lazy" decoding="async">
-          </a>
+          <a class="article-art" href="khane-ke-baad-bloating-kyun-hoti-hai.html" aria-label="खाने के बाद पेट फूलना और गैस क्यों होती है? 7 कारण और उपाय" tabindex="-1"><img class="article-photo" src="assets/img/articles/bloating-khichdi.jpg" alt="" width="1200" height="675" loading="lazy" decoding="async"></a>
           <div class="article-body">
-            <p class="article-meta">रोज़ की सेहत <span>•</span> 5 मिनट में पढ़ें</p>
-            <h3><a href="paani-peene-ka-sahi-tarika.html">पानी पीने का सही तरीका</a></h3>
-            <p>अपनी प्यास, दिनचर्या और रोज़ की ज़रूरत के हिसाब से पानी पीना कैसे समझें।</p>
-            <a class="read-link" href="paani-peene-ka-sahi-tarika.html">लेख पढ़ें</a>
-          </div>
-        </article>
-
-        <!-- EXISTING ARTICLE 3 -->
-        <article class="article-card">
-          <a class="article-art art-balance" href="bina-stress-ke-weight-balance.html" aria-label="वज़न संतुलन का लेख पढ़ें">
-            <span class="art-label">वज़न संतुलन</span>
-            <img class="article-photo" src="assets/img/articles/bina-stress-poha-chai.jpg" alt="खिड़की के पास आराम से चाय पीती महिला और सामने रखा पोहे का हल्का नाश्ता" width="1200" height="675" loading="lazy" decoding="async">
-          </a>
-          <div class="article-body">
-            <p class="article-meta">टिकाऊ आदतें <span>•</span> 5 मिनट में पढ़ें</p>
-            <h3><a href="bina-stress-ke-weight-balance.html">बिना स्ट्रेस के वज़न संतुलन</a></h3>
-            <p>निरंतरता, व्यावहारिक लक्ष्य और संतुलित आदतों पर एक काम का नज़रिया।</p>
-            <a class="read-link" href="bina-stress-ke-weight-balance.html">लेख पढ़ें</a>
-          </div>
-        </article>
-
-        <!-- NEW ARTICLE 4 -->
-        <article class="article-card">
-          <a class="article-art art-balance" href="packaged-food-label-kaise-padhein.html" aria-label="Food Label का लेख पढ़ें">
-            <span class="art-label">खानपान जागरूकता</span>
-            <img class="article-photo" src="assets/img/articles/packaged-label-hands.jpg" alt="रसोई में पैकेट के पीछे की पोषण जानकारी पढ़ते हाथ" width="1200" height="675" loading="lazy" decoding="async">
-          </a>
-          <div class="article-body">
-            <p class="article-meta">खानपान जागरूकता <span>•</span> 6 मिनट में पढ़ें</p>
-            <h3><a href="packaged-food-label-kaise-padhein.html">Packaged Food का Label कैसे पढ़ें?</a></h3>
-            <p>Calories, चीनी, सोडियम, फ़ाइबर और सामग्री समझकर सोच-समझकर चुनाव कैसे करें।</p>
-            <a class="read-link" href="packaged-food-label-kaise-padhein.html">लेख पढ़ें</a>
-          </div>
-        </article>
-
-        <!-- NEW ARTICLE 5 -->
-        <article class="article-card">
-          <a class="article-art art-bite" href="indian-diet-protein-gap.html" aria-label="प्रोटीन का लेख पढ़ें">
-            <span class="art-label">संतुलित पोषण</span>
-            <img class="article-photo" src="assets/img/articles/protein-spread.jpg" alt="दाल, राजमा, चना, पनीर, दही, अंकुरित अनाज और उबले अंडे" width="1200" height="675" loading="lazy" decoding="async">
-          </a>
-          <div class="article-body">
-            <p class="article-meta">संतुलित पोषण <span>•</span> 6 मिनट में पढ़ें</p>
-            <h3><a href="indian-diet-protein-gap.html">भारतीय खानपान में प्रोटीन कैसे बढ़ाएँ?</a></h3>
-            <p>रोटी, दाल, सब्ज़ी और शाकाहारी combinations से रोज़ के भोजन को प्रोटीन-युक्त बनाने के व्यावहारिक आइडिया।</p>
-            <a class="read-link" href="indian-diet-protein-gap.html">लेख पढ़ें</a>
-          </div>
-        </article>
-
-
-        <!-- MORE ARTICLES (added Dec 2026) -->
-        <article class="article-card">
-          <a class="article-art art-balance" href="raat-ko-late-khana-sahi-ya-galat.html" aria-label="रात को देर से खाना: क्या सच में समस्या है?">
-            <span class="art-label">रोज़ की आदत</span>
-            <img class="article-photo" src="assets/img/articles/raat-dinner-lamp.jpg" alt="लैंप की हल्की रोशनी में मेज पर रखी खिचड़ी, दही, सलाद और रोटी का हल्का डिनर" width="1200" height="675" loading="lazy" decoding="async">
-          </a>
-          <div class="article-body">
-            <p class="article-meta">रोज़ की आदत <span>•</span> 5 मिनट में पढ़ें</p>
-            <h3><a href="raat-ko-late-khana-sahi-ya-galat.html">रात को देर से खाना: क्या सच में समस्या है?</a></h3>
-            <p>देर रात के खाने के बारे में सच, और उसे हल्का रखने के तरीके।</p>
-            <a class="read-link" href="raat-ko-late-khana-sahi-ya-galat.html">लेख पढ़ें</a>
-          </div>
-        </article>
-
-        <article class="article-card">
-          <a class="article-art art-water" href="mithe-ki-craving-kyun-hoti-hai.html" aria-label="मीठा खाने की इच्छा क्यों होती है?">
-            <span class="art-label">Mindful Eating</span>
-            <img class="article-photo" src="assets/img/articles/mithe-jamun-fruit.jpg" alt="प्लेट में एक गुलाब जामुन और पास में सेब, अमरूद व अनार वाला फलों का कटोरा" width="1200" height="675" loading="lazy" decoding="async">
-          </a>
-          <div class="article-body">
-            <p class="article-meta">Mindful Eating <span>•</span> 5 मिनट में पढ़ें</p>
-            <h3><a href="mithe-ki-craving-kyun-hoti-hai.html">मीठा खाने की इच्छा क्यों होती है?</a></h3>
-            <p>मीठा खाने का मन क्यों करता है, और बिना अपराधबोध के उसे कैसे संभालें।</p>
-            <a class="read-link" href="mithe-ki-craving-kyun-hoti-hai.html">लेख पढ़ें</a>
-          </div>
-        </article>
-
-        <article class="article-card">
-          <a class="article-art art-bite" href="khane-ke-baad-bloating-kyun-hoti-hai.html" aria-label="खाने के बाद पेट फूलना और गैस क्यों होती है?">
-            <span class="art-label">पाचन और Gut</span>
-            <img class="article-photo" src="assets/img/articles/bloating-khichdi.jpg" alt="खिचड़ी, दही और सलाद वाली हल्की और संतुलित थाली" width="1200" height="675" loading="lazy" decoding="async">
-          </a>
-          <div class="article-body">
-            <p class="article-meta">पाचन और Gut <span>•</span> 5 मिनट में पढ़ें</p>
-            <h3><a href="khane-ke-baad-bloating-kyun-hoti-hai.html">खाने के बाद पेट फूलना और गैस क्यों होती है?</a></h3>
-            <p>पेट फूलने के आम कारण और राहत देने वाली छोटी, व्यावहारिक आदतें।</p>
+            <p class="article-meta"><b class="mb-pill">पाचन और Gut</b><time datetime="2026-11-24">24 नवंबर 2026</time><small>8 मिनट</small></p>
+            <h3><a href="khane-ke-baad-bloating-kyun-hoti-hai.html">खाने के बाद पेट फूलना और गैस क्यों होती है? 7 कारण और उपाय</a></h3>
+            <p>खाने के बाद पेट फूलना (Bloating), गैस और भारीपन के 7 सामान्य कारण जानें। Eating Habits, Food Diary, राहत देने वाली आदतें और डॉक्टर से कब मिलें।</p>
             <a class="read-link" href="khane-ke-baad-bloating-kyun-hoti-hai.html">लेख पढ़ें</a>
           </div>
         </article>
-
-        </div>
+        <article class="article-card">
+          <a class="article-art" href="raat-ko-late-khana-sahi-ya-galat.html" aria-label="रात को देर से खाना: क्या सच में समस्या है?" tabindex="-1"><img class="article-photo" src="assets/img/articles/raat-dinner-lamp.jpg" alt="" width="1200" height="675" loading="lazy" decoding="async"></a>
+          <div class="article-body">
+            <p class="article-meta"><b class="mb-pill">रोज़ की आदत</b><time datetime="2026-11-24">24 नवंबर 2026</time><small>5 मिनट</small></p>
+            <h3><a href="raat-ko-late-khana-sahi-ya-galat.html">रात को देर से खाना: क्या सच में समस्या है?</a></h3>
+            <p>रात को देर से Dinner करने का Acidity, Acid Reflux, नींद और Weight Management से क्या संबंध है? Scientific Research और आसान Indian Meal Tips जानें।</p>
+            <a class="read-link" href="raat-ko-late-khana-sahi-ya-galat.html">लेख पढ़ें</a>
+          </div>
+        </article>
+        <article class="article-card">
+          <a class="article-art" href="mithe-ki-craving-kyun-hoti-hai.html" aria-label="मीठा खाने की इच्छा क्यों होती है? बिना पाबंदी के संभालने के 7 तरीके" tabindex="-1"><img class="article-photo" src="assets/img/articles/mithe-jamun-fruit.jpg" alt="" width="1200" height="675" loading="lazy" decoding="async"></a>
+          <div class="article-body">
+            <p class="article-meta"><b class="mb-pill">Mindful Eating</b><time datetime="2026-11-24">24 नवंबर 2026</time><small>5 मिनट</small></p>
+            <h3><a href="mithe-ki-craving-kyun-hoti-hai.html">मीठा खाने की इच्छा क्यों होती है? बिना पाबंदी के संभालने के 7 तरीके</a></h3>
+            <p>बार-बार मीठा खाने का मन क्यों करता है? भूख, तनाव, नींद और खानपान की आदतों का संबंध समझें। Sweet Cravings को संभालने के 7 आसान तरीके जानें।</p>
+            <a class="read-link" href="mithe-ki-craving-kyun-hoti-hai.html">लेख पढ़ें</a>
+          </div>
+        </article>
+      </div>
 
       <p class="program-cta">
-        <a class="button button-primary" href="articles.html">सभी 13 लेख देखें</a>
+        <a class="button button-primary" href="articles.html">सभी&nbsp;<span data-posts-count>14</span>&nbsp;लेख देखें</a>
       </p>
     </section>
 
@@ -395,7 +328,7 @@
 
       <div class="topic-grid tools-grid">
         <a class="topic-card" href="bmi-calculator.html">
-          <svg class="card-svg-top" viewBox="0 0 400 160" role="img" aria-label="BMI Calculator">
+          <svg class="card-svg-top" viewBox="0 0 400 160" preserveAspectRatio="xMidYMid slice" role="img" aria-label="BMI Calculator">
             <rect width="400" height="160" fill="#f3ece1"/>
             <rect x="145" y="42" width="110" height="76" rx="14" fill="#173f35"/>
             <path d="M175 92 A25 25 0 0 1 225 92" fill="none" stroke="#e9f5ee" stroke-width="5" stroke-linecap="round"/>
@@ -407,7 +340,7 @@
         </a>
 
         <a class="topic-card" href="mindful-eating-quiz.html">
-          <svg class="card-svg-top" viewBox="0 0 400 160" role="img" aria-label="Mindful Eating Quiz">
+          <svg class="card-svg-top" viewBox="0 0 400 160" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Mindful Eating Quiz">
             <rect width="400" height="160" fill="#e8efe9"/>
             <circle cx="200" cy="80" r="42" fill="#173f35"/>
             <text x="200" y="93" text-anchor="middle" fill="#ffffff" font-size="36" font-weight="700" font-family="DM Sans, sans-serif">?</text>
@@ -418,7 +351,7 @@
         </a>
 
         <a class="topic-card" href="habit-tracker.html">
-          <svg class="card-svg-top" viewBox="0 0 400 160" role="img" aria-label="Habit Tracker">
+          <svg class="card-svg-top" viewBox="0 0 400 160" preserveAspectRatio="xMidYMid slice" role="img" aria-label="Habit Tracker">
             <rect width="400" height="160" fill="#e6f0ee"/>
             <rect x="140" y="36" width="120" height="88" rx="12" fill="#ffffff" stroke="#173f35" stroke-width="3"/>
             <path d="M162 66 L172 76 L190 56" fill="none" stroke="#173f35" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -432,7 +365,7 @@
         </a>
 
         <a class="topic-card" href="7-day-healthy-habits-challenge.html">
-          <svg class="card-svg-top" viewBox="0 0 400 160" role="img" aria-label="7-Day Healthy Habits">
+          <svg class="card-svg-top" viewBox="0 0 400 160" preserveAspectRatio="xMidYMid slice" role="img" aria-label="7-Day Healthy Habits">
             <rect width="400" height="160" fill="#e8efe9"/>
             <rect x="135" y="38" width="130" height="84" rx="12" fill="#173f35"/>
             <text x="200" y="92" text-anchor="middle" fill="#ffffff" font-size="38" font-weight="800" font-family="DM Sans, sans-serif">7D</text>
@@ -443,7 +376,7 @@
         </a>
 
         <a class="topic-card" href="dashboard.html">
-          <svg class="card-svg-top" viewBox="0 0 400 160" role="img" aria-label="My Wellness Dashboard">
+          <svg class="card-svg-top" viewBox="0 0 400 160" preserveAspectRatio="xMidYMid slice" role="img" aria-label="My Wellness Dashboard">
             <rect width="400" height="160" fill="#f3ece1"/>
             <rect x="105" y="35" width="190" height="90" rx="12" fill="#ffffff" stroke="#173f35" stroke-width="3"/>
             <rect x="132" y="82" width="24" height="25" rx="4" fill="#8aa89a"/>
@@ -651,6 +584,7 @@
   <script src="assets/js/main.js" defer></script>
   <script src="assets/js/engage-plus.js?v=1" defer></script>
   <script src="assets/js/homepage-premium.js?v=1" defer></script>
+  <script src="assets/js/latest-posts.js?v=1" defer></script>
 
 <script>
 document.addEventListener('click',function(e){var c=e.target.closest&&e.target.closest('a[href^="https://whatsapp.com/channel/"]');if(c&&typeof gtag==='function'){gtag('event','whatsapp_channel_click',{page_path:location.pathname});}var a=e.target.closest&&e.target.closest('a[href^="https://wa.me/"]');if(a&&typeof gtag==='function'){gtag('event','whatsapp_click',{page_path:location.pathname});}});
