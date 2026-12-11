@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-10",
-  "count": 14,
+  "updated": "2026-12-11",
+  "count": 15,
   "posts": [
+    {
+      "url": "khana-khate-samay-mobile-dekhne-se-kya-hota-hai.html",
+      "title": "खाना खाते समय मोबाइल देखने से क्या होता है?",
+      "description": "खाना खाते समय मोबाइल देखने से क्या होता है? जानिए शोध क्या कहता है: ध्यान बँटने पर ज़्यादा खाने की संभावना, अगले भोजन पर असर और मोबाइल-फ्री खाने के 6 आसान तरीके।",
+      "image": "assets/img/og-image.png",
+      "date": "2026-12-11",
+      "category": "सेहत",
+      "minutes": 6
+    },
     {
       "url": "phal-khane-ka-sahi-samay.html",
       "title": "फल खाने का सही समय क्या है? खाली पेट, भोजन के बाद या रात में?",
