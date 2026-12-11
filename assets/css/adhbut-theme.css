@@ -1,0 +1,131 @@
+/* === MANTHAN BITES: ADHBUT LUXURY UPGRADE === */
+@import url('https://fonts.googleapis.com/css2?family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --mb-bg: #FAF8F5;
+  --mb-surface: #FFFFFF;
+  --mb-primary: #1B4332;      /* Deep Forest Green */
+  --mb-accent: #D97706;       /* Warm Marigold Gold */
+  --mb-text: #1F2937;
+  --mb-muted: #4B5563;
+  --mb-radius: 18px;
+  --mb-shadow: 0 10px 30px rgba(27, 67, 50, 0.08);
+  --mb-shadow-hover: 0 18px 40px rgba(27, 67, 50, 0.14);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: 'Noto Sans Devanagari', system-ui, -apple-system, sans-serif !important;
+  background-color: var(--mb-bg) !important;
+  color: var(--mb-text) !important;
+  line-height: 1.75 !important;
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Reading Progress Bar (Top par) */
+#mb-progress-bar {
+  position: fixed;
+  top: 0;
+  left: 0;
+  height: 4px;
+  width: 0%;
+  background: linear-gradient(90deg, var(--mb-primary), var(--mb-accent));
+  z-index: 99999;
+  transition: width 0.1s ease-out;
+}
+
+/* Glassmorphism Header */
+header, nav, .site-header {
+  backdrop-filter: blur(12px) !important;
+  -webkit-backdrop-filter: blur(12px) !important;
+  background: rgba(250, 248, 245, 0.88) !important;
+  border-bottom: 1px solid rgba(27, 67, 50, 0.08) !important;
+}
+
+/* Headings ko crisp aur royal banana */
+h1, h2, h3 {
+  color: var(--mb-primary) !important;
+  letter-spacing: -0.01em;
+}
+
+/* Cards par smooth 3D lift effect */
+.card, .post-card, .article-card, .tool-card, article {
+  background: var(--mb-surface);
+  border-radius: var(--mb-radius) !important;
+  box-shadow: var(--mb-shadow) !important;
+  border: 1px solid rgba(27, 67, 50, 0.06) !important;
+  transition: transform 0.3s ease, box-shadow 0.3s ease !important;
+  overflow: hidden;
+}
+
+.card:hover, .post-card:hover, .article-card:hover, .tool-card:hover {
+  transform: translateY(-6px);
+  box-shadow: var(--mb-shadow-hover) !important;
+}
+
+/* Images ko smooth zoom dena */
+.card img, .post-card img, .article-card img {
+  transition: transform 0.5s ease;
+}
+
+.card:hover img, .post-card:hover img, .article-card:hover img {
+  transform: scale(1.04);
+}
+
+/* Premium Pill Buttons */
+.btn, .button, button[type="submit"], a.cta-btn {
+  border-radius: 999px !important;
+  font-weight: 600 !important;
+  transition: all 0.25s ease !important;
+  box-shadow: 0 4px 14px rgba(27, 67, 50, 0.15);
+}
+
+.btn:hover, .button:hover, a.cta-btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(27, 67, 50, 0.25);
+}
+
+/* Scroll Reveal Animation */
+.mb-reveal {
+  opacity: 0;
+  transform: translateY(24px);
+  transition: opacity 0.65s ease, transform 0.65s ease;
+}
+
+.mb-reveal.mb-visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Floating Back-to-Top Button */
+#mb-top-btn {
+  position: fixed;
+  bottom: 24px;
+  right: 24px;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: var(--mb-primary);
+  color: #fff;
+  border: none;
+  font-size: 20px;
+  cursor: pointer;
+  box-shadow: 0 8px 20px rgba(27, 67, 50, 0.3);
+  opacity: 0;
+  pointer-events: none;
+  transition: all 0.3s ease;
+  z-index: 9999;
+}
+
+#mb-top-btn.show {
+  opacity: 1;
+  pointer-events: auto;
+}
+
+#mb-top-btn:hover {
+  background: var(--mb-accent);
+  transform: translateY(-3px);
+}
