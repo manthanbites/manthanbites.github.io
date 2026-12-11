@@ -31,7 +31,7 @@
   }
   function imgTag(p) {
     if (!p.image) return "";
-    return '<img class="article-photo" src="' + esc(p.image) + '" alt="" width="1200" height="675" loading="lazy" decoding="async">';
+    return '<img class="article-photo" src="' + esc(p.image) + '" alt="' + esc(p.title) + '" width="1200" height="675" loading="lazy" decoding="async">';
   }
 
   function homeCard(p) {
