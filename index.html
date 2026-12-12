@@ -63,6 +63,7 @@
   <link rel="stylesheet" href="assets/css/home-v2.css?v=1">
   <link rel="stylesheet" href="assets/css/home-premium-plus.css?v=1">
   <link rel="stylesheet" href="assets/css/home-luxury.css?v=1">
+  <link rel="stylesheet" href="assets/css/wow.css?v=1">
 
   <!-- Main Stylesheet -->
   
@@ -149,7 +150,10 @@
       </div>
     </section>
 
-<!-- LATEST ARTICLES: ye cards assets/data/posts.json se apne-aap badalte hain (assets/js/latest-posts.js). Neeche ke cards sirf backup hain. -->
+    <!-- WOW: chalti patti -->
+    <div class="wow-marquee" aria-hidden="true"><div class="wow-track"><span>100% मुफ्त जानकारी</span><span>सरल हिंदी में</span><span>भारतीय थाली के हिसाब से</span><span>कोई क्रैश डाइट नहीं</span><span>Mindful Eating</span><span>रोज़ की छोटी आदतें</span><span>अपनी रफ़्तार से</span><span>100% मुफ्त जानकारी</span><span>सरल हिंदी में</span><span>भारतीय थाली के हिसाब से</span><span>कोई क्रैश डाइट नहीं</span><span>Mindful Eating</span><span>रोज़ की छोटी आदतें</span><span>अपनी रफ़्तार से</span></div></div>
+
+    <!-- LATEST ARTICLES: ye cards assets/data/posts.json se apne-aap badalte hain (assets/js/latest-posts.js). Neeche ke cards sirf backup hain. -->
     <section class="section container" id="latest">
       <div class="section-heading">
         <div>
@@ -410,6 +414,20 @@
       </div>
     </section>
 
+        <!-- WOW: aaj ki aadat -->
+    <section class="container">
+      <div class="wow-habit">
+        <small>आज की छोटी आदत</small>
+        <h2>आज बस यह एक काम कीजिए</h2>
+        <p class="wow-habit-text" id="wow-habit-text" aria-live="polite"></p>
+        <div class="wow-habit-btns">
+          <button type="button" class="wow-do" id="wow-do">✓ मैं आज यह करूँगा</button>
+          <button type="button" class="wow-next" id="wow-next">दूसरी आदत दिखाएँ</button>
+        </div>
+        <p class="wow-streak" id="wow-streak"></p>
+      </div>
+    </section>
+
     <!-- QUIZ BAND -->
     <section class="container">
       <div class="mb-quiz-band">
@@ -586,6 +604,7 @@
   <script src="assets/js/engage-plus.js?v=1" defer></script>
   <script src="assets/js/homepage-premium.js?v=1" defer></script>
   <script src="assets/js/latest-posts.js?v=1" defer></script>
+  <script src="assets/js/wow.js?v=1" defer></script>
 
 <script>
 document.addEventListener('click',function(e){var c=e.target.closest&&e.target.closest('a[href^="https://whatsapp.com/channel/"]');if(c&&typeof gtag==='function'){gtag('event','whatsapp_channel_click',{page_path:location.pathname});}var a=e.target.closest&&e.target.closest('a[href^="https://wa.me/"]');if(a&&typeof gtag==='function'){gtag('event','whatsapp_click',{page_path:location.pathname});}});
