@@ -133,16 +133,43 @@ const strip2 = (s) => s.replace(/"updated": "[^"]*",?\s*/, '');
 if (strip2(prev) !== strip2(json)) fs.writeFileSync(OUT, json);
 console.log(`posts.json: ${posts.length} articles`);
 
-// sitemap: naye article jodein (purane ko chhedte nahi)
+// sitemap: poora sitemap.xml har baar apne aap naye sire se banta hai.
+// - Har indexable page (articles, tools, about, contact...) jud jaata hai
+// - lastmod = us file ke GitHub par aakhri badlav ki asli date (sahi lastmod Google ko crawl me madad karta hai)
+// - noindex pages (404, dashboard, reading list), Google verification file sitemap me nahi aate
 try {
-  let sm = read('sitemap.xml');
-  const today = new Date().toISOString().slice(0, 10);
-  let added = 0;
-  for (const p of posts) {
-    if (!sm.includes(`${SITE}/${p.url}`)) {
-      sm = sm.replace('</urlset>', `  <url>\n    <loc>${SITE}/${p.url}</loc>\n    <lastmod>${today}</lastmod>\n  </url>\n\n</urlset>`);
-      added++;
-    }
+  const gitLastDate = (file) => {
+    try {
+      const out = execFileSync('git', ['log', '-1', '--format=%aI', '--', file],
+        { cwd: ROOT, encoding: 'utf8', stdio: ['ignore', 'pipe', 'ignore'] }).trim();
+      if (out) return out.slice(0, 10);
+    } catch (e) { /* git na mile to neeche wala tareeka */ }
+    return fs.statSync(path.join(ROOT, file)).mtime.toISOString().slice(0, 10);
+  };
+
+  const skip = new Set(['404.html']);
+  const pages = [];
+  for (const f of files) {
+    if (skip.has(f) || /^google[0-9a-z]+\.html$/i.test(f)) continue;
+    const html = read(f);
+    if (/<meta[^>]+name=["']robots["'][^>]+content=["'][^"']*noindex/i.test(html)) continue;
+    pages.push({ file: f, lastmod: gitLastDate(f) });
   }
-  if (added) { fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), sm); console.log(`sitemap.xml: ${added} naye URL jude`); }
+
+  const postFiles = new Set(posts.map((p) => p.url));
+  const newestPost = pages.filter((p) => postFiles.has(p.file)).map((p) => p.lastmod).sort().pop() || '';
+  const lastmodOf = (p) => (['index.html', 'articles.html'].includes(p.file) && newestPost > p.lastmod) ? newestPost : p.lastmod;
+
+  const rank = (p) => p.file === 'index.html' ? 0 : p.file === 'articles.html' ? 1 : postFiles.has(p.file) ? 2 : 3;
+  pages.sort((a, b) => rank(a) - rank(b) || lastmodOf(b).localeCompare(lastmodOf(a)) || a.file.localeCompare(b.file));
+
+  const urlOf = (f) => f === 'index.html' ? `${SITE}/` : `${SITE}/${f}`;
+  const xml = '<?xml version="1.0" encoding="UTF-8"?>\n' +
+    '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' +
+    pages.map((p) => `  <url>\n    <loc>${urlOf(p.file)}</loc>\n    <lastmod>${lastmodOf(p)}</lastmod>\n  </url>`).join('\n') +
+    '\n</urlset>\n';
+
+  const old = fs.existsSync(path.join(ROOT, 'sitemap.xml')) ? read('sitemap.xml') : '';
+  if (old !== xml) { fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), xml); console.log(`sitemap.xml: ${pages.length} URL, update ho gaya`); }
+  else console.log('sitemap.xml: koi badlav nahi');
 } catch (e) { console.log('sitemap skip:', e.message); }
