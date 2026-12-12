@@ -109,3 +109,10 @@
   }
 
 })();
+
+/* DARK MODE LOADER (ManthanBites) */
+(function(){
+  try{var t=localStorage.getItem('mb_theme')||(matchMedia('(prefers-color-scheme: dark)').matches?'dark':'light');document.documentElement.setAttribute('data-theme',t)}catch(e){}
+  var l=document.createElement('link');l.rel='stylesheet';l.href='assets/css/dark.css?v=1';document.head.appendChild(l);
+  var s=document.createElement('script');s.src='assets/js/dark.js?v=1';s.defer=true;document.head.appendChild(s);
+})();
