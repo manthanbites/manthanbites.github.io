@@ -1,7 +1,7 @@
 /*! ManthanBites Engage Plus v1: daily tip, check-in streak, counters, related articles, WhatsApp nudge, back-to-top */
 (function () {
   'use strict';
-  var d = document, A = [{"u": "khane-ke-baad-sair-kitni-der-aur-kab.html", "i": "assets/img/articles/khane-ke-baad-sair.jpg", "l": "रोज़ की आदत", "t": "खाने के बाद सैर: कितनी देर और कब?"}, {"u": "khane-ke-baad-bloating-kyun-hoti-hai.html", "i": "assets/img/articles/bloating-khichdi.jpg", "l": "पाचन और Gut", "t": "खाने के बाद पेट फूलना और गैस क्यों होती है?"}, {"u": "raat-ko-late-khana-sahi-ya-galat.html", "i": "assets/img/articles/raat-dinner-lamp.jpg", "l": "रोज़ की आदत", "t": "रात को देर से खाना: क्या सच में समस्या है?"}, {"u": "mithe-ki-craving-kyun-hoti-hai.html", "i": "assets/img/articles/mithe-jamun-fruit.jpg", "l": "Mindful Eating", "t": "मीठा खाने की इच्छा क्यों होती है?"}, {"u": "office-tiffin-mein-kya-rakhein.html", "i": "assets/img/articles/office-tiffin-desk.jpg", "l": "रोज़ की आदत", "t": "ऑफिस टिफिन में क्या रखें?"}, {"u": "chai-ke-saath-kya-dhyan-rakhein.html", "i": "assets/img/articles/chai-makhana.jpg", "l": "रोज़ की सेहत", "t": "चाय पीते हैं? इन 4 बातों का रखें ध्यान"}, {"u": "dheere-chabakar-khane-ki-aadat.html", "i": "assets/img/articles/dheere-hero.jpg", "l": "Mindful Eating", "t": "धीरे चबाकर खाने की आदत"}, {"u": "paani-peene-ka-sahi-tarika.html", "i": "assets/img/articles/paani-bottle-copper.jpg", "l": "पानी की आदत", "t": "पानी पीने का सही तरीका"}, {"u": "bina-stress-ke-weight-balance.html", "i": "assets/img/articles/bina-stress-poha-chai.jpg", "l": "वज़न संतुलन", "t": "बिना तनाव वज़न संतुलित कैसे रखें?"}, {"u": "packaged-food-label-kaise-padhein.html", "i": "assets/img/articles/packaged-label-hands.jpg", "l": "खानपान जागरूकता", "t": "Packaged Food का Label कैसे पढ़ें?"}, {"u": "indian-diet-protein-gap.html", "i": "assets/img/articles/protein-spread.jpg", "l": "भारतीय पोषण", "t": "रोटी-दाल खाते हैं, फिर भी Protein कम हो सकता है?"}, {"u": "meal-timing-gut-health-body-clock.html", "i": "assets/img/articles/meal-timing-day.jpg", "l": "Gut और Body Clock", "t": "खाने का समय और Gut Health"}, {"u": "diet-and-sleep-quality.html", "i": "assets/img/articles/diet-sleep-khichdi.jpg", "l": "नींद और पोषण", "t": "नींद और खान-पान का रिश्ता"}];
+  var d = document, A = [{"u": "khane-ke-baad-sair-kitni-der-aur-kab.html", "i": "assets/img/articles/khane-ke-baad-sair.jpg", "l": "रोज़ की आदत", "t": "खाने के बाद सैर: कितनी देर और कब?"}, {"u": "khane-ke-baad-bloating-kyun-hoti-hai.html", "i": "assets/img/articles/bloating-khichdi.jpg", "l": "पाचन और Gut", "t": "खाने के बाद पेट फूलना और गैस क्यों होती है?"}, {"u": "raat-ko-late-khana-sahi-ya-galat.html", "i": "assets/img/articles/raat-dinner-lamp.jpg", "l": "रोज़ की आदत", "t": "रात को देर से खाना: क्या सच में समस्या है?"}, {"u": "mithe-ki-craving-kyun-hoti-hai.html", "i": "assets/img/articles/mithe-jamun-fruit.jpg", "l": "Mindful Eating", "t": "मीठा खाने की इच्छा क्यों होती है?"}, {"u": "office-tiffin-mein-kya-rakhein.html", "i": "assets/img/articles/office-tiffin-desk.jpg", "l": "रोज़ की आदत", "t": "ऑफिस टिफिन में क्या रखें?"}, {"u": "chai-ke-saath-kya-dhyan-rakhein.html", "i": "assets/img/articles/chai-makhana.jpg", "l": "रोज़ की सेहत", "t": "चाय पीते हैं? इन 4 बातों का रखें ध्यान"}, {"u": "dheere-chabakar-khane-ki-aadat.html", "i": "assets/img/articles/dheere-hero.jpg", "l": "Mindful Eating", "t": "धीरे चबाकर खाने की आदत"}, {"u": "paani-peene-ka-sahi-tarika.html", "i": "assets/img/articles/paani-bottle-copper.jpg", "l": "पानी की आदत", "t": "पानी पीने का सही तरीका"}, {"u": "bina-stress-ke-weight-balance.html", "i": "assets/img/articles/bina-stress-poha-chai.jpg", "l": "वज़न संतुलन", "t": "बिना तनाव वज़न संतुलित कैसे रखें?"}, {"u": "packaged-food-label-kaise-padhein.html", "i": "assets/img/articles/packaged-label-hands.jpg", "l": "खानपान जागरूकता", "t": "Packaged Food का Label कैसे पढ़ें?"}, {"u": "indian-diet-protein-gap.html", "i": "assets/img/articles/protein-spread.jpg", "l": "भारतीय पोषण", "t": "रोटी-दाल खाते हैं, फिर भी Protein कम हो सकता है?"}, {"u": "meal-timing-gut-health-body-clock.html", "i": "assets/img/articles/meal-timing-day.jpg", "l": "Gut और Body Clock", "t": "खाने का समय और Gut Health"}, {"u": "diet-and-sleep-quality.html", "i": "assets/img/articles/diet-sleep-khichdi.jpg", "l": "नींद और पोषण", "t": "नींद और खान-पान का रिश्ता"}, {"u": "khana-khate-samay-mobile-dekhne-se-kya-hota-hai.html", "i": "assets/img/articles/phone-free-khana.jpg", "l": "सेहत", "t": "खाना खाते समय मोबाइल देखने से क्या होता है?"}, {"u": "phal-khane-ka-sahi-samay.html", "i": "assets/img/articles/mithe-jamun-fruit.jpg", "l": "संतुलित पोषण", "t": "फल खाने का सही समय क्या है? खाली पेट, भोजन के बाद या रात में?"}];
   var CH = 'https://whatsapp.com/channel/0029Vb9auDaGehEKg9tXzT3p', SITE = 'https://manthanbites.github.io/';
   function $(s, c) { return (c || d).querySelector(s); }
   function $$(s, c) { return Array.prototype.slice.call((c || d).querySelectorAll(s)); }
@@ -137,16 +137,30 @@
     render();
   }
 
-  /* ---- "यह भी पढ़ें" (articles ke end me) ---- */
-  if (cur > -1) {
-    var rel = '';
-    for (var k = 1; k <= 3; k++) {
-      var a = A[(cur + k) % A.length];
+  /* ---- "यह भी पढ़ें" (articles ke end me): posts.json se apne aap, pehle wahi category ---- */
+  function buildRelated(list) {
+    var idx = -1; list.forEach(function (a, i) { if (a.u === file) idx = i; });
+    if (idx < 0) return;
+    if (cur < 0) cur = idx;
+    var me = list[idx];
+    var others = list.filter(function (a) { return a.u !== file; });
+    var same = others.filter(function (a) { return a.l === me.l; });
+    var rest = others.filter(function (a) { return a.l !== me.l; });
+    var pick = same.concat(rest).slice(0, 3), rel = '';
+    pick.forEach(function (a) {
       rel += '<a class="mb-rel-card" href="' + a.u + '"><img src="' + a.i + '" alt="" loading="lazy" width="1200" height="675"><span>' + a.l + '</span><b>' + a.t + '</b></a>';
-    }
+    });
+    var old = $('.mb-related'); if (old && old.parentNode) old.parentNode.removeChild(old);
     var sec = d.createElement('section'); sec.className = 'mb-related';
     sec.innerHTML = '<div class="mb-related-in"><h2>यह भी पढ़ें</h2><div class="mb-rel-grid">' + rel + '</div></div>';
     var f = $('.site-footer') || $('footer');
     if (f && f.parentNode) f.parentNode.insertBefore(sec, f); else d.body.appendChild(sec);
   }
+  if (cur > -1) buildRelated(A);
+  try {
+    fetch('assets/data/posts.json?v=' + Date.now()).then(function (r) { return r.json(); }).then(function (j) {
+      var list = (j.posts || j || []).map(function (p) { return { u: p.url, i: p.image, l: p.category, t: p.title }; });
+      if (list.length) buildRelated(list);
+    }).catch(function () {});
+  } catch (e) {}
 })();
