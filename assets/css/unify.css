@@ -1,0 +1,25 @@
+/* ManthanBites: 5 purane/alag articles ko baaki 13 articles jaisa look dene wali file */
+:root{--mb-green:#173f35;--mb-green-light:#eaf3ed;--mb-text:#27352f;--mb-muted:#68756e;--mb-border:#e4eae5}
+body{background:#fbfcfa}
+.reading-progress{position:fixed;top:0;left:0;height:4px;width:0;z-index:9999;background:linear-gradient(90deg,#f1d596,#d6a54d);box-shadow:0 0 10px rgba(217,173,85,.5)}
+.article-main{width:min(100% - 32px,850px);margin:auto;padding:25px 0 55px}
+.crumbs{font-size:13px;color:var(--mb-muted);margin-bottom:22px;line-height:1.8}
+.crumbs a,.article-main a{color:#176b50;text-underline-offset:3px}
+.article-category{display:inline-flex;padding:7px 12px;background:var(--mb-green-light);color:var(--mb-green);border-radius:30px;font-size:12px;font-weight:700;margin-bottom:14px}
+article h1,.article-main>h1{font-size:clamp(30px,5vw,43px);line-height:1.25;letter-spacing:-.5px;color:var(--mb-green);margin:0 0 16px}
+article h2,.article-main h2{font-size:clamp(23px,3.5vw,29px);line-height:1.4;color:var(--mb-green);margin:42px 0 15px;scroll-margin-top:95px}
+article h3,.article-main h3{font-size:19px;line-height:1.45;margin:25px 0 10px;color:var(--mb-green)}
+article p,article li,.article-main p,.article-main li{font-size:16px;line-height:1.9}
+article p,.article-main p{margin:0 0 16px}
+.byline{display:flex;flex-wrap:wrap;gap:7px 13px;color:var(--mb-muted);font-size:13px;margin-bottom:22px}
+.hero-image{margin:24px 0}
+.hero-image img{display:block;width:100%;aspect-ratio:16/9;object-fit:cover;border-radius:17px}
+.hero-image figcaption,.graphic-caption{font-size:12px;color:var(--mb-muted);margin-top:8px;text-align:center}
+.hero-intro{font-size:17px!important;line-height:1.9!important}
+main article{background:none;border:0;box-shadow:none;border-radius:0}
+main.article-main>article{padding:0;max-width:none;margin:0}
+main.container>article{max-width:780px;margin-inline:auto}
+article h1{font-family:var(--sans,"DM Sans","Noto Sans Devanagari",system-ui,sans-serif);font-weight:800}
+.byline a{font-weight:600}
+@media (max-width:640px){.article-main{width:min(100% - 26px,850px);padding-top:18px}}
+main article h1,main article h2,main article h3,main article h4{font-family:"DM Sans","Noto Sans Devanagari",system-ui,sans-serif}
