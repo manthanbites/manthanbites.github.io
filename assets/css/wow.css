@@ -1,0 +1,47 @@
+/* ManthanBites WOW layer (homepage). Isse hatane par site purani jaisi ho jaati hai. */
+.wow-progress{position:fixed;top:0;left:0;height:4px;width:0;z-index:9999;background:linear-gradient(90deg,#f1d596,#d6a54d,#2e7056);box-shadow:0 0 12px rgba(217,173,85,.6)}
+body.mb-home .hero{position:relative;isolation:isolate;overflow:hidden}
+.wow-orbs{position:absolute;inset:0;z-index:-1;pointer-events:none;overflow:hidden}
+.wow-orbs:after{content:"";position:absolute;inset:0;background:radial-gradient(420px circle at var(--mx,70%) var(--my,30%),rgba(241,213,150,.16),transparent 60%)}
+.wow-leaf{position:absolute;bottom:-40px;width:var(--s,18px);height:var(--s,18px);border-radius:0 80% 0 80%;background:linear-gradient(135deg,rgba(241,213,150,.55),rgba(46,112,86,.35));animation:wowRise var(--d,14s) linear var(--dl,0s) infinite;opacity:0}
+@keyframes wowRise{0%{transform:translateY(0) rotate(0);opacity:0}10%{opacity:.9}90%{opacity:.6}100%{transform:translateY(-110vh) translateX(var(--x,40px)) rotate(360deg);opacity:0}}
+body.mb-home .thali{animation:wowFloat 6s ease-in-out infinite}
+@keyframes wowFloat{50%{transform:translateY(-12px)}}
+body.mb-home .hero-chip-a{animation:wowFloat 5s ease-in-out .4s infinite}
+body.mb-home .hero-chip-b{animation:wowFloat 7s ease-in-out 1s infinite}
+.wow-shine{background:linear-gradient(100deg,#f1d596 20%,#fff6dc 40%,#d6a54d 60%,#f1d596 80%);background-size:250% 100%;-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;color:transparent;animation:wowShine 5s linear infinite}
+@keyframes wowShine{to{background-position:-250% 0}}
+.wow-marquee{background:#092a22;border-block:1px solid rgba(217,173,85,.3);overflow:hidden;padding:15px 0;white-space:nowrap}
+.wow-track{display:inline-flex;gap:46px;padding-left:46px;animation:wowScroll 38s linear infinite}
+.wow-marquee:hover .wow-track{animation-play-state:paused}
+.wow-track span{color:#f1d596;font-weight:600;letter-spacing:.02em}
+.wow-track span:before{content:"✦";margin-right:46px;color:#d9ad55}
+@keyframes wowScroll{to{transform:translateX(-50%)}}
+.wow-sec{opacity:0;transform:translateY(36px);transition:opacity .9s ease,transform .9s cubic-bezier(.2,.7,.2,1)}
+.wow-sec.wow-in{opacity:1;transform:none}
+.wow-in .article-card,.wow-in .topic-card{animation:wowPop .8s cubic-bezier(.2,.7,.2,1) both}
+.wow-in .article-card:nth-child(2),.wow-in .topic-card:nth-child(2){animation-delay:.12s}
+.wow-in .article-card:nth-child(3),.wow-in .topic-card:nth-child(3){animation-delay:.24s}
+.wow-in .article-card:nth-child(n+4),.wow-in .topic-card:nth-child(n+4){animation-delay:.34s}
+@keyframes wowPop{from{opacity:0;transform:translateY(40px) scale(.96)}}
+.article-card,.topic-card{transition:transform .25s ease,box-shadow .3s ease;will-change:transform}
+.article-card:hover,.topic-card:hover{box-shadow:0 30px 70px rgba(16,43,32,.2),0 0 0 1px rgba(217,173,85,.35)}
+.wow-habit{max-width:980px;margin:70px auto;padding:clamp(28px,5vw,54px);border-radius:28px;text-align:center;color:#f8f4e9;position:relative;overflow:hidden;background:radial-gradient(circle at 15% 0,rgba(217,173,85,.28),transparent 45%),linear-gradient(135deg,#092a22,#17493b)}
+.wow-habit small{letter-spacing:.14em;color:#e6c47d;font-weight:700}
+.wow-habit h2{margin:10px 0 18px;font-size:clamp(1.5rem,3.4vw,2.3rem)}
+.wow-habit-text{min-height:3.4em;font-size:clamp(1.2rem,2.6vw,1.75rem);line-height:1.7;color:#fff;font-family:var(--serif,serif);transition:opacity .3s,transform .3s}
+.wow-habit-text.wow-swap{opacity:0;transform:translateY(10px)}
+.wow-habit-btns{display:flex;flex-wrap:wrap;gap:12px;justify-content:center;margin-top:22px}
+.wow-habit-btns button{border:0;cursor:pointer;font:inherit;font-weight:700;padding:14px 26px;border-radius:999px;transition:transform .2s}
+.wow-habit-btns button:hover{transform:translateY(-3px) scale(1.03)}
+.wow-do{background:linear-gradient(135deg,#f1d596,#d6a54d);color:#102e24}
+.wow-next{background:rgba(255,255,255,.12);color:#f8f4e9;border:1px solid rgba(241,213,150,.5)!important}
+.wow-streak{margin:16px 0 0;color:#cfe0d5;font-size:.95rem}
+.wow-confetti{position:fixed;top:-12px;width:10px;height:14px;z-index:10000;pointer-events:none;animation:wowFall 1.9s ease-in forwards}
+@keyframes wowFall{to{transform:translate(var(--cx,0),105vh) rotate(720deg);opacity:.2}}
+.wow-top{position:fixed;right:18px;bottom:92px;width:46px;height:46px;border:0;border-radius:50%;cursor:pointer;z-index:900;background:linear-gradient(135deg,#f1d596,#d6a54d);color:#102e24;font-size:1.2rem;font-weight:700;box-shadow:0 8px 24px rgba(0,0,0,.25);opacity:0;transform:translateY(20px);pointer-events:none;transition:.3s}
+.wow-top.show{opacity:1;transform:none;pointer-events:auto}
+.button{position:relative;overflow:hidden}
+.wow-ripple{position:absolute;border-radius:50%;background:rgba(255,255,255,.55);transform:scale(0);animation:wowRip .6s ease-out forwards;pointer-events:none}
+@keyframes wowRip{to{transform:scale(3.2);opacity:0}}
+@media (prefers-reduced-motion:reduce){*,*:before,*:after{animation:none!important;transition:none!important}.wow-sec{opacity:1;transform:none}}
