@@ -34,3 +34,24 @@ html[data-theme="dark"] .t-pledge span,html[data-theme="dark"] .t-stat span,html
 html[data-theme="dark"] .t-stat strong{color:#7fd1ac}
 html[data-theme="dark"] .t-q{background:#1b1a10;border-color:#4a3d17;color:#e9e3cd}
 @media (max-width:860px){.t-grid{grid-template-columns:1fr}.t-stats{grid-template-columns:repeat(2,1fr)}.t-author{flex-direction:column;text-align:center}}
+
+/* ===== HERO FOCUS: ek mukhya action ===== */
+.hero-actions.mb-one{display:block}
+.button.mb-hero-cta{display:inline-flex;align-items:center;gap:10px;padding:19px 36px;font-size:1.15rem;font-weight:800;border-radius:999px;box-shadow:0 14px 36px rgba(217,173,85,.42);animation:mbPulse 2.8s ease-in-out infinite}
+.button.mb-hero-cta:hover{transform:translateY(-3px) scale(1.03)}
+@keyframes mbPulse{50%{box-shadow:0 14px 44px rgba(217,173,85,.7)}}
+.mb-hero-sub{margin:14px 0 0;display:flex;flex-wrap:wrap;gap:6px 18px;align-items:center;color:#e5eee8;font-size:.95rem}
+.mb-hero-sub a,.mb-hero-sub button{color:#f1d596;font:inherit;font-weight:700;background:none;border:0;padding:0;cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+.mb-proof{margin:14px 0 0;padding:9px 16px;display:inline-block;border-radius:999px;background:rgba(255,255,255,.12);border:1px solid rgba(241,213,150,.4);color:#fff;font-size:.95rem}
+.mb-proof[hidden]{display:none}
+.mb-proof small{color:#cfe0d5}
+.button.mb-calm{background:transparent!important;border:1.5px solid currentColor!important;box-shadow:none!important;color:#173f35!important}
+.mb-calm-dark .button.mb-calm,.button.mb-calm.on-dark{color:#f1d596!important}
+html[data-theme="dark"] .button.mb-calm{color:#f1d596!important}
+.mb-vid-ov{position:fixed;inset:0;z-index:10060;display:none;align-items:center;justify-content:center;padding:14px;background:rgba(4,16,12,.82);backdrop-filter:blur(6px)}
+.mb-vid-ov.open{display:flex}
+.mb-vid-box{position:relative;width:min(380px,92vw);aspect-ratio:9/16;max-height:86vh;border-radius:20px;overflow:hidden;background:#000;box-shadow:0 30px 90px rgba(0,0,0,.6)}
+.mb-vid-box iframe{width:100%;height:100%;border:0}
+.mb-vid-x{position:absolute;top:8px;right:8px;z-index:2;width:38px;height:38px;border:0;border-radius:50%;cursor:pointer;background:rgba(0,0,0,.65);color:#fff;font-size:1.2rem}
+@media (max-width:560px){.button.mb-hero-cta{width:100%;justify-content:center;padding:18px 20px;font-size:1.05rem}}
+@media (prefers-reduced-motion:reduce){.button.mb-hero-cta{animation:none}}

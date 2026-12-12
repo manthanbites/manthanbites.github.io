@@ -40,3 +40,10 @@ html[data-theme="dark"] .mb-s-item mark{background:#6a5316;color:#fff}
 .box.habit h2,.box.habit h3,.box.habit li,.box.habit strong{color:#fff!important}
 .box.habit p{color:#e4efe8!important}
 .box.habit a{color:#f1d596!important}
+
+/* ===== Chhote floating buttons: text ke upar na aayein ===== */
+@media (min-width:561px){
+  .mb-search-fab{width:40px;min-width:40px;height:40px;padding:0;justify-content:center;left:6px;bottom:66px}
+  .mb-search-fab em{display:none}
+  .mb-theme-toggle{width:40px;height:40px;left:6px;bottom:18px;font-size:1.1rem}
+}
