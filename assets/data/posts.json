@@ -1,7 +1,16 @@
 {
   "updated": "2026-12-12",
-  "count": 16,
+  "count": 17,
   "posts": [
+    {
+      "url": "nashta-chhodna-sahi-ya-galat.html",
+      "title": "नाश्ता छोड़ना सही या गलत? रिसर्च क्या कहती है",
+      "description": "क्या नाश्ता सबसे ज़रूरी भोजन है? BMJ की 13 अध्ययनों की समीक्षा क्या कहती है, और अपनी भूख व रूटीन के हिसाब से नाश्ते का फ़ैसला कैसे करें, आसान भाषा में जानें।",
+      "image": "assets/img/articles/bina-stress-poha-chai.jpg",
+      "date": "2026-12-12",
+      "category": "संतुलित पोषण",
+      "minutes": 6
+    },
     {
       "url": "santulit-bharatiya-thali-kaise-banayein.html",
       "title": "संतुलित भारतीय थाली कैसे बनाएँ? रोज़ की आसान गाइड",
