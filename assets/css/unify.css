@@ -23,3 +23,4 @@ article h1{font-family:var(--sans,"DM Sans","Noto Sans Devanagari",system-ui,san
 .byline a{font-weight:600}
 @media (max-width:640px){.article-main{width:min(100% - 26px,850px);padding-top:18px}}
 main article h1,main article h2,main article h3,main article h4{font-family:"DM Sans","Noto Sans Devanagari",system-ui,sans-serif}
+.toc h2,.toc-heading h2{font-family:"DM Sans","Noto Sans Devanagari",system-ui,sans-serif}
