@@ -2,6 +2,7 @@
 (function(){
   var d=document,posts=null,sel=-1,shown=[];
   var TOOLS=[
+   {url:'thali-builder.html',title:'अपनी थाली बनाइए',description:'आज की थाली के आइटम चुनें और देखें कि कौन से खाने के समूह शामिल हैं।',category:'फ्री टूल',icon:'🍽️',tags:'thali plate balance diet khana roti dal sabzi'},
    {url:'bmi-calculator.html',title:'BMI कैलकुलेटर',description:'ऊँचाई और वज़न से भारतीय मानकों के हिसाब से BMI देखें।',category:'फ्री टूल',icon:'⚖️',tags:'bmi weight vajan wazan motapa calculator'},
    {url:'habit-tracker.html',title:'Habit Tracker (आदत ट्रैकर)',description:'रोज़ की सेहतमंद आदतों पर टिक करें और प्रगति देखें।',category:'फ्री टूल',icon:'✅',tags:'habit tracker aadat'},
    {url:'mindful-eating-quiz.html',title:'Mindful Eating Quiz',description:'अपनी खाने की आदतें जानने के लिए छोटा क्विज़।',category:'फ्री टूल',icon:'🧘',tags:'quiz mindful eating'},
