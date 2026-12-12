@@ -34,3 +34,9 @@ html[data-theme="dark"] .mb-s-item mark{background:#6a5316;color:#fff}
 @media (max-width:560px){.mb-s-ov{padding-top:4vh}.mb-s-item img,.mb-s-ico{width:60px;height:46px}.mb-s-foot{display:none}.mb-search-fab{padding:0 14px}.mb-search-fab em{display:none}}
 @media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 .mb-toast{bottom:132px!important}
+
+/* ===== Site-wide fix: "आज आज़माइए" (.box.habit) dabba - safed text beige par padhne mein nahi aata tha ===== */
+.box.habit{background:linear-gradient(135deg,#0d3027,#17493b)!important;border:0!important;color:#e4efe8!important}
+.box.habit h2,.box.habit h3,.box.habit li,.box.habit strong{color:#fff!important}
+.box.habit p{color:#e4efe8!important}
+.box.habit a{color:#f1d596!important}
