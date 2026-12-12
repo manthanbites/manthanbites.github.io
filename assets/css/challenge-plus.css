@@ -1,0 +1,35 @@
+/* ManthanBites: 7-din challenge - extra layer */
+.cp-wrap{display:grid;gap:18px;margin:18px 0}
+.cp-top{display:flex;gap:22px;align-items:center;flex-wrap:wrap;padding:22px;border-radius:22px;background:linear-gradient(135deg,#0d3027,#17493b);color:#f8f4e9;box-shadow:0 18px 44px rgba(16,43,32,.22)}
+.cp-ring{position:relative;width:128px;height:128px;flex:none}
+.cp-ring svg{transform:rotate(-90deg);width:100%;height:100%}
+.cp-ring circle{fill:none;stroke-width:11;stroke-linecap:round}
+.cp-ring .bg{stroke:rgba(255,255,255,.16)}
+.cp-ring .fg{stroke:#e6c47d;stroke-dasharray:326.7;stroke-dashoffset:326.7;transition:stroke-dashoffset 1s cubic-bezier(.2,.7,.2,1)}
+.cp-ring b{position:absolute;inset:0;display:grid;place-items:center;font-size:1.9rem;color:#fff}
+.cp-ring b small{display:block;font-size:.72rem;font-weight:500;color:#cfe0d5;margin-top:-4px}
+.cp-msg{flex:1;min-width:220px}
+.cp-msg h2{margin:0 0 6px;font-size:1.25rem;color:#f1d596}
+.cp-msg p{margin:0;line-height:1.7;color:#e5eee8}
+.cp-badges{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+.cp-badge{text-align:center;padding:14px 6px;border-radius:16px;border:1px dashed #c9d6cd;background:#f4f7f4;color:#6b7a72;filter:grayscale(1);opacity:.7;transition:.5s}
+.cp-badge span{display:block;font-size:1.7rem}
+.cp-badge small{display:block;margin-top:2px;font-weight:600;font-size:.78rem}
+.cp-badge.on{filter:none;opacity:1;border:1px solid #d9ad55;background:linear-gradient(135deg,#fff8e4,#fdeec2);color:#5b4310;transform:translateY(-3px);box-shadow:0 10px 24px rgba(217,173,85,.32)}
+.cp-card{padding:20px;border-radius:20px;border:1px solid #dfe8e1;background:#fff}
+.cp-card h3{margin:0 0 6px}
+.cp-card p{margin:0 0 12px;line-height:1.7}
+.cp-row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+.cp-row input[type=time]{padding:11px 12px;border-radius:12px;border:1px solid #cfd9d2;font:inherit}
+.cp-btn{border:0;cursor:pointer;font:inherit;font-weight:700;padding:12px 20px;border-radius:999px;background:linear-gradient(135deg,#f1d596,#d6a54d);color:#102e24;text-decoration:none;display:inline-block}
+.cp-btn.alt{background:#1b8a54;color:#fff}
+.cp-toast{position:fixed;left:50%;bottom:90px;transform:translate(-50%,30px);opacity:0;z-index:10001;padding:14px 22px;border-radius:999px;background:#0d3027;color:#f1d596;font-weight:700;box-shadow:0 14px 40px rgba(0,0,0,.35);transition:.5s;max-width:90vw;text-align:center}
+.cp-toast.show{opacity:1;transform:translate(-50%,0)}
+.cp-conf{position:fixed;top:-12px;width:10px;height:14px;z-index:10000;pointer-events:none;animation:cpFall 2s ease-in forwards}
+@keyframes cpFall{to{transform:translate(var(--cx,0),105vh) rotate(720deg);opacity:.2}}
+html[data-theme="dark"] .cp-badge{background:#13211c;border-color:#2a4036;color:#8fa59a}
+html[data-theme="dark"] .cp-badge.on{background:linear-gradient(135deg,#3b3216,#4a3d17);color:#f6e2ad;border-color:#d9ad55}
+html[data-theme="dark"] .cp-card{background:#10201a;border-color:#263a32}
+html[data-theme="dark"] .cp-row input[type=time]{background:#12201a;color:#e4eee8;border-color:#2a4036}
+@media (max-width:560px){.cp-badges{grid-template-columns:repeat(2,1fr)}.cp-top{justify-content:center;text-align:center}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
