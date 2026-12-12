@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-11",
-  "count": 15,
+  "updated": "2026-12-12",
+  "count": 16,
   "posts": [
+    {
+      "url": "santulit-bharatiya-thali-kaise-banayein.html",
+      "title": "संतुलित भारतीय थाली कैसे बनाएँ? रोज़ की आसान गाइड",
+      "description": "संतुलित भारतीय थाली का मतलब क्या है? ICMR-NIN की “My Plate for the Day” के आधार पर रोटी, दाल, सब्ज़ी, सलाद और दही को आसानी से थाली में जोड़ने के तरीके जानें।",
+      "image": "assets/img/articles/dheere-thali-top.jpg",
+      "date": "2026-12-12",
+      "category": "संतुलित पोषण",
+      "minutes": 6
+    },
     {
       "url": "khana-khate-samay-mobile-dekhne-se-kya-hota-hai.html",
       "title": "खाना खाते समय मोबाइल देखने से क्या होता है?",
