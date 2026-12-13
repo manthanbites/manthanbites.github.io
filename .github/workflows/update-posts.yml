@@ -37,11 +37,14 @@ jobs:
           CHECK_EXTERNAL: ${{ github.event_name == 'push' && '0' || '1' }}
         run: node scripts/seo-tools.mjs
 
+      - name: Share Kit (WhatsApp, Pinterest, Short text)
+        run: node scripts/share-kit.mjs
+
       - name: Save changes
         run: |
           git config user.name "manthanbites-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add assets/data/posts.json sitemap.xml feed.xml seo-report.md
+          git add assets/data/posts.json sitemap.xml feed.xml seo-report.md share-kit.md
           if git diff --cached --quiet; then
             echo "Kuch badla nahi"
           else
