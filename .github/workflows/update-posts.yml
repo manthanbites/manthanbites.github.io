@@ -43,11 +43,14 @@ jobs:
       - name: Share Kit (WhatsApp, Pinterest, Short text)
         run: node scripts/share-kit.mjs
 
+      - name: Health trust jaanch
+        run: node scripts/trust-check.mjs
+
       - name: Save changes
         run: |
           git config user.name "manthanbites-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add assets/data/posts.json assets/data/content-hashes.json sitemap.xml feed.xml seo-report.md share-kit.md
+          git add assets/data/posts.json assets/data/content-hashes.json sitemap.xml feed.xml seo-report.md share-kit.md trust-report.md
           git add -- '*.html'
           if git diff --cached --quiet; then
             echo "Kuch badla nahi"
