@@ -153,7 +153,10 @@ try {
     if (skip.has(f) || /^google[0-9a-z]+\.html$/i.test(f)) continue;
     const html = read(f);
     if (/<meta[^>]+name=["']robots["'][^>]+content=["'][^"']*noindex/i.test(html)) continue;
-    pages.push({ file: f, lastmod: gitLastDate(f) });
+    // Article ho to uski schema wali dateModified (update-dates.mjs ki rakhi tareekh) lo, warna GitHub ki aakhri badlav date
+    const ldHit = articleJsonLd(html);
+    const ldMod = ldHit && String(ldHit.dateModified || '').slice(0, 10);
+    pages.push({ file: f, lastmod: /^\d{4}-\d{2}-\d{2}$/.test(ldMod || '') ? ldMod : gitLastDate(f) });
   }
 
   const postFiles = new Set(posts.map((p) => p.url));
