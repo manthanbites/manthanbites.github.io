@@ -1,0 +1,17 @@
+# ManthanBites: aane wale article ke topics (file: scripts/topics.txt).
+# Format (ek line = ek topic):  file-ka-naam | Hindi title | mukhya keyword
+# "file-ka-naam" wahi hona chahiye jo aap article ki .html file ko doge (bina .html ke).
+# Jab wo .html file repository me aa jaati hai, wo topic apne aap "ho gaya" maan liya jaata hai.
+# Naya topic jodna ho to bas neeche ek line likh dein. Sabse upar wali bacha hua topic agle Somvaar ayega.
+dahi-chaas-gut-health | दही और छाछ: क्या सच में Gut के लिए अच्छे हैं? | दही छाछ gut health
+fiber-kitna-chahiye | रोज़ कितना Fibre चाहिए? भारतीय भोजन में आसान स्रोत | fibre kitna chahiye
+namak-kitna-khayein | नमक कितना खाएँ? WHO की सीमा और रोज़ के आसान तरीके | नमक कितना खाना चाहिए
+asli-bhookh-ya-mann-ki-bhookh | असली भूख और मन की भूख में फ़र्क कैसे पहचानें? | भूख और craving में फ़र्क
+shaam-ki-bhookh-snacks | शाम की भूख में क्या खाएँ? स्नैक चुनने के आसान नियम | शाम का स्नैक
+roti-chawal-matra | रोटी और चावल: कितनी मात्रा काफ़ी है? | रोटी चावल कितना खाएँ
+ankurit-anaj-fayde | अंकुरित अनाज: फ़ायदे और ज़रूरी सावधानियाँ | अंकुरित अनाज
+packaged-juice-cold-drink-chini | पैकेट वाले जूस और कोल्ड ड्रिंक में चीनी कितनी होती है? | packaged juice sugar
+bahar-khate-samay-santulan | बाहर खाते समय संतुलित चुनाव कैसे करें? | बाहर खाना healthy
+weekend-par-zyada-khana | वीकेंड पर ज़्यादा खाने के बाद संतुलन कैसे बनाएँ? | weekend overeating
+tyohar-mein-mithai-santulan | त्योहारों में मिठाई और संतुलन: बिना अपराध-बोध के कैसे खाएँ? | त्योहार मिठाई
+dopahar-ki-sustii-aur-khana | दोपहर में सुस्ती क्यों आती है? खाने से इसका क्या संबंध है? | दोपहर में सुस्ती
