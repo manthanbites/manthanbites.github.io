@@ -1,0 +1,52 @@
+name: Speed check (har Somvaar)
+
+on:
+  schedule:
+    - cron: '45 2 * * 1'   # har Somvaar subah ~8:15 baje (India)
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: update-posts
+  cancel-in-progress: false
+
+jobs:
+  speed:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Jaanchne wale pages ki list
+        id: urls
+        run: node scripts/speed-report.mjs urls
+
+      - name: Lighthouse chalao (live site par)
+        uses: treosh/lighthouse-ci-action@v12
+        with:
+          urls: ${{ steps.urls.outputs.list }}
+          runs: 3
+          uploadArtifacts: true
+
+      - name: Report banao
+        if: always()
+        run: node scripts/speed-report.mjs report
+
+      - name: Save report
+        if: always()
+        run: |
+          git config user.name "manthanbites-bot"
+          git config user.email "actions@users.noreply.github.com"
+          git add speed-report.md assets/data/speed-history.json
+          if git diff --cached --quiet; then
+            echo "Kuch badla nahi"
+          else
+            git commit -m "Auto-update speed report"
+            git pull --rebase
+            git push
+          fi
