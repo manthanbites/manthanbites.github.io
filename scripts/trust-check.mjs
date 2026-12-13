@@ -69,16 +69,19 @@ for (const f of files) {
 
   // 3) Sandarbh
   const links = [...main.matchAll(/<a\b[^>]*href="(https?:\/\/[^"]+)"/gi)].map((m) => m[1]);
-  const hosts = [...new Set(links.map(hostOf).filter((h) => h && !SKIP_HOSTS.some((s) => h === s || h.endsWith('.' + s))))];
-  const trusted = hosts.filter(isTrusted);
-  const other = hosts.filter((h) => !isTrusted(h));
+  const extLinks = [...new Set(links.map((u) => u.split('#')[0]))].filter((u) => {
+    const h = hostOf(u);
+    return h && !SKIP_HOSTS.some((x) => h === x || h.endsWith('.' + x));
+  });
+  const trusted = extLinks.filter((u) => isTrusted(hostOf(u)));            // bharose layak alag-alag links
+  const other = [...new Set(extLinks.filter((u) => !isTrusted(hostOf(u))).map(hostOf))];
   const hasRefHeading = /<h[23][^>]*>[^<]*(संदर्भ|References|Reference|Sources|स्रोत)/i.test(main)
-    || /(संदर्भ|References|Sources)\s*[:：]/i.test(text);
+    || /(संदर्भ|References|Sources)\s*(\([^)]*\))?\s*[:：]/i.test(text);
 
   // 4) Disclaimer + doctor
   const discOk = /(सामान्य|General)[^।.]{0,60}(शैक्षिक|शैक्षणिक|Educational)/i.test(text)
     || /(Medical|चिकित्सा|मेडिकल)[^।.]{0,40}(सलाह|Advice)[^।.]{0,30}(विकल्प\s*नहीं|नहीं)/i.test(text);
-  const doctorOk = /डॉक्टर|चिकित्सक|Doctor|डाइटीशियन|Dietitian|Physician|स्वास्थ्य\s*विशेषज्ञ|योग्य\s*विशेषज्ञ/i.test(text);
+  const doctorOk = /डॉक्टर|चिकित्सक|Doctor|डाइटीशियन|Dietitian|Physician|स्वास्थ्य\s*विशेषज्ञ|योग्य\s*विशेषज्ञ|Healthcare\s*Professional|Health\s*Professional|हेल्थकेयर|Nutritionist|न्यूट्रिशनिस्ट|Dietician/i.test(text);
 
   // 5) Bade daave
   const body = text.split(/(?:Scientific References|References|संदर्भ)\s/)[0];
