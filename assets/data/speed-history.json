@@ -1,0 +1,31 @@
+[
+  {
+    "date": "2026-12-13",
+    "pages": {
+      "https://manthanbites.github.io/": {
+        "perf": 60,
+        "a11y": 95,
+        "bp": 96,
+        "seo": 100
+      },
+      "https://manthanbites.github.io/articles.html": {
+        "perf": 61,
+        "a11y": 94,
+        "bp": 100,
+        "seo": 100
+      },
+      "https://manthanbites.github.io/nashta-chhodna-sahi-ya-galat.html": {
+        "perf": 70,
+        "a11y": 94,
+        "bp": 100,
+        "seo": 100
+      },
+      "https://manthanbites.github.io/santulit-bharatiya-thali-kaise-banayein.html": {
+        "perf": 77,
+        "a11y": 94,
+        "bp": 100,
+        "seo": 100
+      }
+    }
+  }
+]
