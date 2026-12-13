@@ -29,6 +29,9 @@ jobs:
         with:
           node-version: 20
 
+      - name: Article ki Last updated tareekh
+        run: node scripts/update-dates.mjs
+
       - name: Build posts.json and sitemap.xml
         run: node scripts/build-posts.mjs
 
@@ -44,7 +47,8 @@ jobs:
         run: |
           git config user.name "manthanbites-bot"
           git config user.email "actions@users.noreply.github.com"
-          git add assets/data/posts.json sitemap.xml feed.xml seo-report.md share-kit.md
+          git add assets/data/posts.json assets/data/content-hashes.json sitemap.xml feed.xml seo-report.md share-kit.md
+          git add -- '*.html'
           if git diff --cached --quiet; then
             echo "Kuch badla nahi"
           else
