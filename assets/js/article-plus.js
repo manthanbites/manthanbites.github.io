@@ -348,11 +348,96 @@
     if (y) y.textContent = new Date().getFullYear();
   }
 
+
+  /* 7. "आपके लिए और लेख" - posts.json se apne aap 3 milte-julte article (photo ke saath) */
+  function initRelated() {
+    var main = $('main');
+    if (!main || $('.mbx-related', main) || !window.fetch) return;
+    var seg = location.pathname.split('/').pop() || 'index';
+    var cur = seg.replace(/\.html$/, '');
+    var base = function (u) { return String(u || '').split('#')[0].split('?')[0].split('/').pop().replace(/\.html$/, ''); };
+
+    var STOP = ['क्या', 'कैसे', 'क्यों', 'होती', 'होता', 'होते', 'करें', 'करना', 'सही', 'गलत', 'लिए', 'आसान', 'भाषा', 'जानें', 'में', 'और', 'से', 'का', 'की', 'के', 'है', 'हैं', 'को', 'पर'];
+    var words = function (t) {
+      return String(t || '').toLowerCase().split(/[\s,.:;?!()“”"'‘’\-–—|\/]+/).filter(function (w) {
+        return w.length >= 4 && STOP.indexOf(w) === -1;
+      });
+    };
+
+    fetch('assets/data/posts.json', { cache: 'no-cache' })
+      .then(function (r) { return r.ok ? r.json() : null; })
+      .then(function (data) {
+        var posts = data && data.posts;
+        if (!posts || posts.length < 3) return;
+
+        var me = posts.filter(function (p) { return base(p.url) === cur; })[0];
+        var already = {};
+        $$('.related a[href]', main).forEach(function (a) { already[base(a.getAttribute('href'))] = true; });
+
+        var myWords = me ? words(me.title + ' ' + me.description) : [];
+        var cands = posts.filter(function (p) {
+          var b = base(p.url);
+          return b !== cur && !already[b];
+        });
+        if (cands.length < 2) {
+          cands = posts.filter(function (p) { return base(p.url) !== cur; });
+        }
+        cands.forEach(function (p) {
+          var score = 0;
+          if (me && p.category && p.category === me.category) score += 3;
+          var pw = words(p.title + ' ' + p.description);
+          myWords.forEach(function (w) { if (pw.indexOf(w) !== -1) score += 1; });
+          p._score = score;
+        });
+        cands.sort(function (a, b) {
+          return (b._score - a._score) || String(b.date).localeCompare(String(a.date));
+        });
+        var pick = cands.slice(0, 3);
+        if (pick.length < 2) return;
+
+        var sec = el('section', 'mbx-card mbx-related');
+        sec.setAttribute('aria-label', 'और लेख');
+        sec.appendChild(el('h2', null, 'आपके लिए और लेख'));
+        var grid = el('div', 'mbx-rel-grid');
+        pick.forEach(function (p) {
+          var a = el('a', 'mbx-rel-item');
+          a.href = p.url;
+          if (p.image) {
+            var img = el('img');
+            img.src = p.image;
+            img.alt = '';
+            img.loading = 'lazy';
+            img.addEventListener('error', function () { img.remove(); });
+            a.appendChild(img);
+          }
+          var box = el('span', 'mbx-rel-text');
+          if (p.category) box.appendChild(el('small', 'mbx-rel-cat')).textContent = p.category;
+          var t = el('strong');
+          t.textContent = p.title;
+          box.appendChild(t);
+          if (p.minutes) box.appendChild(el('small', 'mbx-rel-min')).textContent = p.minutes + ' मिनट पढ़ें';
+          a.appendChild(box);
+          a.addEventListener('click', function () { track('related_click', { to: p.url }); });
+          grid.appendChild(a);
+        });
+        sec.appendChild(grid);
+
+        var manual = $('.related', main);
+        var host = $('article', main) || main;
+        var disc = $('.disc', host);
+        if (manual && manual.parentNode) manual.parentNode.insertBefore(sec, manual);
+        else if (disc && disc.parentNode) disc.parentNode.insertBefore(sec, disc);
+        else host.appendChild(sec);
+      })
+      .catch(function () {});
+  }
+
   function run() {
     try { initProgress(); } catch (e) {}
     try { initToc(); } catch (e) {}
     try { initEndBlocks(); } catch (e) {}
     try { initMisc(); } catch (e) {}
+    try { initRelated(); } catch (e) {}
   }
   if (document.readyState === 'loading') document.addEventListener('DOMContentLoaded', run);
   else run();
