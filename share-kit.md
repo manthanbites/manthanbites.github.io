@@ -1,0 +1,773 @@
+# Share Kit (apne aap banti hai)
+
+Har article ke liye ready WhatsApp message, Pinterest text aur Short ka hook. Bas copy-paste karein.
+
+Aakhri update: 2026-12-13 | Articles: 17
+
+---
+
+## नाश्ता छोड़ना सही या गलत? रिसर्च क्या कहती है
+
+Link: https://manthanbites.github.io/nashta-chhodna-sahi-ya-galat.html
+Category: संतुलित पोषण | Date: 2026-12-12
+
+### 1) WhatsApp Channel message
+
+```
+📖 नया लेख: नाश्ता छोड़ना सही या गलत? रिसर्च क्या कहती है
+
+क्या नाश्ता सबसे ज़रूरी भोजन है? BMJ की 13 अध्ययनों की समीक्षा क्या कहती है, और अपनी भूख व रूटीन के हिसाब से नाश्ते का फ़ैसला कैसे करें, आसान भाषा में जानें।
+
+इसमें पढ़ें:
+• नाश्ते को “सबसे ज़रूरी भोजन” क्यों कहा जाता है?
+• रिसर्च क्या कहती है?
+• तो आपको क्या करना चाहिए?
+
+👉 पूरा लेख पढ़ें: https://manthanbites.github.io/nashta-chhodna-sahi-ya-galat.html
+
+🔔 ऐसे और लेख पाने के लिए हमारा चैनल फ़ॉलो करें:
+https://whatsapp.com/channel/0029Vb9auDaGehEKg9tXzT3p
+```
+
+### 2) Pinterest
+
+```
+Title: नाश्ता छोड़ना सही या गलत? रिसर्च क्या कहती है
+Description: क्या नाश्ता सबसे ज़रूरी भोजन है? BMJ की 13 अध्ययनों की समीक्षा क्या कहती है, और अपनी भूख व रूटीन के हिसाब से नाश्ते का फ़ैसला कैसे करें, आसान भाषा में जानें। #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+Link: https://manthanbites.github.io/nashta-chhodna-sahi-ya-galat.html
+```
+
+### 3) YouTube Short / Reel ka hook aur points
+
+```
+Hook (pehli line): नाश्ता छोड़ना सही या गलत? रिसर्च क्या कहती है
+Points:
+1. नाश्ते को “सबसे ज़रूरी भोजन” क्यों कहा जाता है?
+2. रिसर्च क्या कहती है?
+3. तो आपको क्या करना चाहिए?
+Aakhri line: पूरा लेख पढ़ने के लिए link description में है।
+Caption: नाश्ता छोड़ना सही या गलत? रिसर्च क्या कहती है #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+```
+
+---
+
+## संतुलित भारतीय थाली कैसे बनाएँ? रोज़ की आसान गाइड
+
+Link: https://manthanbites.github.io/santulit-bharatiya-thali-kaise-banayein.html
+Category: संतुलित पोषण | Date: 2026-12-12
+
+### 1) WhatsApp Channel message
+
+```
+📖 नया लेख: संतुलित भारतीय थाली कैसे बनाएँ? रोज़ की आसान गाइड
+
+संतुलित भारतीय थाली का मतलब क्या है? ICMR-NIN की “My Plate for the Day” के आधार पर रोटी, दाल, सब्ज़ी, सलाद और दही को आसानी से थाली में जोड़ने के तरीके जानें।
+
+इसमें पढ़ें:
+• थाली “संतुलित” होने का मतलब क्या है?
+• ICMR-NIN की “My Plate for the Day” क्या सुझाती है?
+• रोज़ की थाली में पाँच समूह कैसे जोड़ें?
+
+👉 पूरा लेख पढ़ें: https://manthanbites.github.io/santulit-bharatiya-thali-kaise-banayein.html
+
+🔔 ऐसे और लेख पाने के लिए हमारा चैनल फ़ॉलो करें:
+https://whatsapp.com/channel/0029Vb9auDaGehEKg9tXzT3p
+```
+
+### 2) Pinterest
+
+```
+Title: संतुलित भारतीय थाली कैसे बनाएँ? रोज़ की आसान गाइड
+Description: संतुलित भारतीय थाली का मतलब क्या है? ICMR-NIN की “My Plate for the Day” के आधार पर रोटी, दाल, सब्ज़ी, सलाद और दही को आसानी से थाली में जोड़ने के तरीके जानें। #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+Link: https://manthanbites.github.io/santulit-bharatiya-thali-kaise-banayein.html
+```
+
+### 3) YouTube Short / Reel ka hook aur points
+
+```
+Hook (pehli line): संतुलित भारतीय थाली कैसे बनाएँ? रोज़ की आसान गाइड
+Points:
+1. थाली “संतुलित” होने का मतलब क्या है?
+2. ICMR-NIN की “My Plate for the Day” क्या सुझाती है?
+3. रोज़ की थाली में पाँच समूह कैसे जोड़ें?
+Aakhri line: पूरा लेख पढ़ने के लिए link description में है।
+Caption: संतुलित भारतीय थाली कैसे बनाएँ? रोज़ की आसान गाइड #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+```
+
+---
+
+## खाना खाते समय मोबाइल देखने से क्या होता है?
+
+Link: https://manthanbites.github.io/khana-khate-samay-mobile-dekhne-se-kya-hota-hai.html
+Category: सेहत | Date: 2026-12-11
+
+### 1) WhatsApp Channel message
+
+```
+📖 नया लेख: खाना खाते समय मोबाइल देखने से क्या होता है?
+
+खाना खाते समय मोबाइल देखने से क्या होता है? जानिए शोध क्या कहता है: ध्यान बँटने पर ज़्यादा खाने की संभावना, अगले भोजन पर असर और मोबाइल-फ्री खाने के 6 आसान तरीक…
+
+इसमें पढ़ें:
+• 1. शोध क्या कहता है?
+• 2. मोबाइल देखकर खाने से असल में क्या होता है?
+• 3. इस शोध की सीमाएँ
+
+👉 पूरा लेख पढ़ें: https://manthanbites.github.io/khana-khate-samay-mobile-dekhne-se-kya-hota-hai.html
+
+🔔 ऐसे और लेख पाने के लिए हमारा चैनल फ़ॉलो करें:
+https://whatsapp.com/channel/0029Vb9auDaGehEKg9tXzT3p
+```
+
+### 2) Pinterest
+
+```
+Title: खाना खाते समय मोबाइल देखने से क्या होता है?
+Description: खाना खाते समय मोबाइल देखने से क्या होता है? जानिए शोध क्या कहता है: ध्यान बँटने पर ज़्यादा खाने की संभावना, अगले भोजन पर असर और मोबाइल-फ्री खाने के 6 आसान तरीके। #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+Link: https://manthanbites.github.io/khana-khate-samay-mobile-dekhne-se-kya-hota-hai.html
+```
+
+### 3) YouTube Short / Reel ka hook aur points
+
+```
+Hook (pehli line): खाना खाते समय मोबाइल देखने से क्या होता है?
+Points:
+1. 1. शोध क्या कहता है?
+2. 2. मोबाइल देखकर खाने से असल में क्या होता है?
+3. 3. इस शोध की सीमाएँ
+Aakhri line: पूरा लेख पढ़ने के लिए link description में है।
+Caption: खाना खाते समय मोबाइल देखने से क्या होता है? #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+```
+
+---
+
+## फल खाने का सही समय क्या है? खाली पेट, भोजन के बाद या रात में?
+
+Link: https://manthanbites.github.io/phal-khane-ka-sahi-samay.html
+Category: संतुलित पोषण | Date: 2026-12-09
+
+### 1) WhatsApp Channel message
+
+```
+📖 नया लेख: फल खाने का सही समय क्या है? खाली पेट, भोजन के बाद या रात में?
+
+फल सुबह खाली पेट, भोजन के बाद या रात में कब खाना चाहिए? जानें फल खाने के समय से जुड़े मिथक, Whole Fruit के फायदे और Diabetes में Portion का महत्व।
+
+इसमें पढ़ें:
+• सीधा जवाब: फल कब खाना बेहतर है?
+• इस लेख से आप क्या जानेंगे?
+• 1. क्या फल सुबह खाली पेट खाना जरूरी है?
+
+👉 पूरा लेख पढ़ें: https://manthanbites.github.io/phal-khane-ka-sahi-samay.html
+
+🔔 ऐसे और लेख पाने के लिए हमारा चैनल फ़ॉलो करें:
+https://whatsapp.com/channel/0029Vb9auDaGehEKg9tXzT3p
+```
+
+### 2) Pinterest
+
+```
+Title: फल खाने का सही समय क्या है? खाली पेट, भोजन के बाद या रात में?
+Description: फल सुबह खाली पेट, भोजन के बाद या रात में कब खाना चाहिए? जानें फल खाने के समय से जुड़े मिथक, Whole Fruit के फायदे और Diabetes में Portion का महत्व। #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+Link: https://manthanbites.github.io/phal-khane-ka-sahi-samay.html
+```
+
+### 3) YouTube Short / Reel ka hook aur points
+
+```
+Hook (pehli line): फल खाने का सही समय क्या है? खाली पेट, भोजन के बाद या रात में?
+Points:
+1. सीधा जवाब: फल कब खाना बेहतर है?
+2. इस लेख से आप क्या जानेंगे?
+3. 1. क्या फल सुबह खाली पेट खाना जरूरी है?
+Aakhri line: पूरा लेख पढ़ने के लिए link description में है।
+Caption: फल खाने का सही समय क्या है? खाली पेट, भोजन के बाद या रात में? #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+```
+
+---
+
+## पानी पीने का सही तरीका: कितना, कब और कैसे पिएँ?
+
+Link: https://manthanbites.github.io/paani-peene-ka-sahi-tarika.html
+Category: पानी की आदत | Date: 2026-12-06
+
+### 1) WhatsApp Channel message
+
+```
+📖 नया लेख: पानी पीने का सही तरीका: कितना, कब और कैसे पिएँ?
+
+रोज कितना और कब पानी पीना चाहिए? ICMR-NIN की Guidelines, Hydration के संकेत और खाने के साथ पानी पीने से जुड़े मिथकों को सरल हिंदी में समझें।
+
+इसमें पढ़ें:
+• 1. हमारे शरीर को पानी की जरूरत क्यों होती है?
+• 2. रोज कितना पानी पीना चाहिए?
+• 3. पानी पीने का सही तरीका क्या है?
+
+👉 पूरा लेख पढ़ें: https://manthanbites.github.io/paani-peene-ka-sahi-tarika.html
+
+🔔 ऐसे और लेख पाने के लिए हमारा चैनल फ़ॉलो करें:
+https://whatsapp.com/channel/0029Vb9auDaGehEKg9tXzT3p
+```
+
+### 2) Pinterest
+
+```
+Title: पानी पीने का सही तरीका: कितना, कब और कैसे पिएँ?
+Description: रोज कितना और कब पानी पीना चाहिए? ICMR-NIN की Guidelines, Hydration के संकेत और खाने के साथ पानी पीने से जुड़े मिथकों को सरल हिंदी में समझें। #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+Link: https://manthanbites.github.io/paani-peene-ka-sahi-tarika.html
+```
+
+### 3) YouTube Short / Reel ka hook aur points
+
+```
+Hook (pehli line): पानी पीने का सही तरीका: कितना, कब और कैसे पिएँ?
+Points:
+1. 1. हमारे शरीर को पानी की जरूरत क्यों होती है?
+2. 2. रोज कितना पानी पीना चाहिए?
+3. 3. पानी पीने का सही तरीका क्या है?
+Aakhri line: पूरा लेख पढ़ने के लिए link description में है।
+Caption: पानी पीने का सही तरीका: कितना, कब और कैसे पिएँ? #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+```
+
+---
+
+## बिना तनाव वजन संतुलित कैसे रखें? टिकाऊ स्वस्थ आदतें कैसे बनाएँ
+
+Link: https://manthanbites.github.io/bina-stress-ke-weight-balance.html
+Category: वज़न संतुलन | Date: 2026-12-06
+
+### 1) WhatsApp Channel message
+
+```
+📖 नया लेख: बिना तनाव वजन संतुलित कैसे रखें? टिकाऊ स्वस्थ आदतें कैसे बनाएँ
+
+बिना Crash Diet और अपराधबोध के वजन संतुलित कैसे रखें? संतुलित भारतीय आहार, रोजाना शारीरिक गतिविधि, नींद और टिकाऊ आदतों के आसान सुझाव।
+
+इसमें पढ़ें:
+• वजन प्रबंधन केवल Weighing Machine का नंबर नहीं है
+• Crash Diet और बहुत सख्त नियमों से क्यों बचें?
+• 1. संतुलित भारतीय थाली से शुरुआत करें
+
+👉 पूरा लेख पढ़ें: https://manthanbites.github.io/bina-stress-ke-weight-balance.html
+
+🔔 ऐसे और लेख पाने के लिए हमारा चैनल फ़ॉलो करें:
+https://whatsapp.com/channel/0029Vb9auDaGehEKg9tXzT3p
+```
+
+### 2) Pinterest
+
+```
+Title: बिना तनाव वजन संतुलित कैसे रखें? टिकाऊ स्वस्थ आदतें कैसे बनाएँ
+Description: बिना Crash Diet और अपराधबोध के वजन संतुलित कैसे रखें? संतुलित भारतीय आहार, रोजाना शारीरिक गतिविधि, नींद और टिकाऊ आदतों के आसान सुझाव। #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+Link: https://manthanbites.github.io/bina-stress-ke-weight-balance.html
+```
+
+### 3) YouTube Short / Reel ka hook aur points
+
+```
+Hook (pehli line): बिना तनाव वजन संतुलित कैसे रखें? टिकाऊ स्वस्थ आदतें कैसे बनाएँ
+Points:
+1. वजन प्रबंधन केवल Weighing Machine का नंबर नहीं है
+2. Crash Diet और बहुत सख्त नियमों से क्यों बचें?
+3. 1. संतुलित भारतीय थाली से शुरुआत करें
+Aakhri line: पूरा लेख पढ़ने के लिए link description में है।
+Caption: बिना तनाव वजन संतुलित कैसे रखें? टिकाऊ स्वस्थ आदतें कैसे बनाएँ #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+```
+
+---
+
+## Packaged Food Label कैसे पढ़ें? पैकेट के पीछे लिखी 7 जरूरी बातें
+
+Link: https://manthanbites.github.io/packaged-food-label-kaise-padhein.html
+Category: खानपान जागरूकता | Date: 2026-12-06
+
+### 1) WhatsApp Channel message
+
+```
+📖 नया लेख: Packaged Food Label कैसे पढ़ें? पैकेट के पीछे लिखी 7 जरूरी बातें
+
+Packaged Food खरीदते समय Ingredients, Serving Size, Added Sugar, Sodium और Fibre का Label कैसे पढ़ें? भारतीय खाद्य पदार्थों के उदाहरणों के साथ आसान गाइड।
+
+इसमें पढ़ें:
+• पैकेट का सामने वाला हिस्सा पूरी जानकारी नहीं देता
+• 1. Ingredients List सबसे पहले देखें
+• 2. Serving Size समझना जरूरी है
+
+👉 पूरा लेख पढ़ें: https://manthanbites.github.io/packaged-food-label-kaise-padhein.html
+
+🔔 ऐसे और लेख पाने के लिए हमारा चैनल फ़ॉलो करें:
+https://whatsapp.com/channel/0029Vb9auDaGehEKg9tXzT3p
+```
+
+### 2) Pinterest
+
+```
+Title: Packaged Food Label कैसे पढ़ें? पैकेट के पीछे लिखी 7 जरूरी बातें
+Description: Packaged Food खरीदते समय Ingredients, Serving Size, Added Sugar, Sodium और Fibre का Label कैसे पढ़ें? भारतीय खाद्य पदार्थों के उदाहरणों के साथ आसान गाइड। #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+Link: https://manthanbites.github.io/packaged-food-label-kaise-padhein.html
+```
+
+### 3) YouTube Short / Reel ka hook aur points
+
+```
+Hook (pehli line): Packaged Food Label कैसे पढ़ें? पैकेट के पीछे लिखी 7 जरूरी बातें
+Points:
+1. पैकेट का सामने वाला हिस्सा पूरी जानकारी नहीं देता
+2. 1. Ingredients List सबसे पहले देखें
+3. 2. Serving Size समझना जरूरी है
+Aakhri line: पूरा लेख पढ़ने के लिए link description में है।
+Caption: Packaged Food Label कैसे पढ़ें? पैकेट के पीछे लिखी 7 जरूरी बातें #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+```
+
+---
+
+## रोटी-दाल खाते हैं, फिर भी Protein कम हो सकता है?
+
+Link: https://manthanbites.github.io/indian-diet-protein-gap.html
+Category: भारतीय पोषण | Date: 2026-12-06
+
+### 1) WhatsApp Channel message
+
+```
+📖 नया लेख: रोटी-दाल खाते हैं, फिर भी Protein कम हो सकता है?
+
+ICMR-NIN 2024 के अनुसार स्वस्थ वयस्कों की Protein जरूरत समझें। दाल, चना, राजमा, दूध, दही, सोया और रोज़मर्रा के भारतीय भोजन से Protein के स्रोत जानें।
+
+इसमें पढ़ें:
+• Protein केवल Gym जाने वालों के लिए नहीं है
+• भारत में खान-पान से जुड़े अध्ययन क्या बताते हैं?
+• स्वस्थ वयस्कों को कितना Protein चाहिए?
+
+👉 पूरा लेख पढ़ें: https://manthanbites.github.io/indian-diet-protein-gap.html
+
+🔔 ऐसे और लेख पाने के लिए हमारा चैनल फ़ॉलो करें:
+https://whatsapp.com/channel/0029Vb9auDaGehEKg9tXzT3p
+```
+
+### 2) Pinterest
+
+```
+Title: रोटी-दाल खाते हैं, फिर भी Protein कम हो सकता है?
+Description: ICMR-NIN 2024 के अनुसार स्वस्थ वयस्कों की Protein जरूरत समझें। दाल, चना, राजमा, दूध, दही, सोया और रोज़मर्रा के भारतीय भोजन से Protein के स्रोत जानें। #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+Link: https://manthanbites.github.io/indian-diet-protein-gap.html
+```
+
+### 3) YouTube Short / Reel ka hook aur points
+
+```
+Hook (pehli line): रोटी-दाल खाते हैं, फिर भी Protein कम हो सकता है?
+Points:
+1. Protein केवल Gym जाने वालों के लिए नहीं है
+2. भारत में खान-पान से जुड़े अध्ययन क्या बताते हैं?
+3. स्वस्थ वयस्कों को कितना Protein चाहिए?
+Aakhri line: पूरा लेख पढ़ने के लिए link description में है।
+Caption: रोटी-दाल खाते हैं, फिर भी Protein कम हो सकता है? #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+```
+
+---
+
+## खाने का समय और Gut Health: Body Clock की क्या भूमिका है?
+
+Link: https://manthanbites.github.io/meal-timing-gut-health-body-clock.html
+Category: Gut और Body Clock | Date: 2026-12-06
+
+### 1) WhatsApp Channel message
+
+```
+📖 नया लेख: खाने का समय और Gut Health: Body Clock की क्या भूमिका है?
+
+Meal Timing, Circadian Rhythm और Gut Microbiome का संबंध सरल हिंदी में समझें। Research, practical examples और 7-day Meal Rhythm Diary के साथ।
+
+इसमें पढ़ें:
+• सीधा जवाब: Meal Timing में क्या ध्यान रखें?
+• इस लेख से आप क्या जानेंगे?
+• Body Clock क्या होती है?
+
+👉 पूरा लेख पढ़ें: https://manthanbites.github.io/meal-timing-gut-health-body-clock.html
+
+🔔 ऐसे और लेख पाने के लिए हमारा चैनल फ़ॉलो करें:
+https://whatsapp.com/channel/0029Vb9auDaGehEKg9tXzT3p
+```
+
+### 2) Pinterest
+
+```
+Title: खाने का समय और Gut Health: Body Clock की क्या भूमिका है?
+Description: Meal Timing, Circadian Rhythm और Gut Microbiome का संबंध सरल हिंदी में समझें। Research, practical examples और 7-day Meal Rhythm Diary के साथ। #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+Link: https://manthanbites.github.io/meal-timing-gut-health-body-clock.html
+```
+
+### 3) YouTube Short / Reel ka hook aur points
+
+```
+Hook (pehli line): खाने का समय और Gut Health: Body Clock की क्या भूमिका है?
+Points:
+1. सीधा जवाब: Meal Timing में क्या ध्यान रखें?
+2. इस लेख से आप क्या जानेंगे?
+3. Body Clock क्या होती है?
+Aakhri line: पूरा लेख पढ़ने के लिए link description में है।
+Caption: खाने का समय और Gut Health: Body Clock की क्या भूमिका है? #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+```
+
+---
+
+## नींद और खान-पान: क्या आपकी Daily Diet का Sleep Quality से संबंध है?
+
+Link: https://manthanbites.github.io/diet-and-sleep-quality.html
+Category: नींद और पोषण | Date: 2026-12-06
+
+### 1) WhatsApp Channel message
+
+```
+📖 नया लेख: नींद और खान-पान: क्या आपकी Daily Diet का Sleep Quality से संबंध है?
+
+Diet, caffeine, dinner timing और sleep quality का संबंध समझें। Research-based जानकारी, interactive quiz और 7-day Food-Sleep Diary के साथ।
+
+इसमें पढ़ें:
+• सीधा जवाब: अच्छी नींद के लिए क्या करें?
+• इस लेख से आप क्या जानेंगे?
+• खाने और नींद के बीच क्या संबंध है?
+
+👉 पूरा लेख पढ़ें: https://manthanbites.github.io/diet-and-sleep-quality.html
+
+🔔 ऐसे और लेख पाने के लिए हमारा चैनल फ़ॉलो करें:
+https://whatsapp.com/channel/0029Vb9auDaGehEKg9tXzT3p
+```
+
+### 2) Pinterest
+
+```
+Title: नींद और खान-पान: क्या आपकी Daily Diet का Sleep Quality से संबंध है?
+Description: Diet, caffeine, dinner timing और sleep quality का संबंध समझें। Research-based जानकारी, interactive quiz और 7-day Food-Sleep Diary के साथ। #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+Link: https://manthanbites.github.io/diet-and-sleep-quality.html
+```
+
+### 3) YouTube Short / Reel ka hook aur points
+
+```
+Hook (pehli line): नींद और खान-पान: क्या आपकी Daily Diet का Sleep Quality से संबंध है?
+Points:
+1. सीधा जवाब: अच्छी नींद के लिए क्या करें?
+2. इस लेख से आप क्या जानेंगे?
+3. खाने और नींद के बीच क्या संबंध है?
+Aakhri line: पूरा लेख पढ़ने के लिए link description में है।
+Caption: नींद और खान-पान: क्या आपकी Daily Diet का Sleep Quality से संबंध है? #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+```
+
+---
+
+## खाने के बाद सैर: कितनी देर और कब?
+
+Link: https://manthanbites.github.io/khane-ke-baad-sair-kitni-der-aur-kab.html
+Category: रोज़ की आदत | Date: 2026-12-03
+
+### 1) WhatsApp Channel message
+
+```
+📖 नया लेख: खाने के बाद सैर: कितनी देर और कब?
+
+खाने के बाद कितनी देर टहलना चाहिए? जानिए शोध क्या कहता है: 2–5 मिनट की हल्की सैर, सही समय और किन्हें पहले डॉक्टर से पूछना चाहिए।
+
+इसमें पढ़ें:
+• 1. शोध क्या कहता है?
+• 2. इस शोध की सीमाएँ
+• 3. कितनी देर चलें?
+
+👉 पूरा लेख पढ़ें: https://manthanbites.github.io/khane-ke-baad-sair-kitni-der-aur-kab.html
+
+🔔 ऐसे और लेख पाने के लिए हमारा चैनल फ़ॉलो करें:
+https://whatsapp.com/channel/0029Vb9auDaGehEKg9tXzT3p
+```
+
+### 2) Pinterest
+
+```
+Title: खाने के बाद सैर: कितनी देर और कब?
+Description: खाने के बाद कितनी देर टहलना चाहिए? जानिए शोध क्या कहता है: 2–5 मिनट की हल्की सैर, सही समय और किन्हें पहले डॉक्टर से पूछना चाहिए। #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+Link: https://manthanbites.github.io/khane-ke-baad-sair-kitni-der-aur-kab.html
+```
+
+### 3) YouTube Short / Reel ka hook aur points
+
+```
+Hook (pehli line): खाने के बाद सैर: कितनी देर और कब?
+Points:
+1. 1. शोध क्या कहता है?
+2. 2. इस शोध की सीमाएँ
+3. 3. कितनी देर चलें?
+Aakhri line: पूरा लेख पढ़ने के लिए link description में है।
+Caption: खाने के बाद सैर: कितनी देर और कब? #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+```
+
+---
+
+## धीरे चबाकर खाना: क्या Eating Speed आपकी सेहत को प्रभावित करती है?
+
+Link: https://manthanbites.github.io/dheere-chabakar-khane-ki-aadat.html
+Category: Mindful Eating | Date: 2026-11-27
+
+### 1) WhatsApp Channel message
+
+```
+📖 नया लेख: धीरे चबाकर खाना: क्या Eating Speed आपकी सेहत को प्रभावित करती है?
+
+धीरे चबाकर खाना, Mindful Eating और Eating Speed के वैज्ञानिक फायदे जानें। Research, 5 व्यावहारिक आदतें और मुफ्त 7-Day Mindful Eating Challenge।
+
+इसमें पढ़ें:
+• 1. Mindful Eating क्या है?
+• 2. धीरे खाने और Energy Intake का क्या संबंध है?
+• 3. 2024 Clinical Trial: Mindful Eating पर क्या पता चला?
+
+👉 पूरा लेख पढ़ें: https://manthanbites.github.io/dheere-chabakar-khane-ki-aadat.html
+
+🔔 ऐसे और लेख पाने के लिए हमारा चैनल फ़ॉलो करें:
+https://whatsapp.com/channel/0029Vb9auDaGehEKg9tXzT3p
+```
+
+### 2) Pinterest
+
+```
+Title: धीरे चबाकर खाना: क्या Eating Speed आपकी सेहत को प्रभावित करती है?
+Description: धीरे चबाकर खाना, Mindful Eating और Eating Speed के वैज्ञानिक फायदे जानें। Research, 5 व्यावहारिक आदतें और मुफ्त 7-Day Mindful Eating Challenge। #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+Link: https://manthanbites.github.io/dheere-chabakar-khane-ki-aadat.html
+```
+
+### 3) YouTube Short / Reel ka hook aur points
+
+```
+Hook (pehli line): धीरे चबाकर खाना: क्या Eating Speed आपकी सेहत को प्रभावित करती है?
+Points:
+1. 1. Mindful Eating क्या है?
+2. 2. धीरे खाने और Energy Intake का क्या संबंध है?
+3. 3. 2024 Clinical Trial: Mindful Eating पर क्या पता चला?
+Aakhri line: पूरा लेख पढ़ने के लिए link description में है।
+Caption: धीरे चबाकर खाना: क्या Eating Speed आपकी सेहत को प्रभावित करती है? #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+```
+
+---
+
+## खाने के बाद पेट फूलना और गैस क्यों होती है? 7 कारण और उपाय
+
+Link: https://manthanbites.github.io/khane-ke-baad-bloating-kyun-hoti-hai.html
+Category: पाचन और Gut | Date: 2026-11-24
+
+### 1) WhatsApp Channel message
+
+```
+📖 नया लेख: खाने के बाद पेट फूलना और गैस क्यों होती है? 7 कारण और उपाय
+
+खाने के बाद पेट फूलना (Bloating), गैस और भारीपन के 7 सामान्य कारण जानें। Eating Habits, Food Diary, राहत देने वाली आदतें और डॉक्टर से कब मिलें।
+
+इसमें पढ़ें:
+• Bloating क्या है? Gas से इसका क्या अंतर है?
+• खाने के बाद पेट फूलने के 7 सामान्य कारण
+• Bloating कम करने के लिए 7 व्यावहारिक आदतें
+
+👉 पूरा लेख पढ़ें: https://manthanbites.github.io/khane-ke-baad-bloating-kyun-hoti-hai.html
+
+🔔 ऐसे और लेख पाने के लिए हमारा चैनल फ़ॉलो करें:
+https://whatsapp.com/channel/0029Vb9auDaGehEKg9tXzT3p
+```
+
+### 2) Pinterest
+
+```
+Title: खाने के बाद पेट फूलना और गैस क्यों होती है? 7 कारण और उपाय
+Description: खाने के बाद पेट फूलना (Bloating), गैस और भारीपन के 7 सामान्य कारण जानें। Eating Habits, Food Diary, राहत देने वाली आदतें और डॉक्टर से कब मिलें। #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+Link: https://manthanbites.github.io/khane-ke-baad-bloating-kyun-hoti-hai.html
+```
+
+### 3) YouTube Short / Reel ka hook aur points
+
+```
+Hook (pehli line): खाने के बाद पेट फूलना और गैस क्यों होती है? 7 कारण और उपाय
+Points:
+1. Bloating क्या है? Gas से इसका क्या अंतर है?
+2. खाने के बाद पेट फूलने के 7 सामान्य कारण
+3. Bloating कम करने के लिए 7 व्यावहारिक आदतें
+Aakhri line: पूरा लेख पढ़ने के लिए link description में है।
+Caption: खाने के बाद पेट फूलना और गैस क्यों होती है? 7 कारण और उपाय #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+```
+
+---
+
+## रात को देर से खाना: क्या सच में समस्या है?
+
+Link: https://manthanbites.github.io/raat-ko-late-khana-sahi-ya-galat.html
+Category: रोज़ की आदत | Date: 2026-11-24
+
+### 1) WhatsApp Channel message
+
+```
+📖 नया लेख: रात को देर से खाना: क्या सच में समस्या है?
+
+रात को देर से Dinner करने का Acidity, Acid Reflux, नींद और Weight Management से क्या संबंध है? Scientific Research और आसान Indian Meal Tips जानें।
+
+इसमें पढ़ें:
+• 1. क्या रात को खाना खाने से वजन बढ़ता है?
+• 2. Late Dinner से Acidity क्यों हो सकती है?
+• 3. क्या देर से खाना नींद को भी प्रभावित कर सकता है?
+
+👉 पूरा लेख पढ़ें: https://manthanbites.github.io/raat-ko-late-khana-sahi-ya-galat.html
+
+🔔 ऐसे और लेख पाने के लिए हमारा चैनल फ़ॉलो करें:
+https://whatsapp.com/channel/0029Vb9auDaGehEKg9tXzT3p
+```
+
+### 2) Pinterest
+
+```
+Title: रात को देर से खाना: क्या सच में समस्या है?
+Description: रात को देर से Dinner करने का Acidity, Acid Reflux, नींद और Weight Management से क्या संबंध है? Scientific Research और आसान Indian Meal Tips जानें। #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+Link: https://manthanbites.github.io/raat-ko-late-khana-sahi-ya-galat.html
+```
+
+### 3) YouTube Short / Reel ka hook aur points
+
+```
+Hook (pehli line): रात को देर से खाना: क्या सच में समस्या है?
+Points:
+1. 1. क्या रात को खाना खाने से वजन बढ़ता है?
+2. 2. Late Dinner से Acidity क्यों हो सकती है?
+3. 3. क्या देर से खाना नींद को भी प्रभावित कर सकता है?
+Aakhri line: पूरा लेख पढ़ने के लिए link description में है।
+Caption: रात को देर से खाना: क्या सच में समस्या है? #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+```
+
+---
+
+## मीठा खाने की इच्छा क्यों होती है? बिना पाबंदी के संभालने के 7 तरीके
+
+Link: https://manthanbites.github.io/mithe-ki-craving-kyun-hoti-hai.html
+Category: Mindful Eating | Date: 2026-11-24
+
+### 1) WhatsApp Channel message
+
+```
+📖 नया लेख: मीठा खाने की इच्छा क्यों होती है? बिना पाबंदी के संभालने के 7 तरीके
+
+बार-बार मीठा खाने का मन क्यों करता है? भूख, तनाव, नींद और खानपान की आदतों का संबंध समझें। Sweet Cravings को संभालने के 7 आसान तरीके जानें।
+
+इसमें पढ़ें:
+• मीठा खाने की इच्छा क्या होती है?
+• मीठा खाने का मन बार-बार क्यों करता है?
+• क्या Protein और Fibre मीठा खाने की इच्छा संभालने में मदद करते हैं?
+
+👉 पूरा लेख पढ़ें: https://manthanbites.github.io/mithe-ki-craving-kyun-hoti-hai.html
+
+🔔 ऐसे और लेख पाने के लिए हमारा चैनल फ़ॉलो करें:
+https://whatsapp.com/channel/0029Vb9auDaGehEKg9tXzT3p
+```
+
+### 2) Pinterest
+
+```
+Title: मीठा खाने की इच्छा क्यों होती है? बिना पाबंदी के संभालने के 7 तरीके
+Description: बार-बार मीठा खाने का मन क्यों करता है? भूख, तनाव, नींद और खानपान की आदतों का संबंध समझें। Sweet Cravings को संभालने के 7 आसान तरीके जानें। #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+Link: https://manthanbites.github.io/mithe-ki-craving-kyun-hoti-hai.html
+```
+
+### 3) YouTube Short / Reel ka hook aur points
+
+```
+Hook (pehli line): मीठा खाने की इच्छा क्यों होती है? बिना पाबंदी के संभालने के 7 तरीके
+Points:
+1. मीठा खाने की इच्छा क्या होती है?
+2. मीठा खाने का मन बार-बार क्यों करता है?
+3. क्या Protein और Fibre मीठा खाने की इच्छा संभालने में मदद करते हैं?
+Aakhri line: पूरा लेख पढ़ने के लिए link description में है।
+Caption: मीठा खाने की इच्छा क्यों होती है? बिना पाबंदी के संभालने के 7 तरीके #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+```
+
+---
+
+## ऑफिस टिफिन में क्या रखें? 7 संतुलित भारतीय विकल्प
+
+Link: https://manthanbites.github.io/office-tiffin-mein-kya-rakhein.html
+Category: रोज़ की आदत | Date: 2026-11-24
+
+### 1) WhatsApp Channel message
+
+```
+📖 नया लेख: ऑफिस टिफिन में क्या रखें? 7 संतुलित भारतीय विकल्प
+
+ऑफिस टिफिन के लिए 7 आसान भारतीय भोजन विकल्प जानें। रोटी, दाल, पनीर, चना, सब्जियाँ, Vegetarian Protein और Food Safety से जुड़े उपयोगी सुझाव।
+
+इसमें पढ़ें:
+• संतुलित ऑफिस टिफिन का आसान तरीका
+• ऑफिस के लिए 7 आसान भारतीय टिफिन विकल्प
+• अपना टिफिन खुद बनाइए
+
+👉 पूरा लेख पढ़ें: https://manthanbites.github.io/office-tiffin-mein-kya-rakhein.html
+
+🔔 ऐसे और लेख पाने के लिए हमारा चैनल फ़ॉलो करें:
+https://whatsapp.com/channel/0029Vb9auDaGehEKg9tXzT3p
+```
+
+### 2) Pinterest
+
+```
+Title: ऑफिस टिफिन में क्या रखें? 7 संतुलित भारतीय विकल्प
+Description: ऑफिस टिफिन के लिए 7 आसान भारतीय भोजन विकल्प जानें। रोटी, दाल, पनीर, चना, सब्जियाँ, Vegetarian Protein और Food Safety से जुड़े उपयोगी सुझाव। #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+Link: https://manthanbites.github.io/office-tiffin-mein-kya-rakhein.html
+```
+
+### 3) YouTube Short / Reel ka hook aur points
+
+```
+Hook (pehli line): ऑफिस टिफिन में क्या रखें? 7 संतुलित भारतीय विकल्प
+Points:
+1. संतुलित ऑफिस टिफिन का आसान तरीका
+2. ऑफिस के लिए 7 आसान भारतीय टिफिन विकल्प
+3. अपना टिफिन खुद बनाइए
+Aakhri line: पूरा लेख पढ़ने के लिए link description में है।
+Caption: ऑफिस टिफिन में क्या रखें? 7 संतुलित भारतीय विकल्प #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+```
+
+---
+
+## चाय पीते हैं? इन 4 बातों का रखें ध्यान
+
+Link: https://manthanbites.github.io/chai-ke-saath-kya-dhyan-rakhein.html
+Category: रोज़ की सेहत | Date: 2026-11-24
+
+### 1) WhatsApp Channel message
+
+```
+📖 नया लेख: चाय पीते हैं? इन 4 बातों का रखें ध्यान
+
+रोज चाय पीते हैं? जानिए ICMR-NIN की सलाह के अनुसार चाय में Caffeine की मात्रा, Iron Absorption, चीनी और चाय पीने का सही समय।
+
+इसमें पढ़ें:
+• 1. चाय में कितना Caffeine होता है?
+• 2. खाने के आसपास चाय पीने से बचें
+• 3. चाय में चीनी धीरे-धीरे कम करें
+
+👉 पूरा लेख पढ़ें: https://manthanbites.github.io/chai-ke-saath-kya-dhyan-rakhein.html
+
+🔔 ऐसे और लेख पाने के लिए हमारा चैनल फ़ॉलो करें:
+https://whatsapp.com/channel/0029Vb9auDaGehEKg9tXzT3p
+```
+
+### 2) Pinterest
+
+```
+Title: चाय पीते हैं? इन 4 बातों का रखें ध्यान
+Description: रोज चाय पीते हैं? जानिए ICMR-NIN की सलाह के अनुसार चाय में Caffeine की मात्रा, Iron Absorption, चीनी और चाय पीने का सही समय। #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+Link: https://manthanbites.github.io/chai-ke-saath-kya-dhyan-rakhein.html
+```
+
+### 3) YouTube Short / Reel ka hook aur points
+
+```
+Hook (pehli line): चाय पीते हैं? इन 4 बातों का रखें ध्यान
+Points:
+1. 1. चाय में कितना Caffeine होता है?
+2. 2. खाने के आसपास चाय पीने से बचें
+3. 3. चाय में चीनी धीरे-धीरे कम करें
+Aakhri line: पूरा लेख पढ़ने के लिए link description में है।
+Caption: चाय पीते हैं? इन 4 बातों का रखें ध्यान #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+```
+
+---
+
