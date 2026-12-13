@@ -1,0 +1,41 @@
+name: Weekly article reminder
+
+on:
+  schedule:
+    - cron: '0 3 * * 1'   # har Somvaar subah ~8:30 baje (India)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  remind:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Is hafte ka topic chuno
+        run: node scripts/next-topic.mjs
+
+      - name: Issue banao
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          TITLE="$(cat issue-title.txt)"
+          if [ "$TITLE" = "SKIP" ]; then
+            echo "Koi naya topic nahi bacha. scripts/topics.txt me naye topics jodein."
+            exit 0
+          fi
+          OPEN="$(gh issue list --label weekly-article --state open --json number --jq length)"
+          if [ "$OPEN" != "0" ]; then
+            echo "Pichhla weekly Issue abhi khula hai, isliye naya nahi banaya."
+            exit 0
+          fi
+          gh label create weekly-article --color 1f5c43 --description "Is hafte ka article" --force
+          gh issue create --title "$TITLE" --body-file issue-body.md --label weekly-article --assignee "${{ github.repository_owner }}" \
+            || gh issue create --title "$TITLE" --body-file issue-body.md --label weekly-article
