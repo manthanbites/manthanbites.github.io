@@ -1,17 +1,13 @@
 # SEO Report (apne aap banti hai)
 
-Aakhri jaanch: 2026-12-14 | Pages: 30 | Articles: 17
+Aakhri jaanch: 2026-12-16 | Pages: 31 | Articles: 18
 
-## Sab theek hai
+## Sudhaar layak (1 pages)
 
-Kisi page me koi dikkat nahi mili.
+- **khana-khate-samay-phone-dekhne-ki-aadat-kaise-chhodein.html**
+  - title lamba (71)
+  - sirf 0 articles/pages se link mila (kam se kam 3 chahiye)
 
 ## Toote hue internal links
 
 Koi nahi.
-
-## Toote hue bahar ke links (404)
-
-- phal-khane-ka-sahi-samay.html -> https://www.nin.res.in/dietaryguidelines/pdfjs/DGI07052024P.pdf (404)
-- santulit-bharatiya-thali-kaise-banayein.html -> https://www.nin.res.in/dietaryguidelines/pdfjs/locale/DGI24thJune2024fin.pdf (404)
-- chai-ke-saath-kya-dhyan-rakhein.html -> https://www.nin.res.in/dietaryguidelines/pdfjs/locale/DGI07052024P.pdf (404)

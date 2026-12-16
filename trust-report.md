@@ -1,6 +1,6 @@
 # Health Trust Report (apne aap banti hai)
 
-Aakhri jaanch: 2026-12-14 | Articles: 17
+Aakhri jaanch: 2026-12-16 | Articles: 18
 
 Ye jaanch sirf yaad dilati hai. Ye nahi bata sakti ki sandarbh daave ko sach me support karte hain ya nahi, wo aap dekhein.
 
@@ -12,6 +12,7 @@ Ye jaanch sirf yaad dilati hai. Ye nahi bata sakti ki sandarbh daave ko sach me 
 | diet-and-sleep-quality | ✅ | ✅ | ✅ 3 | ✅ | ✅ | ✅ |
 | indian-diet-protein-gap | ✅ | ✅ | ✅ 4 | ✅ | ✅ | ✅ |
 | khana-khate-samay-mobile-dekhne-se-kya-hota-hai | ✅ | ✅ | ✅ 2 | ✅ | ✅ | ✅ |
+| khana-khate-samay-phone-dekhne-ki-aadat-kaise-chhodein | ✅ | ✅ | ⚠️ 1 | ✅ | ✅ | ✅ |
 | khane-ke-baad-bloating-kyun-hoti-hai | ✅ | ✅ | ✅ 4 | ✅ | ✅ | ✅ |
 | khane-ke-baad-sair-kitni-der-aur-kab | ✅ | ✅ | ✅ 3 | ✅ | ✅ | ✅ |
 | meal-timing-gut-health-body-clock | ✅ | ✅ | ✅ 4 | ✅ | ✅ | ✅ |
@@ -26,4 +27,5 @@ Ye jaanch sirf yaad dilati hai. Ye nahi bata sakti ki sandarbh daave ko sach me 
 
 ## Kya dekhna hai
 
-Sab theek hai, kuch dekhne layak nahi mila.
+### khana-khate-samay-phone-dekhne-ki-aadat-kaise-chhodein.html
+- sirf 1 bharose layak sandarbh link (kam se kam 2 chahiye)
