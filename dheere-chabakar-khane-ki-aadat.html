@@ -48,7 +48,6 @@
   <!-- PERFORMANCE -->
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&display=optional" rel="stylesheet">
 
   <!-- EXISTING WEBSITE CSS -->
   <link rel="stylesheet" href="assets/css/style.css">
@@ -412,6 +411,27 @@
       .elements-grid{grid-template-columns:1fr 1fr}
     }
 
+    /* PREMIUM ADD-ON */
+    .trust-strip{display:flex;flex-wrap:wrap;gap:8px;margin:0 0 22px}
+    .trust-strip span{background:#fff;border:1px solid var(--mb-border);color:var(--mb-green);border-radius:30px;padding:7px 13px;font-size:12px;font-weight:700}
+    .pull-quote{margin:38px 0;padding:28px;border-radius:18px;background:linear-gradient(145deg,#173f35,#24604f);text-align:center}
+    .pull-quote p{font-size:clamp(19px,3vw,24px);line-height:1.6;margin:0;font-weight:700;color:#fff}
+    .pull-quote small{display:block;margin-top:12px;font-size:12px;color:#cfe4d8}
+    .myth-grid{display:grid;gap:12px;margin:24px 0}
+    .myth-row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+    .myth,.fact{border-radius:14px;padding:16px;font-size:14px;line-height:1.75}
+    .myth{background:#f6eeee;border:1px solid #eadada}
+    .fact{background:#eaf3ed;border:1px solid #d6e5d9}
+    .myth b,.fact b{display:block;font-size:11px;letter-spacing:.6px;margin-bottom:6px}
+    .myth b{color:#81514d}
+    .fact b{color:var(--mb-green)}
+    .to-top{position:fixed;left:16px;bottom:18px;width:44px;height:44px;border-radius:50%;border:1px solid var(--mb-border);background:#fff;color:var(--mb-green);font-size:20px;cursor:pointer;box-shadow:0 6px 18px rgba(0,0,0,.12);opacity:0;pointer-events:none;transition:opacity .2s;z-index:900}
+    .to-top.show{opacity:1;pointer-events:auto}
+    @media(max-width:650px){
+      .myth-row{grid-template-columns:1fr}
+      .pull-quote{padding:22px}
+    }
+
   </style>
 
   <!-- STRUCTURED DATA -->
@@ -620,6 +640,13 @@
         <span>अपडेट: <time datetime="2026-12-06">6 दिसंबर 2026</time></span>
       </div>
 
+      <div class="trust-strip">
+        <span>🔬 3 PubMed Research Papers</span>
+        <span>📖 आसान भाषा</span>
+        <span>✅ Editorial Policy के अनुसार</span>
+        <span>⚕️ सामान्य जानकारी, Medical Advice नहीं</span>
+      </div>
+
       <figure class="hero-image">
         <img src="assets/img/articles/dheere-hero.jpg"
           alt="परिवार के साथ घर पर शांति से भोजन करते हुए तीन पीढ़ियाँ"
@@ -654,12 +681,16 @@
           <li><a href="#eating-speed">धीरे खाने और Energy Intake का संबंध</a></li>
           <li><a href="#trial-2024">2024 Clinical Trial क्या बताती है?</a></li>
           <li><a href="#review-2026">2026 Systematic Review & Meta-analysis</a></li>
+          <li><a href="#research-glance">तीन Studies एक नजर में</a></li>
           <li><a href="#practical-habits">धीरे खाने की 5 व्यावहारिक आदतें</a></li>
           <li><a href="#chewing-rule">क्या 32 बार चबाना जरूरी है?</a></li>
+          <li><a href="#myth-fact">Myth vs Fact: आम गलतफहमियाँ</a></li>
           <li><a href="#weight-loss">क्या धीरे खाने से Weight Loss होता है?</a></li>
           <li><a href="#extra-care">किन लोगों को अतिरिक्त सावधानी चाहिए?</a></li>
+          <li><a href="#self-check">5 सवाल: आपकी Eating Pace</a></li>
           <li><a href="#challenge">7-Day Mindful Eating Challenge</a></li>
           <li><a href="#faq">अक्सर पूछे जाने वाले सवाल</a></li>
+          <li><a href="#conclusion">निष्कर्ष</a></li>
         </ol>
       </div>
 
@@ -835,7 +866,7 @@
       </div>
 
       <!-- RESEARCH COMPARISON -->
-      <h2>वैज्ञानिक Research पर एक नजर: तीन Studies क्या बताती हैं?</h2>
+      <h2 id="research-glance">वैज्ञानिक Research पर एक नजर: तीन Studies क्या बताती हैं?</h2>
 
       <div class="research-grid">
         <div class="research-card">
@@ -856,6 +887,11 @@
       </div>
 
       <p>इन Studies का साझा संदेश है कि Eating Behaviour और Food Awareness महत्वपूर्ण Research Areas हैं। लेकिन इन निष्कर्षों को निश्चित Weight Loss या Digestive Treatment के रूप में प्रस्तुत नहीं करना चाहिए।</p>
+
+      <div class="pull-quote">
+        <p>“धीरे खाना कोई सख्त नियम नहीं है। यह अपने भोजन के साथ थोड़ा ज्यादा मौजूद रहने की आदत है।”</p>
+        <small>— ManthanBites</small>
+      </div>
 
       <!-- SECTION 5 -->
       <h2 id="practical-habits">5. धीरे खाने की 5 व्यावहारिक आदतें</h2>
@@ -931,6 +967,23 @@
 
       <p>बेहतर तरीका यह है कि भोजन को आराम से चबाएँ, जल्दी-जल्दी निगलने से बचें और अगला निवाला तभी लें जब पहला निवाला अच्छी तरह चबाकर निगल लिया हो।</p>
 
+      <h2 id="myth-fact">Myth vs Fact: धीरे खाने की आम गलतफहमियाँ</h2>
+
+      <div class="myth-grid">
+        <div class="myth-row">
+          <div class="myth"><b>❌ MYTH</b>हर Bite को 32 बार चबाना जरूरी है।</div>
+          <div class="fact"><b>✅ FACT</b>इसके लिए कोई Universal वैज्ञानिक नियम नहीं है। आराम से चबाना ज्यादा व्यावहारिक है।</div>
+        </div>
+        <div class="myth-row">
+          <div class="myth"><b>❌ MYTH</b>धीरे खाने से Weight Loss पक्का होता है।</div>
+          <div class="fact"><b>✅ FACT</b>Research सिर्फ Food Intake में संभावित कमी बताती है। Weight कई बातों पर निर्भर करता है।</div>
+        </div>
+        <div class="myth-row">
+          <div class="myth"><b>❌ MYTH</b>Mindful Eating एक Diet Plan है।</div>
+          <div class="fact"><b>✅ FACT</b>यह खाने का एक तरीका है, जिसमें जागरूकता और शरीर के संकेतों पर ध्यान दिया जाता है।</div>
+        </div>
+      </div>
+
       <!-- SECTION 7 -->
       <h2 id="weight-loss">7. क्या धीरे खाने से Weight Loss होता है?</h2>
 
@@ -952,6 +1005,39 @@
         <li>Eating Disorder का इतिहास रखने वाले लोग खाने पर सख्त नियंत्रण या कठोर नियम बनाने से बचें और Qualified Professional की सलाह लें।</li>
         <li>अगर खाना खाते समय बार-बार Choking, दर्द या निगलने में परेशानी होती है, तो Medical Evaluation करवाएँ।</li>
       </ul>
+
+      <div class="challenge" id="self-check">
+        <div class="challenge-header">
+          <div>
+            <h3>🔍 5 सवाल: आपकी Eating Pace कैसी है?</h3>
+            <p style="font-size:13px;margin:0;color:#68756e">जो बातें आप पर लागू हों, उन्हें चुनें। यह सिर्फ आत्म-चिंतन है, कोई Medical Test नहीं।</p>
+          </div>
+        </div>
+
+        <div class="challenge-day">
+          <input type="checkbox" id="sc1" class="sc-box">
+          <label for="sc1">मैं अक्सर Phone या TV देखते हुए खाता/खाती हूँ।</label>
+        </div>
+        <div class="challenge-day">
+          <input type="checkbox" id="sc2" class="sc-box">
+          <label for="sc2">खाना खत्म होने पर अक्सर याद नहीं रहता कि स्वाद कैसा था।</label>
+        </div>
+        <div class="challenge-day">
+          <input type="checkbox" id="sc3" class="sc-box">
+          <label for="sc3">पिछला निवाला निगलने से पहले ही अगला मुँह में डाल लेता/लेती हूँ।</label>
+        </div>
+        <div class="challenge-day">
+          <input type="checkbox" id="sc4" class="sc-box">
+          <label for="sc4">मेरा खाना अक्सर बहुत जल्दी खत्म हो जाता है।</label>
+        </div>
+        <div class="challenge-day">
+          <input type="checkbox" id="sc5" class="sc-box">
+          <label for="sc5">Plate खत्म करने के लिए खाता/खाती हूँ, चाहे पेट भर चुका हो।</label>
+        </div>
+
+        <div class="challenge-message" id="sc-message" aria-live="polite">अपने जवाब चुनें।</div>
+        <p style="margin:12px 0 0;font-size:14px"><a href="#mindful-challenge">7-Day Challenge पर जाएँ →</a></p>
+      </div>
 
       <!-- SECTION 9 -->
       <h2 id="challenge">9. आज से शुरू करें 7-Day Mindful Eating Challenge</h2>
@@ -1110,7 +1196,7 @@
       </div>
 
       <!-- CONCLUSION -->
-      <h2>निष्कर्ष: Eating Speed से ज्यादा Awareness जरूरी है</h2>
+      <h2 id="conclusion">निष्कर्ष: Eating Speed से ज्यादा Awareness जरूरी है</h2>
 
       <p>धीरे चबाकर खाना एक सरल आदत है, जो आपको अपने भोजन और खाने के अनुभव पर अधिक ध्यान देने में मदद कर सकती है। Scientific Studies धीरे खाने और Food Intake के बीच संभावित संबंध दिखाती हैं, लेकिन इन परिणामों को बढ़ा-चढ़ाकर नहीं समझना चाहिए।</p>
 
@@ -1190,13 +1276,13 @@
       <!-- RELATED ARTICLES -->
       <div class="related">
         <h2>संबंधित लेख</h2>
+        <a href="khana-khate-samay-mobile-dekhne-se-kya-hota-hai.html">खाना खाते समय मोबाइल देखने से क्या होता है? →</a>
+        <a href="mindful-eating-quiz.html">Mindful Eating Quiz: अपनी आदत जाँचें →</a>
         <a href="khane-ke-baad-sair-kitni-der-aur-kab.html">खाने के बाद सैर: कितनी देर और कब? →</a>
         <a href="paani-peene-ka-sahi-tarika.html">पानी पीने का सही तरीका →</a>
         <a href="khane-ke-baad-bloating-kyun-hoti-hai.html">खाने के बाद Bloating क्यों होती है? →</a>
         <a href="raat-ko-late-khana-sahi-ya-galat.html">रात को देर से खाना: सही या गलत? →</a>
-<a href="mindful-eating-quiz.html">Mindful Eating Quiz</a>
-    <a href="khana-khate-samay-mobile-dekhne-se-kya-hota-hai.html">खाना खाते समय मोबाइल देखने से क्या होता है?</a>
-</div>
+      </div>
 
       <!-- ARTICLE SOCIAL SHARING -->
       <section class="article-share" aria-labelledby="share-heading">
@@ -1353,6 +1439,8 @@
     </svg>
     <span>WhatsApp</span>
   </a>
+
+  <button type="button" class="to-top" id="to-top" aria-label="ऊपर जाएँ">↑</button>
 
   <!-- EXISTING WEBSITE JAVASCRIPT -->
   <script src="assets/js/main.js" defer></script>
@@ -1554,6 +1642,39 @@
 
     });
   </script>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  /* SELF-CHECK */
+  var boxes = document.querySelectorAll(".sc-box");
+  var msg = document.getElementById("sc-message");
+  function updateSelfCheck() {
+    var n = 0;
+    boxes.forEach(function (b) { if (b.checked) n++; });
+    if (!msg) return;
+    if (n === 0) {
+      msg.textContent = "अपने जवाब चुनें।";
+    } else if (n <= 2) {
+      msg.textContent = "आपकी आदतें काफी संतुलित लगती हैं। 7-Day Challenge से भोजन की जागरूकता और बढ़ा सकते हैं।";
+    } else {
+      msg.textContent = "ध्यान भटकाने वाली कुछ आदतें हैं, और यह बहुत आम है। पूरा बदलाव करने की जरूरत नहीं। Challenge के Day 1 से सिर्फ एक छोटा कदम शुरू करें।";
+    }
+  }
+  boxes.forEach(function (b) { b.addEventListener("change", updateSelfCheck); });
+
+  /* BACK TO TOP */
+  var toTop = document.getElementById("to-top");
+  if (toTop) {
+    window.addEventListener("scroll", function () {
+      toTop.classList.toggle("show", window.scrollY > 700);
+    }, { passive: true });
+    toTop.addEventListener("click", function () {
+      window.scrollTo({ top: 0, behavior: "smooth" });
+    });
+  }
+});
+</script>
 
 <script src="assets/js/article-plus.js?v=1" defer></script>
   <script src="assets/js/engage-plus.js?v=1" defer></script>
