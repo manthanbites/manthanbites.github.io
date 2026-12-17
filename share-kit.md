@@ -2,7 +2,7 @@
 
 Har article ke liye ready WhatsApp message, Pinterest text aur Short ka hook. Bas copy-paste karein.
 
-Aakhri update: 2026-12-16 | Articles: 19
+Aakhri update: 2026-12-17 | Articles: 23
 
 ---
 
@@ -92,6 +92,186 @@ Points:
 3. 3. 7 दिन की फोन-फ्री खाने की चुनौती
 Aakhri line: पूरा लेख पढ़ने के लिए link description में है।
 Caption: खाना खाते समय फोन देखने की आदत कैसे छोड़ें? 7 आसान तरीके #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+```
+
+---
+
+## खाना खाते समय टीवी देखना ठीक है या नहीं? शोध और आसान सुझाव
+
+Link: https://manthanbites.github.io/khana-khate-samay-tv-dekhna-theek-hai-ya-nahi.html
+Category: रोज़ की आदत | Date: 2026-12-16
+
+### 1) WhatsApp Channel message
+
+```
+📖 नया लेख: खाना खाते समय टीवी देखना ठीक है या नहीं? शोध और आसान सुझाव
+
+खाना खाते समय टीवी देखना ठीक है या नहीं? जानिए शोध क्या कहता है, टीवी और मोबाइल में क्या फ़र्क है और टीवी के बिना खाने की आदत बनाने के आसान तरीके।
+
+इसमें पढ़ें:
+• 1. सीधा जवाब
+• 2. शोध क्या कहता है?
+• 3. टीवी और मोबाइल में क्या फ़र्क है?
+
+👉 पूरा लेख पढ़ें: https://manthanbites.github.io/khana-khate-samay-tv-dekhna-theek-hai-ya-nahi.html
+
+🔔 ऐसे और लेख पाने के लिए हमारा चैनल फ़ॉलो करें:
+https://whatsapp.com/channel/0029Vb9auDaGehEKg9tXzT3p
+```
+
+### 2) Pinterest
+
+```
+Title: खाना खाते समय टीवी देखना ठीक है या नहीं? शोध और आसान सुझाव
+Description: खाना खाते समय टीवी देखना ठीक है या नहीं? जानिए शोध क्या कहता है, टीवी और मोबाइल में क्या फ़र्क है और टीवी के बिना खाने की आदत बनाने के आसान तरीके। #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+Link: https://manthanbites.github.io/khana-khate-samay-tv-dekhna-theek-hai-ya-nahi.html
+```
+
+### 3) YouTube Short / Reel ka hook aur points
+
+```
+Hook (pehli line): खाना खाते समय टीवी देखना ठीक है या नहीं? शोध और आसान सुझाव
+Points:
+1. 1. सीधा जवाब
+2. 2. शोध क्या कहता है?
+3. 3. टीवी और मोबाइल में क्या फ़र्क है?
+Aakhri line: पूरा लेख पढ़ने के लिए link description में है।
+Caption: खाना खाते समय टीवी देखना ठीक है या नहीं? शोध और आसान सुझाव #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+```
+
+---
+
+## माइंडफुल ईटिंग क्या है? ध्यान से खाने के 7 आसान तरीके
+
+Link: https://manthanbites.github.io/mindful-eating-kya-hai-dhyan-se-khane-ke-7-tarike.html
+Category: Mindful Eating | Date: 2026-12-16
+
+### 1) WhatsApp Channel message
+
+```
+📖 नया लेख: माइंडफुल ईटिंग क्या है? ध्यान से खाने के 7 आसान तरीके
+
+माइंडफुल ईटिंग क्या है और ध्यान से खाने के 7 आसान तरीके कौन-से हैं? जानिए शोध क्या कहता है, क्या पक्का है और क्या नहीं, और आज से शुरू करने का आसान अभ्यास।
+
+इसमें पढ़ें:
+• 1. माइंडफुल ईटिंग क्या है?
+• 2. शोध क्या कहता है?
+• 3. ध्यान से खाने के 7 आसान तरीके
+
+👉 पूरा लेख पढ़ें: https://manthanbites.github.io/mindful-eating-kya-hai-dhyan-se-khane-ke-7-tarike.html
+
+🔔 ऐसे और लेख पाने के लिए हमारा चैनल फ़ॉलो करें:
+https://whatsapp.com/channel/0029Vb9auDaGehEKg9tXzT3p
+```
+
+### 2) Pinterest
+
+```
+Title: माइंडफुल ईटिंग क्या है? ध्यान से खाने के 7 आसान तरीके
+Description: माइंडफुल ईटिंग क्या है और ध्यान से खाने के 7 आसान तरीके कौन-से हैं? जानिए शोध क्या कहता है, क्या पक्का है और क्या नहीं, और आज से शुरू करने का आसान अभ्यास। #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+Link: https://manthanbites.github.io/mindful-eating-kya-hai-dhyan-se-khane-ke-7-tarike.html
+```
+
+### 3) YouTube Short / Reel ka hook aur points
+
+```
+Hook (pehli line): माइंडफुल ईटिंग क्या है? ध्यान से खाने के 7 आसान तरीके
+Points:
+1. 1. माइंडफुल ईटिंग क्या है?
+2. 2. शोध क्या कहता है?
+3. 3. ध्यान से खाने के 7 आसान तरीके
+Aakhri line: पूरा लेख पढ़ने के लिए link description में है।
+Caption: माइंडफुल ईटिंग क्या है? ध्यान से खाने के 7 आसान तरीके #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+```
+
+---
+
+## मोबाइल देखते हुए खाने से मोटापा बढ़ता है क्या? शोध क्या कहता है
+
+Link: https://manthanbites.github.io/mobile-dekhte-hue-khane-se-motapa-badhta-hai-kya.html
+Category: Mindful Eating | Date: 2026-12-16
+
+### 1) WhatsApp Channel message
+
+```
+📖 नया लेख: मोबाइल देखते हुए खाने से मोटापा बढ़ता है क्या? शोध क्या कहता है
+
+क्या मोबाइल देखते हुए खाने से सच में मोटापा बढ़ता है? जानिए शोध क्या कहता है, क्या पक्का है और क्या नहीं, और वज़न संतुलन के लिए ध्यान से खाने के आसान तरीके।
+
+इसमें पढ़ें:
+• 1. सीधा जवाब
+• 2. शोध क्या दिखाता है?
+• 3. जो अभी पक्का नहीं है
+
+👉 पूरा लेख पढ़ें: https://manthanbites.github.io/mobile-dekhte-hue-khane-se-motapa-badhta-hai-kya.html
+
+🔔 ऐसे और लेख पाने के लिए हमारा चैनल फ़ॉलो करें:
+https://whatsapp.com/channel/0029Vb9auDaGehEKg9tXzT3p
+```
+
+### 2) Pinterest
+
+```
+Title: मोबाइल देखते हुए खाने से मोटापा बढ़ता है क्या? शोध क्या कहता है
+Description: क्या मोबाइल देखते हुए खाने से सच में मोटापा बढ़ता है? जानिए शोध क्या कहता है, क्या पक्का है और क्या नहीं, और वज़न संतुलन के लिए ध्यान से खाने के आसान तरीके। #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+Link: https://manthanbites.github.io/mobile-dekhte-hue-khane-se-motapa-badhta-hai-kya.html
+```
+
+### 3) YouTube Short / Reel ka hook aur points
+
+```
+Hook (pehli line): मोबाइल देखते हुए खाने से मोटापा बढ़ता है क्या? शोध क्या कहता है
+Points:
+1. 1. सीधा जवाब
+2. 2. शोध क्या दिखाता है?
+3. 3. जो अभी पक्का नहीं है
+Aakhri line: पूरा लेख पढ़ने के लिए link description में है।
+Caption: मोबाइल देखते हुए खाने से मोटापा बढ़ता है क्या? शोध क्या कहता है #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+```
+
+---
+
+## मोबाइल देखते हुए खाने से गैस, पेट फूलना या अपच होता है क्या?
+
+Link: https://manthanbites.github.io/mobile-dekhte-hue-khane-se-pachan-gas-bloating.html
+Category: पाचन और Gut | Date: 2026-12-16
+
+### 1) WhatsApp Channel message
+
+```
+📖 नया लेख: मोबाइल देखते हुए खाने से गैस, पेट फूलना या अपच होता है क्या?
+
+क्या मोबाइल देखते हुए खाने से गैस, पेट फूलना या अपच होता है? जानिए क्या पक्का है और क्या नहीं, निगली गई हवा का रोल, और खाने के बाद आराम पाने के आसान तरीके।
+
+इसमें पढ़ें:
+• 1. सीधा जवाब
+• 2. निगली हुई हवा: गैस और डकार की आम वजह
+• 3. मोबाइल देखने का इससे क्या संबंध हो सकता है?
+
+👉 पूरा लेख पढ़ें: https://manthanbites.github.io/mobile-dekhte-hue-khane-se-pachan-gas-bloating.html
+
+🔔 ऐसे और लेख पाने के लिए हमारा चैनल फ़ॉलो करें:
+https://whatsapp.com/channel/0029Vb9auDaGehEKg9tXzT3p
+```
+
+### 2) Pinterest
+
+```
+Title: मोबाइल देखते हुए खाने से गैस, पेट फूलना या अपच होता है क्या?
+Description: क्या मोबाइल देखते हुए खाने से गैस, पेट फूलना या अपच होता है? जानिए क्या पक्का है और क्या नहीं, निगली गई हवा का रोल, और खाने के बाद आराम पाने के आसान तरीके। #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+Link: https://manthanbites.github.io/mobile-dekhte-hue-khane-se-pachan-gas-bloating.html
+```
+
+### 3) YouTube Short / Reel ka hook aur points
+
+```
+Hook (pehli line): मोबाइल देखते हुए खाने से गैस, पेट फूलना या अपच होता है क्या?
+Points:
+1. 1. सीधा जवाब
+2. 2. निगली हुई हवा: गैस और डकार की आम वजह
+3. 3. मोबाइल देखने का इससे क्या संबंध हो सकता है?
+Aakhri line: पूरा लेख पढ़ने के लिए link description में है।
+Caption: मोबाइल देखते हुए खाने से गैस, पेट फूलना या अपच होता है क्या? #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
 ```
 
 ---

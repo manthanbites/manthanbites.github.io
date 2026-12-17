@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-16",
-  "count": 19,
+  "updated": "2026-12-17",
+  "count": 23,
   "posts": [
     {
       "url": "bachchon-ko-khana-khilate-samay-mobile-dene-ke-nuksan.html",
       "title": "बच्चों को खाना खिलाते समय मोबाइल देने के नुकसान और 7 आसान विकल्प",
       "description": "बच्चों को खाना खिलाते समय मोबाइल देना कितना ठीक है? जानिए विशेषज्ञ क्या सलाह देते हैं, संभावित नुकसान क्या हैं और मोबाइल के बिना बच्चे को खिलाने के 7 आसान तरीके।",
-      "image": "assets/img/share/og-khana-khate-samay-mobile-dekhne-se-kya-hota-hai.jpg",
+      "image": "assets/img/share/og-bachchon-ko-khana-khilate-samay-mobile-dene-ke-nuksan.jpg",
       "date": "2026-12-16",
       "category": "सेहत",
       "minutes": 6
@@ -18,6 +18,42 @@
       "image": "assets/img/share/og-khana-khate-samay-phone-dekhne-ki-aadat-kaise-chhodein.jpg",
       "date": "2026-12-16",
       "category": "रोज़ की आदत",
+      "minutes": 5
+    },
+    {
+      "url": "khana-khate-samay-tv-dekhna-theek-hai-ya-nahi.html",
+      "title": "खाना खाते समय टीवी देखना ठीक है या नहीं? शोध और आसान सुझाव",
+      "description": "खाना खाते समय टीवी देखना ठीक है या नहीं? जानिए शोध क्या कहता है, टीवी और मोबाइल में क्या फ़र्क है और टीवी के बिना खाने की आदत बनाने के आसान तरीके।",
+      "image": "assets/img/share/og-khana-khate-samay-mobile-dekhne-se-kya-hota-hai.jpg",
+      "date": "2026-12-16",
+      "category": "रोज़ की आदत",
+      "minutes": 5
+    },
+    {
+      "url": "mindful-eating-kya-hai-dhyan-se-khane-ke-7-tarike.html",
+      "title": "माइंडफुल ईटिंग क्या है? ध्यान से खाने के 7 आसान तरीके",
+      "description": "माइंडफुल ईटिंग क्या है और ध्यान से खाने के 7 आसान तरीके कौन-से हैं? जानिए शोध क्या कहता है, क्या पक्का है और क्या नहीं, और आज से शुरू करने का आसान अभ्यास।",
+      "image": "assets/img/share/og-khana-khate-samay-mobile-dekhne-se-kya-hota-hai.jpg",
+      "date": "2026-12-16",
+      "category": "Mindful Eating",
+      "minutes": 6
+    },
+    {
+      "url": "mobile-dekhte-hue-khane-se-motapa-badhta-hai-kya.html",
+      "title": "मोबाइल देखते हुए खाने से मोटापा बढ़ता है क्या? शोध क्या कहता है",
+      "description": "क्या मोबाइल देखते हुए खाने से सच में मोटापा बढ़ता है? जानिए शोध क्या कहता है, क्या पक्का है और क्या नहीं, और वज़न संतुलन के लिए ध्यान से खाने के आसान तरीके।",
+      "image": "assets/img/share/og-khana-khate-samay-mobile-dekhne-se-kya-hota-hai.jpg",
+      "date": "2026-12-16",
+      "category": "Mindful Eating",
+      "minutes": 5
+    },
+    {
+      "url": "mobile-dekhte-hue-khane-se-pachan-gas-bloating.html",
+      "title": "मोबाइल देखते हुए खाने से गैस, पेट फूलना या अपच होता है क्या?",
+      "description": "क्या मोबाइल देखते हुए खाने से गैस, पेट फूलना या अपच होता है? जानिए क्या पक्का है और क्या नहीं, निगली गई हवा का रोल, और खाने के बाद आराम पाने के आसान तरीके।",
+      "image": "assets/img/share/og-khana-khate-samay-mobile-dekhne-se-kya-hota-hai.jpg",
+      "date": "2026-12-16",
+      "category": "पाचन और Gut",
       "minutes": 5
     },
     {
