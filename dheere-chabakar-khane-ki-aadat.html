@@ -1683,5 +1683,132 @@ document.addEventListener("DOMContentLoaded", function () {
 
 <script src="assets/js/article-plus.js?v=1" defer></script>
   <script src="assets/js/engage-plus.js?v=1" defer></script>
+  <!-- ===== MANTHANBITES PREMIUM v3 (ALL-IN-ONE) ===== -->
+<style>
+article .hero-intro{
+  font-size:18px;
+  border-left:4px solid #4e9470;
+  padding-left:16px;
+  color:#1f3a30;
+}
+article > h2::after{
+  content:"";
+  display:block;
+  width:54px;height:3px;
+  border-radius:3px;
+  margin-top:10px;
+  background:linear-gradient(90deg,#4e9470,#cfe3d5);
+}
+.research-card,.mb-graphic,.challenge,.cta-card,.insight,.tldr{
+  box-shadow:0 8px 28px rgba(23,63,53,.07);
+}
+.research-card{transition:transform .2s ease,box-shadow .2s ease}
+.research-card:hover{transform:translateY(-3px);box-shadow:0 14px 34px rgba(23,63,53,.12)}
+
+.quick-jump{
+  display:flex;flex-wrap:wrap;gap:10px;
+  margin:0 0 26px;padding:18px;
+  border-radius:16px;
+  background:linear-gradient(145deg,#173f35,#24604f);
+}
+.quick-jump strong{flex-basis:100%;color:#fff;font-size:14px;margin-bottom:2px}
+article .quick-jump a{
+  display:inline-block;
+  padding:10px 15px;
+  min-height:44px;
+  border-radius:30px;
+  background:#fff;
+  color:#173f35;
+  font-size:13px;font-weight:700;
+  text-decoration:none;
+}
+article .quick-jump a:hover{background:#eaf3ed}
+
+.challenge-day.next-day{
+  background:#f3f9f4;
+  border-radius:10px;
+  padding-left:10px;padding-right:10px;
+}
+.challenge-day.next-day label::after{
+  content:"  👈 आज का कदम";
+  color:#47735a;font-size:12px;font-weight:700;
+}
+
+.related{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:12px;
+  background:none;padding:0;
+}
+.related h2{grid-column:1/-1;margin-bottom:4px}
+.related a,.related a:last-child{
+  background:#fff;
+  border:1px solid var(--mb-border);
+  border-radius:14px;
+  padding:16px;
+  line-height:1.6;
+  transition:transform .2s ease,box-shadow .2s ease;
+}
+.related a:hover{transform:translateY(-2px);box-shadow:0 10px 24px rgba(23,63,53,.1)}
+@media(max-width:650px){.related{grid-template-columns:1fr}}
+</style>
+
+<script>
+document.addEventListener("DOMContentLoaded", function () {
+
+  /* 1. QUICK JUMP BOX (hero image ke upar) */
+  var hero = document.querySelector(".hero-image");
+  if (hero && !document.querySelector(".quick-jump")) {
+    var qj = document.createElement("div");
+    qj.className = "quick-jump";
+    qj.innerHTML =
+      '<strong>⏱️ जल्दी में हैं? सीधे यहाँ जाएँ:</strong>' +
+      '<a href="#self-check">🔍 अपनी Eating Pace जाँचें</a>' +
+      '<a href="#practical-habits">🥗 5 आसान आदतें</a>' +
+      '<a href="#mindful-challenge">✅ 7-Day Challenge</a>';
+    hero.parentNode.insertBefore(qj, hero);
+  }
+
+  /* 2. REPEAT CTA CARD HATANA */
+  document.querySelectorAll(".cta-card").forEach(function (card) {
+    var h = card.querySelector("h3");
+    if (h && h.textContent.indexOf("एक सप्ताह, एक छोटी Healthy Habit") !== -1) {
+      card.remove();
+    }
+  });
+
+  /* 3. CHALLENGE REWARD + AAJ KA KADAM */
+  var boxes = document.querySelectorAll(".challenge-checkbox");
+  var msg = document.getElementById("challenge-message");
+  var resetBtn = document.getElementById("reset-challenge");
+  if (!boxes.length || !msg) return;
+
+  var share = document.createElement("a");
+  share.target = "_blank";
+  share.rel = "noopener noreferrer";
+  share.textContent = "🎉 अपनी जीत WhatsApp पर Share करें";
+  share.style.cssText = "display:none;margin-top:14px;padding:12px 18px;border-radius:8px;background:#173f35;color:#fff;font-weight:700;font-size:14px;text-decoration:none";
+  share.href = "https://wa.me/?text=" + encodeURIComponent(
+    "मैंने ManthanBites का 7-Day Mindful Eating Challenge पूरा कर लिया! आप भी try करें: https://manthanbites.github.io/dheere-chabakar-khane-ki-aadat.html"
+  );
+  msg.insertAdjacentElement("afterend", share);
+
+  function refresh() {
+    var done = 0, nextFound = false;
+    boxes.forEach(function (b) {
+      var row = b.closest(".challenge-day");
+      if (row) row.classList.remove("next-day");
+      if (b.checked) { done++; }
+      else if (!nextFound && row) { row.classList.add("next-day"); nextFound = true; }
+    });
+    share.style.display = (done === 7) ? "inline-block" : "none";
+  }
+
+  boxes.forEach(function (b) { b.addEventListener("change", refresh); });
+  if (resetBtn) resetBtn.addEventListener("click", refresh);
+  refresh();
+});
+</script>
+<!-- ===== END PREMIUM v3 ===== -->
 </body>
 </html>
