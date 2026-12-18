@@ -95,9 +95,15 @@ for (const file of files) {
   const title = strip(ld.headline || metaContent(html, 'property', 'og:title') || titleTag);
   const description = decode(metaContent(html, 'name', 'description') || ld.description || '');
 
-  let image = metaContent(html, 'property', 'og:image') ||
-    (typeof ld.image === 'string' ? ld.image : (ld.image && (ld.image.url || ld.image[0])) || '');
-  image = String(image).replace(SITE + '/', '').replace(/^\//, '');
+  // Card ki photo: pehle article ki asli saaf photo (JSON-LD image), warna og:image.
+  // (og:image par share card hota hai jisme title likha hota hai, wo homepage card me nahi dikhana.)
+  const clean = (v) => String(v || '').replace(SITE + '/', '').replace(/^\//, '');
+  const ldImg = Array.isArray(ld.image) ? ld.image[0] : ld.image;
+  const ldImgUrl = clean(typeof ldImg === 'string' ? ldImg : (ldImg && ldImg.url) || '');
+  const isShareCard = (v) => /assets\/img\/share\//.test(v);
+  let image = '';
+  if (ldImgUrl && !isShareCard(ldImgUrl) && fs.existsSync(path.join(ROOT, ldImgUrl))) image = ldImgUrl;
+  if (!image) image = clean(metaContent(html, 'property', 'og:image'));
 
   const added = gitAddedDate(file);
   // Date ka order: article ki JSON-LD datePublished > article:published_time > GitHub par pehli baar jodne ki date.
