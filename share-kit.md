@@ -2,7 +2,187 @@
 
 Har article ke liye ready WhatsApp message, Pinterest text aur Short ka hook. Bas copy-paste karein.
 
-Aakhri update: 2026-12-18 | Articles: 23
+Aakhri update: 2026-12-18 | Articles: 27
+
+---
+
+## भारतीय संतुलित थाली कैसे बनाएं? रोटी, दाल, सब्जी और प्रोटीन का सही संतुलन
+
+Link: https://manthanbites.github.io/balanced-thali-kaise-banaye.html
+Category: NUTRITION • Balanced Diet | Date: 2026-12-18
+
+### 1) WhatsApp Channel message
+
+```
+📖 नया लेख: भारतीय संतुलित थाली कैसे बनाएं? रोटी, दाल, सब्जी और प्रोटीन का सही संतुलन
+
+संतुलित थाली क्या है? ICMR-NIN की Dietary Guidelines के आधार पर भारतीय भोजन में अनाज, दाल, सब्जी, फल, दूध, नट्स और प्रोटीन का संतुलन समझें।
+
+इसमें पढ़ें:
+• 1. संतुलित थाली क्या होती है?
+• 2. भारतीय थाली में कौन-कौन से हिस्से रखें?
+• 3. ICMR-NIN 2024 Guidelines क्या बताती हैं?
+
+👉 पूरा लेख पढ़ें: https://manthanbites.github.io/balanced-thali-kaise-banaye.html
+
+🔔 ऐसे और लेख पाने के लिए हमारा चैनल फ़ॉलो करें:
+https://whatsapp.com/channel/0029Vb9auDaGehEKg9tXzT3p
+```
+
+### 2) Pinterest
+
+```
+Title: भारतीय संतुलित थाली कैसे बनाएं? रोटी, दाल, सब्जी और प्रोटीन का सही संतुलन
+Description: संतुलित थाली क्या है? ICMR-NIN की Dietary Guidelines के आधार पर भारतीय भोजन में अनाज, दाल, सब्जी, फल, दूध, नट्स और प्रोटीन का संतुलन समझें। #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+Link: https://manthanbites.github.io/balanced-thali-kaise-banaye.html
+```
+
+### 3) YouTube Short / Reel ka hook aur points
+
+```
+Hook (pehli line): भारतीय संतुलित थाली कैसे बनाएं? रोटी, दाल, सब्जी और प्रोटीन का सही संतुलन
+Points:
+1. 1. संतुलित थाली क्या होती है?
+2. 2. भारतीय थाली में कौन-कौन से हिस्से रखें?
+3. 3. ICMR-NIN 2024 Guidelines क्या बताती हैं?
+Aakhri line: पूरा लेख पढ़ने के लिए link description में है।
+Caption: भारतीय संतुलित थाली कैसे बनाएं? रोटी, दाल, सब्जी और प्रोटीन का सही संतुलन #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+```
+
+---
+
+## बार-बार मीठा खाने का मन क्यों करता है? Sugar Cravings के कारण और आसान उपाय
+
+Link: https://manthanbites.github.io/bar-bar-meetha-khane-ka-man-kyon-karta-hai.html
+Category: HEALTHY HABITS • Food Behaviour | Date: 2026-12-18
+
+### 1) WhatsApp Channel message
+
+```
+📖 नया लेख: बार-बार मीठा खाने का मन क्यों करता है? Sugar Cravings के कारण और आसान उपाय
+
+मीठा खाने की क्रेविंग क्यों होती है? भूख, आदत, तनाव, नींद और Food Environment की भूमिका समझें और मीठे की इच्छा को संतुलित तरीके से संभालने के उपाय जानें।
+
+इसमें पढ़ें:
+• 1. Sugar Craving क्या होती है?
+• 2. बार-बार मीठा खाने का मन क्यों करता है?
+• 3. क्या भोजन छोड़ने से मीठे की इच्छा बढ़ सकती है?
+
+👉 पूरा लेख पढ़ें: https://manthanbites.github.io/bar-bar-meetha-khane-ka-man-kyon-karta-hai.html
+
+🔔 ऐसे और लेख पाने के लिए हमारा चैनल फ़ॉलो करें:
+https://whatsapp.com/channel/0029Vb9auDaGehEKg9tXzT3p
+```
+
+### 2) Pinterest
+
+```
+Title: बार-बार मीठा खाने का मन क्यों करता है? Sugar Cravings के कारण और आसान उपाय
+Description: मीठा खाने की क्रेविंग क्यों होती है? भूख, आदत, तनाव, नींद और Food Environment की भूमिका समझें और मीठे की इच्छा को संतुलित तरीके से संभालने के उपाय जानें। #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+Link: https://manthanbites.github.io/bar-bar-meetha-khane-ka-man-kyon-karta-hai.html
+```
+
+### 3) YouTube Short / Reel ka hook aur points
+
+```
+Hook (pehli line): बार-बार मीठा खाने का मन क्यों करता है? Sugar Cravings के कारण और आसान उपाय
+Points:
+1. 1. Sugar Craving क्या होती है?
+2. 2. बार-बार मीठा खाने का मन क्यों करता है?
+3. 3. क्या भोजन छोड़ने से मीठे की इच्छा बढ़ सकती है?
+Aakhri line: पूरा लेख पढ़ने के लिए link description में है।
+Caption: बार-बार मीठा खाने का मन क्यों करता है? Sugar Cravings के कारण और आसान उपाय #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+```
+
+---
+
+## फल खाने का सही समय क्या है? सुबह, दोपहर या रात में कब खाएं?
+
+Link: https://manthanbites.github.io/fal-khane-ka-sahi-samay.html
+Category: NUTRITION • फल और पोषण | Date: 2026-12-18
+
+### 1) WhatsApp Channel message
+
+```
+📖 नया लेख: फल खाने का सही समय क्या है? सुबह, दोपहर या रात में कब खाएं?
+
+फल कब खाना चाहिए? सुबह, दोपहर, रात या खाना खाने के बाद फल खाने से जुड़े मिथक, Diabetes में सावधानियाँ और भारतीय फल खाने के व्यावहारिक तरीके जानें।
+
+इसमें पढ़ें:
+• 1. फल खाने का सही समय क्या है?
+• 2. क्या सुबह खाली पेट फल खाना बेहतर है?
+• 3. क्या खाना खाने के बाद फल खा सकते हैं?
+
+👉 पूरा लेख पढ़ें: https://manthanbites.github.io/fal-khane-ka-sahi-samay.html
+
+🔔 ऐसे और लेख पाने के लिए हमारा चैनल फ़ॉलो करें:
+https://whatsapp.com/channel/0029Vb9auDaGehEKg9tXzT3p
+```
+
+### 2) Pinterest
+
+```
+Title: फल खाने का सही समय क्या है? सुबह, दोपहर या रात में कब खाएं?
+Description: फल कब खाना चाहिए? सुबह, दोपहर, रात या खाना खाने के बाद फल खाने से जुड़े मिथक, Diabetes में सावधानियाँ और भारतीय फल खाने के व्यावहारिक तरीके जानें। #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+Link: https://manthanbites.github.io/fal-khane-ka-sahi-samay.html
+```
+
+### 3) YouTube Short / Reel ka hook aur points
+
+```
+Hook (pehli line): फल खाने का सही समय क्या है? सुबह, दोपहर या रात में कब खाएं?
+Points:
+1. 1. फल खाने का सही समय क्या है?
+2. 2. क्या सुबह खाली पेट फल खाना बेहतर है?
+3. 3. क्या खाना खाने के बाद फल खा सकते हैं?
+Aakhri line: पूरा लेख पढ़ने के लिए link description में है।
+Caption: फल खाने का सही समय क्या है? सुबह, दोपहर या रात में कब खाएं? #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+```
+
+---
+
+## शाकाहारी भोजन में Protein कैसे बढ़ाएं? सस्ते भारतीय Protein Foods की पूरी गाइड
+
+Link: https://manthanbites.github.io/vegetarian-protein-kaise-badhaye.html
+Category: NUTRITION • Protein Guide | Date: 2026-12-18
+
+### 1) WhatsApp Channel message
+
+```
+📖 नया लेख: शाकाहारी भोजन में Protein कैसे बढ़ाएं? सस्ते भारतीय Protein Foods की पूरी गाइड
+
+प्रोटीन कैसे बढ़ाएं? दाल, चना, राजमा, सोया, दूध, दही, पनीर, मूंगफली और बीजों से शाकाहारी Protein पाने के व्यावहारिक तरीके जानें।
+
+इसमें पढ़ें:
+• 1. Protein शरीर के लिए क्यों जरूरी है?
+• 2. रोज कितना Protein चाहिए?
+• 3. शाकाहारी Protein के सस्ते भारतीय स्रोत
+
+👉 पूरा लेख पढ़ें: https://manthanbites.github.io/vegetarian-protein-kaise-badhaye.html
+
+🔔 ऐसे और लेख पाने के लिए हमारा चैनल फ़ॉलो करें:
+https://whatsapp.com/channel/0029Vb9auDaGehEKg9tXzT3p
+```
+
+### 2) Pinterest
+
+```
+Title: शाकाहारी भोजन में Protein कैसे बढ़ाएं? सस्ते भारतीय Protein Foods की पूरी गाइड
+Description: प्रोटीन कैसे बढ़ाएं? दाल, चना, राजमा, सोया, दूध, दही, पनीर, मूंगफली और बीजों से शाकाहारी Protein पाने के व्यावहारिक तरीके जानें। #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+Link: https://manthanbites.github.io/vegetarian-protein-kaise-badhaye.html
+```
+
+### 3) YouTube Short / Reel ka hook aur points
+
+```
+Hook (pehli line): शाकाहारी भोजन में Protein कैसे बढ़ाएं? सस्ते भारतीय Protein Foods की पूरी गाइड
+Points:
+1. 1. Protein शरीर के लिए क्यों जरूरी है?
+2. 2. रोज कितना Protein चाहिए?
+3. 3. शाकाहारी Protein के सस्ते भारतीय स्रोत
+Aakhri line: पूरा लेख पढ़ने के लिए link description में है।
+Caption: शाकाहारी भोजन में Protein कैसे बढ़ाएं? सस्ते भारतीय Protein Foods की पूरी गाइड #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+```
 
 ---
 
