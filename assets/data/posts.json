@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-17",
+  "updated": "2026-12-18",
   "count": 23,
   "posts": [
     {
       "url": "bachchon-ko-khana-khilate-samay-mobile-dene-ke-nuksan.html",
       "title": "बच्चों को खाना खिलाते समय मोबाइल देने के नुकसान और 7 आसान विकल्प",
       "description": "बच्चों को खाना खिलाते समय मोबाइल देना कितना ठीक है? जानिए विशेषज्ञ क्या सलाह देते हैं, संभावित नुकसान क्या हैं और मोबाइल के बिना बच्चे को खिलाने के 7 आसान तरीके।",
-      "image": "assets/img/share/og-bachchon-ko-khana-khilate-samay-mobile-dene-ke-nuksan.jpg",
+      "image": "assets/img/articles/bachche-khana-bina-mobile.jpg",
       "date": "2026-12-16",
       "category": "सेहत",
       "minutes": 6
@@ -15,7 +15,7 @@
       "url": "khana-khate-samay-phone-dekhne-ki-aadat-kaise-chhodein.html",
       "title": "खाना खाते समय फोन देखने की आदत कैसे छोड़ें? 7 आसान तरीके",
       "description": "खाना खाते समय फोन या मोबाइल देखने की आदत कैसे छोड़ें? जानिए 7 आसान तरीके, 7 दिन की फोन-फ्री खाने की चुनौती और आम सवालों के जवाब।",
-      "image": "assets/img/share/og-khana-khate-samay-phone-dekhne-ki-aadat-kaise-chhodein.jpg",
+      "image": "assets/img/articles/phone-chhodne-ki-aadat.jpg",
       "date": "2026-12-16",
       "category": "रोज़ की आदत",
       "minutes": 5
@@ -24,7 +24,7 @@
       "url": "khana-khate-samay-tv-dekhna-theek-hai-ya-nahi.html",
       "title": "खाना खाते समय टीवी देखना ठीक है या नहीं? शोध और आसान सुझाव",
       "description": "खाना खाते समय टीवी देखना ठीक है या नहीं? जानिए शोध क्या कहता है, टीवी और मोबाइल में क्या फ़र्क है और टीवी के बिना खाने की आदत बनाने के आसान तरीके।",
-      "image": "assets/img/share/og-khana-khate-samay-tv-dekhna-theek-hai-ya-nahi.jpg",
+      "image": "assets/img/articles/khana-bina-tv-parivar.jpg",
       "date": "2026-12-16",
       "category": "रोज़ की आदत",
       "minutes": 5
@@ -33,7 +33,7 @@
       "url": "mindful-eating-kya-hai-dhyan-se-khane-ke-7-tarike.html",
       "title": "माइंडफुल ईटिंग क्या है? ध्यान से खाने के 7 आसान तरीके",
       "description": "माइंडफुल ईटिंग क्या है और ध्यान से खाने के 7 आसान तरीके कौन-से हैं? जानिए शोध क्या कहता है, क्या पक्का है और क्या नहीं, और आज से शुरू करने का आसान अभ्यास।",
-      "image": "assets/img/share/og-mindful-eating-kya-hai-dhyan-se-khane-ke-7-tarike.jpg",
+      "image": "assets/img/articles/mindful-eating-dhyan-se-khana.jpg",
       "date": "2026-12-16",
       "category": "Mindful Eating",
       "minutes": 6
@@ -42,7 +42,7 @@
       "url": "mobile-dekhte-hue-khane-se-motapa-badhta-hai-kya.html",
       "title": "मोबाइल देखते हुए खाने से मोटापा बढ़ता है क्या? शोध क्या कहता है",
       "description": "क्या मोबाइल देखते हुए खाने से सच में मोटापा बढ़ता है? जानिए शोध क्या कहता है, क्या पक्का है और क्या नहीं, और वज़न संतुलन के लिए ध्यान से खाने के आसान तरीके।",
-      "image": "assets/img/share/og-mobile-dekhte-hue-khane-se-motapa-badhta-hai-kya.jpg",
+      "image": "assets/img/articles/mobile-motapa-dhyan-se-khana.jpg",
       "date": "2026-12-16",
       "category": "Mindful Eating",
       "minutes": 5
@@ -51,7 +51,7 @@
       "url": "mobile-dekhte-hue-khane-se-pachan-gas-bloating.html",
       "title": "मोबाइल देखते हुए खाने से गैस, पेट फूलना या अपच होता है क्या?",
       "description": "क्या मोबाइल देखते हुए खाने से गैस, पेट फूलना या अपच होता है? जानिए क्या पक्का है और क्या नहीं, निगली गई हवा का रोल, और खाने के बाद आराम पाने के आसान तरीके।",
-      "image": "assets/img/share/og-mobile-dekhte-hue-khane-se-pachan-gas-bloating.jpg",
+      "image": "assets/img/articles/khane-ke-baad-halki-sair.jpg",
       "date": "2026-12-16",
       "category": "पाचन और Gut",
       "minutes": 5
@@ -60,7 +60,7 @@
       "url": "nashta-chhodna-sahi-ya-galat.html",
       "title": "नाश्ता छोड़ना सही या गलत? रिसर्च क्या कहती है",
       "description": "क्या नाश्ता सबसे ज़रूरी भोजन है? BMJ की 13 अध्ययनों की समीक्षा क्या कहती है, और अपनी भूख व रूटीन के हिसाब से नाश्ते का फ़ैसला कैसे करें, आसान भाषा में जानें।",
-      "image": "assets/img/share/og-nashta-chhodna-sahi-ya-galat.jpg",
+      "image": "assets/img/articles/bina-stress-poha-chai.jpg",
       "date": "2026-12-12",
       "category": "संतुलित पोषण",
       "minutes": 6
@@ -69,7 +69,7 @@
       "url": "santulit-bharatiya-thali-kaise-banayein.html",
       "title": "संतुलित भारतीय थाली कैसे बनाएँ? रोज़ की आसान गाइड",
       "description": "संतुलित भारतीय थाली का मतलब क्या है? ICMR-NIN की “My Plate for the Day” के आधार पर रोटी, दाल, सब्ज़ी, सलाद और दही को आसानी से थाली में जोड़ने के तरीके जानें।",
-      "image": "assets/img/share/og-santulit-bharatiya-thali-kaise-banayein.jpg",
+      "image": "assets/img/articles/dheere-thali-top.jpg",
       "date": "2026-12-12",
       "category": "संतुलित पोषण",
       "minutes": 6
@@ -78,7 +78,7 @@
       "url": "khana-khate-samay-mobile-dekhne-se-kya-hota-hai.html",
       "title": "खाना खाते समय मोबाइल देखने से क्या होता है?",
       "description": "खाना खाते समय मोबाइल देखने से क्या होता है? जानिए शोध क्या कहता है: ध्यान बँटने पर ज़्यादा खाने की संभावना, अगले भोजन पर असर और मोबाइल-फ्री खाने के 6 आसान तरीके।",
-      "image": "assets/img/share/og-khana-khate-samay-mobile-dekhne-se-kya-hota-hai.jpg",
+      "image": "assets/img/articles/phone-free-khana.jpg",
       "date": "2026-12-11",
       "category": "सेहत",
       "minutes": 6
@@ -87,7 +87,7 @@
       "url": "phal-khane-ka-sahi-samay.html",
       "title": "फल खाने का सही समय क्या है? खाली पेट, भोजन के बाद या रात में?",
       "description": "फल सुबह खाली पेट, भोजन के बाद या रात में कब खाना चाहिए? जानें फल खाने के समय से जुड़े मिथक, Whole Fruit के फायदे और Diabetes में Portion का महत्व।",
-      "image": "assets/img/share/og-phal-khane-ka-sahi-samay.jpg",
+      "image": "assets/img/articles/mithe-jamun-fruit.jpg",
       "date": "2026-12-09",
       "category": "संतुलित पोषण",
       "minutes": 6
@@ -96,7 +96,7 @@
       "url": "paani-peene-ka-sahi-tarika.html",
       "title": "पानी पीने का सही तरीका: कितना, कब और कैसे पिएँ?",
       "description": "रोज कितना और कब पानी पीना चाहिए? ICMR-NIN की Guidelines, Hydration के संकेत और खाने के साथ पानी पीने से जुड़े मिथकों को सरल हिंदी में समझें।",
-      "image": "assets/img/share/og-paani-peene-ka-sahi-tarika.jpg",
+      "image": "assets/img/articles/paani-bottle-copper.jpg",
       "date": "2026-12-06",
       "category": "पानी की आदत",
       "minutes": 6
@@ -105,7 +105,7 @@
       "url": "bina-stress-ke-weight-balance.html",
       "title": "बिना तनाव वजन संतुलित कैसे रखें? टिकाऊ स्वस्थ आदतें कैसे बनाएँ",
       "description": "बिना Crash Diet और अपराधबोध के वजन संतुलित कैसे रखें? संतुलित भारतीय आहार, रोजाना शारीरिक गतिविधि, नींद और टिकाऊ आदतों के आसान सुझाव।",
-      "image": "assets/img/share/og-bina-stress-ke-weight-balance.jpg",
+      "image": "assets/img/articles/bina-stress-poha-chai.jpg",
       "date": "2026-12-06",
       "category": "वज़न संतुलन",
       "minutes": 7
@@ -114,7 +114,7 @@
       "url": "packaged-food-label-kaise-padhein.html",
       "title": "Packaged Food Label कैसे पढ़ें? पैकेट के पीछे लिखी 7 जरूरी बातें",
       "description": "Packaged Food खरीदते समय Ingredients, Serving Size, Added Sugar, Sodium और Fibre का Label कैसे पढ़ें? भारतीय खाद्य पदार्थों के उदाहरणों के साथ आसान गाइड।",
-      "image": "assets/img/share/og-packaged-food-label-kaise-padhein.jpg",
+      "image": "assets/img/articles/packaged-label-hands.jpg",
       "date": "2026-12-06",
       "category": "खानपान जागरूकता",
       "minutes": 5
@@ -123,7 +123,7 @@
       "url": "indian-diet-protein-gap.html",
       "title": "रोटी-दाल खाते हैं, फिर भी Protein कम हो सकता है?",
       "description": "ICMR-NIN 2024 के अनुसार स्वस्थ वयस्कों की Protein जरूरत समझें। दाल, चना, राजमा, दूध, दही, सोया और रोज़मर्रा के भारतीय भोजन से Protein के स्रोत जानें।",
-      "image": "assets/img/share/og-indian-diet-protein-gap.jpg",
+      "image": "assets/img/articles/protein-spread.jpg",
       "date": "2026-12-06",
       "category": "भारतीय पोषण",
       "minutes": 5
@@ -132,7 +132,7 @@
       "url": "meal-timing-gut-health-body-clock.html",
       "title": "खाने का समय और Gut Health: Body Clock की क्या भूमिका है?",
       "description": "Meal Timing, Circadian Rhythm और Gut Microbiome का संबंध सरल हिंदी में समझें। Research, practical examples और 7-day Meal Rhythm Diary के साथ।",
-      "image": "assets/img/share/og-meal-timing-gut-health-body-clock.jpg",
+      "image": "assets/img/articles/meal-timing-day.jpg",
       "date": "2026-12-06",
       "category": "Gut और Body Clock",
       "minutes": 5
@@ -141,7 +141,7 @@
       "url": "diet-and-sleep-quality.html",
       "title": "नींद और खान-पान: क्या आपकी Daily Diet का Sleep Quality से संबंध है?",
       "description": "Diet, caffeine, dinner timing और sleep quality का संबंध समझें। Research-based जानकारी, interactive quiz और 7-day Food-Sleep Diary के साथ।",
-      "image": "assets/img/share/og-diet-and-sleep-quality.jpg",
+      "image": "assets/img/articles/diet-sleep-khichdi.jpg",
       "date": "2026-12-06",
       "category": "नींद और पोषण",
       "minutes": 5
@@ -150,7 +150,7 @@
       "url": "khane-ke-baad-sair-kitni-der-aur-kab.html",
       "title": "खाने के बाद सैर: कितनी देर और कब?",
       "description": "खाने के बाद कितनी देर टहलना चाहिए? जानिए शोध क्या कहता है: 2–5 मिनट की हल्की सैर, सही समय और किन्हें पहले डॉक्टर से पूछना चाहिए।",
-      "image": "assets/img/share/og-khane-ke-baad-sair-kitni-der-aur-kab.jpg",
+      "image": "assets/img/articles/khane-ke-baad-sair.jpg",
       "date": "2026-12-03",
       "category": "रोज़ की आदत",
       "minutes": 5
@@ -159,7 +159,7 @@
       "url": "dheere-chabakar-khane-ki-aadat.html",
       "title": "धीरे चबाकर खाना: क्या Eating Speed आपकी सेहत को प्रभावित करती है?",
       "description": "धीरे चबाकर खाना, Mindful Eating और Eating Speed के वैज्ञानिक फायदे जानें। Research, 5 व्यावहारिक आदतें और मुफ्त 7-Day Mindful Eating Challenge।",
-      "image": "assets/img/share/og-dheere-chabakar-khane-ki-aadat.jpg",
+      "image": "assets/img/articles/dheere-hero.jpg",
       "date": "2026-11-27",
       "category": "Mindful Eating",
       "minutes": 5
@@ -168,7 +168,7 @@
       "url": "khane-ke-baad-bloating-kyun-hoti-hai.html",
       "title": "खाने के बाद पेट फूलना और गैस क्यों होती है? 7 कारण और उपाय",
       "description": "खाने के बाद पेट फूलना (Bloating), गैस और भारीपन के 7 सामान्य कारण जानें। Eating Habits, Food Diary, राहत देने वाली आदतें और डॉक्टर से कब मिलें।",
-      "image": "assets/img/share/og-khane-ke-baad-bloating-kyun-hoti-hai.jpg",
+      "image": "assets/img/articles/bloating-khichdi.jpg",
       "date": "2026-11-24",
       "category": "पाचन और Gut",
       "minutes": 8
@@ -177,7 +177,7 @@
       "url": "raat-ko-late-khana-sahi-ya-galat.html",
       "title": "रात को देर से खाना: क्या सच में समस्या है?",
       "description": "रात को देर से Dinner करने का Acidity, Acid Reflux, नींद और Weight Management से क्या संबंध है? Scientific Research और आसान Indian Meal Tips जानें।",
-      "image": "assets/img/share/og-raat-ko-late-khana-sahi-ya-galat.jpg",
+      "image": "assets/img/articles/raat-dinner-lamp.jpg",
       "date": "2026-11-24",
       "category": "रोज़ की आदत",
       "minutes": 5
@@ -186,7 +186,7 @@
       "url": "mithe-ki-craving-kyun-hoti-hai.html",
       "title": "मीठा खाने की इच्छा क्यों होती है? बिना पाबंदी के संभालने के 7 तरीके",
       "description": "बार-बार मीठा खाने का मन क्यों करता है? भूख, तनाव, नींद और खानपान की आदतों का संबंध समझें। Sweet Cravings को संभालने के 7 आसान तरीके जानें।",
-      "image": "assets/img/share/og-mithe-ki-craving-kyun-hoti-hai.jpg",
+      "image": "assets/img/articles/mithe-jamun-fruit.jpg",
       "date": "2026-11-24",
       "category": "Mindful Eating",
       "minutes": 5
@@ -195,7 +195,7 @@
       "url": "office-tiffin-mein-kya-rakhein.html",
       "title": "ऑफिस टिफिन में क्या रखें? 7 संतुलित भारतीय विकल्प",
       "description": "ऑफिस टिफिन के लिए 7 आसान भारतीय भोजन विकल्प जानें। रोटी, दाल, पनीर, चना, सब्जियाँ, Vegetarian Protein और Food Safety से जुड़े उपयोगी सुझाव।",
-      "image": "assets/img/share/og-office-tiffin-mein-kya-rakhein.jpg",
+      "image": "assets/img/articles/office-tiffin-desk.jpg",
       "date": "2026-11-24",
       "category": "रोज़ की आदत",
       "minutes": 6
@@ -204,7 +204,7 @@
       "url": "chai-ke-saath-kya-dhyan-rakhein.html",
       "title": "चाय पीते हैं? इन 4 बातों का रखें ध्यान",
       "description": "रोज चाय पीते हैं? जानिए ICMR-NIN की सलाह के अनुसार चाय में Caffeine की मात्रा, Iron Absorption, चीनी और चाय पीने का सही समय।",
-      "image": "assets/img/share/og-chai-ke-saath-kya-dhyan-rakhein.jpg",
+      "image": "assets/img/articles/chai-makhana.jpg",
       "date": "2026-11-24",
       "category": "रोज़ की सेहत",
       "minutes": 5
