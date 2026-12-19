@@ -1,0 +1,109 @@
+name: Hafte ka naya Research
+
+on:
+  schedule:
+    - cron: '0 3 * * 1'   # har Monday subah lagbhag 8:30 baje (India)
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    steps:
+      - name: PubMed se naya research dhoondho
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          python3 - <<'PY'
+          import os, json, time, subprocess, datetime, urllib.request, urllib.parse
+
+          # ====== Yahan apne topics badal sakte hain (English mein, ek line mein ek topic) ======
+          TOPICS = [
+              "mindful eating",
+              "sugar craving",
+              "vegetarian protein",
+              "meal timing",
+              "fruit intake",
+              "Indian diet",
+              "weight management",
+              "eating speed",
+              "ultra-processed food",
+              "sleep and diet",
+          ]
+          # ======================================================================================
+
+          DAYS = 7          # pichhle kitne din ka research
+          PER_TOPIC = 5     # har topic ke liye kitne results
+          BASE = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
+          TYPES = "(systematic review[pt] OR meta-analysis[pt] OR randomized controlled trial[pt])"
+          LABELS = ["Meta-Analysis", "Systematic Review", "Randomized Controlled Trial"]
+
+          def get(url):
+              time.sleep(0.5)
+              req = urllib.request.Request(url, headers={"User-Agent": "manthanbites-weekly-research"})
+              with urllib.request.urlopen(req, timeout=40) as r:
+                  return json.loads(r.read().decode())
+
+          seen = set()
+          sections = []
+          for topic in TOPICS:
+              try:
+                  term = "(" + topic + ") AND " + TYPES
+                  q = urllib.parse.urlencode({
+                      "db": "pubmed", "term": term, "retmode": "json",
+                      "sort": "date", "datetype": "edat", "reldate": DAYS,
+                      "retmax": PER_TOPIC, "tool": "manthanbites",
+                  })
+                  ids = get(BASE + "esearch.fcgi?" + q)["esearchresult"]["idlist"]
+                  ids = [i for i in ids if i not in seen]
+                  if not ids:
+                      continue
+                  seen.update(ids)
+                  q2 = urllib.parse.urlencode({"db": "pubmed", "id": ",".join(ids), "retmode": "json", "tool": "manthanbites"})
+                  res = get(BASE + "esummary.fcgi?" + q2)["result"]
+                  lines = []
+                  for i in ids:
+                      d = res.get(i)
+                      if not d:
+                          continue
+                      title = d.get("title", "").strip()
+                      journal = d.get("source", "")
+                      date = d.get("pubdate", "")
+                      types = d.get("pubtype", [])
+                      label = next((l for l in LABELS if l in types), "Research")
+                      lines.append(
+                          "- **" + title + "**\n"
+                          "  " + journal + " • " + date + " • " + label + "\n"
+                          "  https://pubmed.ncbi.nlm.nih.gov/" + i + "/"
+                      )
+                  if lines:
+                      sections.append("### " + topic + "\n\n" + "\n".join(lines))
+              except Exception as e:
+                  print("Topic fail:", topic, e)
+
+          if not sections:
+              print("Is hafte koi naya research nahi mila.")
+              raise SystemExit(0)
+
+          today = datetime.date.today().isoformat()
+          body = (
+              "पिछले " + str(DAYS) + " दिनों में PubMed में जुड़े नए Systematic Review, Meta-Analysis और Randomized Trial:\n\n"
+              + "\n\n".join(sections)
+              + "\n\n---\n\n"
+              "**लिखने से पहले जाँचें:** (1) किस तरह का research है? (2) कितने लोग थे? (3) इंसानों पर हुआ या चूहों पर? "
+              "(4) किसने पैसे दिए? (5) क्या ICMR/WHO की गाइडलाइन से मेल खाता है?\n\n"
+              "किसी research पर article चाहिए तो उसका link Claude को भेजें।\n"
+          )
+          open("/tmp/body.md", "w", encoding="utf8").write(body)
+          subprocess.run([
+              "gh", "issue", "create",
+              "--title", "इस हफ़्ते के नए Research (" + today + ")",
+              "--body-file", "/tmp/body.md",
+              "--assignee", os.environ["OWNER"],
+          ], check=True)
+          print("Issue ban gaya.")
+          PY
