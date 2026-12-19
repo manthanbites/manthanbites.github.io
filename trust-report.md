@@ -7,8 +7,8 @@ Ye jaanch sirf yaad dilati hai. Ye nahi bata sakti ki sandarbh daave ko sach me 
 | Article | Lekhak | Policy link | Sandarbh (bharose layak) | Disclaimer | Doctor salah | Bade daave |
 |---|---|---|---|---|---|---|
 | bachchon-ko-khana-khilate-samay-mobile-dene-ke-nuksan | ✅ | ✅ | ⚠️ 0 | ✅ | ✅ | ✅ |
-| balanced-thali-kaise-banaye | ✅ | ✅ | ✅ 4 | ✅ | ✅ | ✅ |
-| bar-bar-meetha-khane-ka-man-kyon-karta-hai | ✅ | ✅ | ✅ 4 | ✅ | ✅ | ✅ |
+| balanced-thali-kaise-banaye | ✅ | ✅ | ✅ 5 | ✅ | ✅ | ✅ |
+| bar-bar-meetha-khane-ka-man-kyon-karta-hai | ✅ | ✅ | ✅ 3 | ✅ | ✅ | ✅ |
 | bina-stress-ke-weight-balance | ✅ | ✅ | ✅ 4 | ✅ | ✅ | ✅ |
 | chai-ke-saath-kya-dhyan-rakhein | ✅ | ✅ | ✅ 3 | ✅ | ✅ | ✅ |
 | dheere-chabakar-khane-ki-aadat | ✅ | ✅ | ✅ 3 | ✅ | ✅ | ✅ |
@@ -39,9 +39,6 @@ Ye jaanch sirf yaad dilati hai. Ye nahi bata sakti ki sandarbh daave ko sach me 
 ### bachchon-ko-khana-khilate-samay-mobile-dene-ke-nuksan.html
 - sirf 0 bharose layak sandarbh link (kam se kam 2 chahiye)
 - gair-suchi wale sandarbh (aap khud dekh lein): healthychildren.org
-
-### bar-bar-meetha-khane-ka-man-kyon-karta-hai.html
-- gair-suchi wale sandarbh (aap khud dekh lein): upmc.com
 
 ### khana-khate-samay-phone-dekhne-ki-aadat-kaise-chhodein.html
 - sirf 1 bharose layak sandarbh link (kam se kam 2 chahiye)

@@ -6,7 +6,7 @@ Aakhri update: 2026-12-19 | Articles: 27
 
 ---
 
-## भारतीय संतुलित थाली कैसे बनाएं? रोटी, दाल, सब्जी और प्रोटीन का सही संतुलन
+## थाली में कितनी रोटी, दाल और सब्जी होनी चाहिए? ICMR के हिसाब से Portion गाइड
 
 Link: https://manthanbites.github.io/balanced-thali-kaise-banaye.html
 Category: NUTRITION • Balanced Diet | Date: 2026-12-18
@@ -14,14 +14,14 @@ Category: NUTRITION • Balanced Diet | Date: 2026-12-18
 ### 1) WhatsApp Channel message
 
 ```
-📖 नया लेख: भारतीय संतुलित थाली कैसे बनाएं? रोटी, दाल, सब्जी और प्रोटीन का सही संतुलन
+📖 नया लेख: थाली में कितनी रोटी, दाल और सब्जी होनी चाहिए? ICMR के हिसाब से Portion गाइड
 
-संतुलित थाली क्या है? ICMR-NIN की Dietary Guidelines के आधार पर भारतीय भोजन में अनाज, दाल, सब्जी, फल, दूध, नट्स और प्रोटीन का संतुलन समझें।
+थाली में कितनी रोटी, दाल, सब्जी, दही और फल? ICMR-NIN के My Plate for the Day की मात्राएँ, रोटी-दाल का आसान अंदाज़ा, Protein और कम बजट की थाली की गाइड।
 
 इसमें पढ़ें:
-• 1. संतुलित थाली क्या होती है?
-• 2. भारतीय थाली में कौन-कौन से हिस्से रखें?
-• 3. ICMR-NIN 2024 Guidelines क्या बताती हैं?
+• 1. ICMR-NIN की थाली में किसकी कितनी मात्रा है?
+• 2. कितनी रोटी? अनाज की मात्रा कैसे समझें
+• 3. दाल और Protein कितना होना चाहिए?
 
 👉 पूरा लेख पढ़ें: https://manthanbites.github.io/balanced-thali-kaise-banaye.html
 
@@ -32,26 +32,26 @@ https://whatsapp.com/channel/0029Vb9auDaGehEKg9tXzT3p
 ### 2) Pinterest
 
 ```
-Title: भारतीय संतुलित थाली कैसे बनाएं? रोटी, दाल, सब्जी और प्रोटीन का सही संतुलन
-Description: संतुलित थाली क्या है? ICMR-NIN की Dietary Guidelines के आधार पर भारतीय भोजन में अनाज, दाल, सब्जी, फल, दूध, नट्स और प्रोटीन का संतुलन समझें। #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+Title: थाली में कितनी रोटी, दाल और सब्जी होनी चाहिए? ICMR के हिसाब से Portion गाइड
+Description: थाली में कितनी रोटी, दाल, सब्जी, दही और फल? ICMR-NIN के My Plate for the Day की मात्राएँ, रोटी-दाल का आसान अंदाज़ा, Protein और कम बजट की थाली की गाइड। #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
 Link: https://manthanbites.github.io/balanced-thali-kaise-banaye.html
 ```
 
 ### 3) YouTube Short / Reel ka hook aur points
 
 ```
-Hook (pehli line): भारतीय संतुलित थाली कैसे बनाएं? रोटी, दाल, सब्जी और प्रोटीन का सही संतुलन
+Hook (pehli line): थाली में कितनी रोटी, दाल और सब्जी होनी चाहिए? ICMR के हिसाब से Portion गाइड
 Points:
-1. 1. संतुलित थाली क्या होती है?
-2. 2. भारतीय थाली में कौन-कौन से हिस्से रखें?
-3. 3. ICMR-NIN 2024 Guidelines क्या बताती हैं?
+1. 1. ICMR-NIN की थाली में किसकी कितनी मात्रा है?
+2. 2. कितनी रोटी? अनाज की मात्रा कैसे समझें
+3. 3. दाल और Protein कितना होना चाहिए?
 Aakhri line: पूरा लेख पढ़ने के लिए link description में है।
-Caption: भारतीय संतुलित थाली कैसे बनाएं? रोटी, दाल, सब्जी और प्रोटीन का सही संतुलन #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+Caption: थाली में कितनी रोटी, दाल और सब्जी होनी चाहिए? ICMR के हिसाब से Portion गाइड #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
 ```
 
 ---
 
-## बार-बार मीठा खाने का मन क्यों करता है? Sugar Cravings के कारण और आसान उपाय
+## मीठे की Craving आए तो क्या करें? 10 मिनट का आसान प्लान और स्वस्थ विकल्प
 
 Link: https://manthanbites.github.io/bar-bar-meetha-khane-ka-man-kyon-karta-hai.html
 Category: HEALTHY HABITS • Food Behaviour | Date: 2026-12-18
@@ -59,14 +59,14 @@ Category: HEALTHY HABITS • Food Behaviour | Date: 2026-12-18
 ### 1) WhatsApp Channel message
 
 ```
-📖 नया लेख: बार-बार मीठा खाने का मन क्यों करता है? Sugar Cravings के कारण और आसान उपाय
+📖 नया लेख: मीठे की Craving आए तो क्या करें? 10 मिनट का आसान प्लान और स्वस्थ विकल्प
 
-मीठा खाने की क्रेविंग क्यों होती है? भूख, आदत, तनाव, नींद और Food Environment की भूमिका समझें और मीठे की इच्छा को संतुलित तरीके से संभालने के उपाय जानें।
+मीठे की इच्छा अभी हो रही है तो क्या करें? 10 मिनट का नियम, भूख की जाँच, अलग-अलग समय के उपाय और मीठा खाना हो तो उसे संतुलित तरीके से खाने के आसान तरीके।
 
 इसमें पढ़ें:
-• 1. Sugar Craving क्या होती है?
-• 2. बार-बार मीठा खाने का मन क्यों करता है?
-• 3. क्या भोजन छोड़ने से मीठे की इच्छा बढ़ सकती है?
+• 1. मीठे की इच्छा आए तो सबसे पहले क्या देखें?
+• 2. 10 मिनट का नियम
+• 3. अगर सच में भूख लगी है
 
 👉 पूरा लेख पढ़ें: https://manthanbites.github.io/bar-bar-meetha-khane-ka-man-kyon-karta-hai.html
 
@@ -77,21 +77,21 @@ https://whatsapp.com/channel/0029Vb9auDaGehEKg9tXzT3p
 ### 2) Pinterest
 
 ```
-Title: बार-बार मीठा खाने का मन क्यों करता है? Sugar Cravings के कारण और आसान उपाय
-Description: मीठा खाने की क्रेविंग क्यों होती है? भूख, आदत, तनाव, नींद और Food Environment की भूमिका समझें और मीठे की इच्छा को संतुलित तरीके से संभालने के उपाय जानें। #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+Title: मीठे की Craving आए तो क्या करें? 10 मिनट का आसान प्लान और स्वस्थ विकल्प
+Description: मीठे की इच्छा अभी हो रही है तो क्या करें? 10 मिनट का नियम, भूख की जाँच, अलग-अलग समय के उपाय और मीठा खाना हो तो उसे संतुलित तरीके से खाने के आसान तरीके। #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
 Link: https://manthanbites.github.io/bar-bar-meetha-khane-ka-man-kyon-karta-hai.html
 ```
 
 ### 3) YouTube Short / Reel ka hook aur points
 
 ```
-Hook (pehli line): बार-बार मीठा खाने का मन क्यों करता है? Sugar Cravings के कारण और आसान उपाय
+Hook (pehli line): मीठे की Craving आए तो क्या करें? 10 मिनट का आसान प्लान और स्वस्थ विकल्प
 Points:
-1. 1. Sugar Craving क्या होती है?
-2. 2. बार-बार मीठा खाने का मन क्यों करता है?
-3. 3. क्या भोजन छोड़ने से मीठे की इच्छा बढ़ सकती है?
+1. 1. मीठे की इच्छा आए तो सबसे पहले क्या देखें?
+2. 2. 10 मिनट का नियम
+3. 3. अगर सच में भूख लगी है
 Aakhri line: पूरा लेख पढ़ने के लिए link description में है।
-Caption: बार-बार मीठा खाने का मन क्यों करता है? Sugar Cravings के कारण और आसान उपाय #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+Caption: मीठे की Craving आए तो क्या करें? 10 मिनट का आसान प्लान और स्वस्थ विकल्प #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
 ```
 
 ---
