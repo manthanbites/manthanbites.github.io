@@ -1,0 +1,85 @@
+name: WhatsApp message banao
+
+on:
+  push:
+    branches: [main]
+    paths: ['*.html']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  message:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Naye article ka WhatsApp message banao
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+          EVENT: ${{ github.event_name }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          python3 - <<'PY'
+          import os, re, subprocess, html, urllib.parse
+
+          SITE = "https://manthanbites.github.io/"
+          event = os.environ["EVENT"]
+          before = os.environ.get("BEFORE", "")
+          after = os.environ["AFTER"]
+
+          def run(cmd):
+              return subprocess.run(cmd, capture_output=True, text=True)
+
+          if event == "workflow_dispatch":
+              # Test ke liye: sabse naya added article
+              r = run(["git", "log", "--diff-filter=A", "--name-only", "--pretty=format:", "--", "*.html"])
+              files = [f for f in r.stdout.split() if "/" not in f]
+          else:
+              if not before or set(before) == {"0"}:
+                  raise SystemExit("Pehla push, kuch nahi karna.")
+              r = run(["git", "diff", "--name-only", "--diff-filter=A", before, after, "--", "*.html"])
+              files = [f for f in r.stdout.split() if "/" not in f]
+
+          done = 0
+          for f in files:
+              s = open(f, encoding="utf8").read()
+              if 'property="og:type" content="article"' not in s:
+                  continue
+              title = html.unescape(re.search(r'property="og:title" content="(.*?)"', s).group(1))
+              title = title.replace(" | ManthanBites", "").strip()
+              desc = html.unescape(re.search(r'<meta name="description" content="(.*?)"', s).group(1)).strip()
+              url = SITE + f
+
+              msg = (
+                  "🌿 *नया लेख*\n\n"
+                  f"*{title}*\n\n"
+                  f"{desc}\n\n"
+                  f"👉 पूरा पढ़ें: {url}\n\n"
+                  "— ManthanBites"
+              )
+              share = "https://wa.me/?text=" + urllib.parse.quote(msg)
+
+              body = (
+                  "नया लेख live हो गया है। नीचे वाला message copy करके अपने WhatsApp Channel में paste करें।\n\n"
+                  "```\n" + msg + "\n```\n\n"
+                  f"[WhatsApp में सीधे खोलें (chat या group में भेजने के लिए)]({share})\n"
+              )
+              open("/tmp/body.md", "w", encoding="utf8").write(body)
+              subprocess.run([
+                  "gh", "issue", "create",
+                  "--title", "WhatsApp पर भेजें: " + title,
+                  "--body-file", "/tmp/body.md",
+                  "--assignee", os.environ["OWNER"],
+              ], check=True)
+              done += 1
+              if event == "workflow_dispatch":
+                  break
+          print("Messages bane:", done)
+          PY
