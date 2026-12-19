@@ -43,9 +43,6 @@ Ye jaanch sirf yaad dilati hai. Ye nahi bata sakti ki sandarbh daave ko sach me 
 ### bar-bar-meetha-khane-ka-man-kyon-karta-hai.html
 - gair-suchi wale sandarbh (aap khud dekh lein): upmc.com
 
-### fal-khane-ka-sahi-samay.html
-- gair-suchi wale sandarbh (aap khud dekh lein): healthline.com
-
 ### khana-khate-samay-phone-dekhne-ki-aadat-kaise-chhodein.html
 - sirf 1 bharose layak sandarbh link (kam se kam 2 chahiye)
 
