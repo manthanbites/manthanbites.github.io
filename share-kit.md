@@ -2,7 +2,52 @@
 
 Har article ke liye ready WhatsApp message, Pinterest text aur Short ka hook. Bas copy-paste karein.
 
-Aakhri update: 2026-12-19 | Articles: 27
+Aakhri update: 2026-12-19 | Articles: 28
+
+---
+
+## Time-Restricted Eating (TRE) क्या है? नया Research क्या कहता है?
+
+Link: https://manthanbites.github.io/time-restricted-eating-research-kya-kehti-hai.html
+Category: NUTRITION • नया Research | Date: 2026-12-19
+
+### 1) WhatsApp Channel message
+
+```
+📖 नया लेख: Time-Restricted Eating (TRE) क्या है? नया Research क्या कहता है?
+
+Time-Restricted Eating यानी तय समय में खाना: दिसंबर 2026 के नए Systematic Review क्या कहते हैं, यह कितना भरोसेमंद है, किन्हें सावधानी चाहिए और बिना सख्त नियम क…
+
+इसमें पढ़ें:
+• 1. Time-Restricted Eating (TRE) क्या है?
+• 2. नया Research क्या कहता है? (दिसंबर 2026)
+• 3. आम लोगों के लिए इसका क्या मतलब है?
+
+👉 पूरा लेख पढ़ें: https://manthanbites.github.io/time-restricted-eating-research-kya-kehti-hai.html
+
+🔔 ऐसे और लेख पाने के लिए हमारा चैनल फ़ॉलो करें:
+https://whatsapp.com/channel/0029Vb9auDaGehEKg9tXzT3p
+```
+
+### 2) Pinterest
+
+```
+Title: Time-Restricted Eating (TRE) क्या है? नया Research क्या कहता है?
+Description: Time-Restricted Eating यानी तय समय में खाना: दिसंबर 2026 के नए Systematic Review क्या कहते हैं, यह कितना भरोसेमंद है, किन्हें सावधानी चाहिए और बिना सख्त नियम के कौन-सी आदतें अपना सकते हैं। #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+Link: https://manthanbites.github.io/time-restricted-eating-research-kya-kehti-hai.html
+```
+
+### 3) YouTube Short / Reel ka hook aur points
+
+```
+Hook (pehli line): Time-Restricted Eating (TRE) क्या है? नया Research क्या कहता है?
+Points:
+1. 1. Time-Restricted Eating (TRE) क्या है?
+2. 2. नया Research क्या कहता है? (दिसंबर 2026)
+3. 3. आम लोगों के लिए इसका क्या मतलब है?
+Aakhri line: पूरा लेख पढ़ने के लिए link description में है।
+Caption: Time-Restricted Eating (TRE) क्या है? नया Research क्या कहता है? #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+```
 
 ---
 

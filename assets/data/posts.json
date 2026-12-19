@@ -1,7 +1,16 @@
 {
   "updated": "2026-12-19",
-  "count": 27,
+  "count": 28,
   "posts": [
+    {
+      "url": "time-restricted-eating-research-kya-kehti-hai.html",
+      "title": "Time-Restricted Eating (TRE) क्या है? नया Research क्या कहता है?",
+      "description": "Time-Restricted Eating यानी तय समय में खाना: दिसंबर 2026 के नए Systematic Review क्या कहते हैं, यह कितना भरोसेमंद है, किन्हें सावधानी चाहिए और बिना सख्त नियम के कौन-सी आदतें अपना सकते हैं।",
+      "image": "assets/img/articles/time-restricted-eating-research-kya-kehti-hai-hero.jpg",
+      "date": "2026-12-19",
+      "category": "NUTRITION • नया Research",
+      "minutes": 7
+    },
     {
       "url": "balanced-thali-kaise-banaye.html",
       "title": "थाली में कितनी रोटी, दाल और सब्जी होनी चाहिए? ICMR के हिसाब से Portion गाइड",

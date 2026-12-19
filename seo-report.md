@@ -1,8 +1,8 @@
 # SEO Report (apne aap banti hai)
 
-Aakhri jaanch: 2026-12-19 | Pages: 40 | Articles: 27
+Aakhri jaanch: 2026-12-19 | Pages: 41 | Articles: 28
 
-## Sudhaar layak (9 pages)
+## Sudhaar layak (10 pages)
 
 - **bachchon-ko-khana-khilate-samay-mobile-dene-ke-nuksan.html**
   - title lamba (79)
@@ -10,7 +10,7 @@ Aakhri jaanch: 2026-12-19 | Pages: 40 | Articles: 27
   - title lamba (90)
 - **bar-bar-meetha-khane-ka-man-kyon-karta-hai.html**
   - title lamba (86)
-  - sirf 1 articles/pages se link mila (kam se kam 3 chahiye)
+  - sirf 2 articles/pages se link mila (kam se kam 3 chahiye)
 - **fal-khane-ka-sahi-samay.html**
   - title lamba (91)
 - **khana-khate-samay-phone-dekhne-ki-aadat-kaise-chhodein.html**
@@ -22,6 +22,10 @@ Aakhri jaanch: 2026-12-19 | Pages: 40 | Articles: 27
 - **mobile-dekhte-hue-khane-se-pachan-gas-bloating.html**
   - title lamba (75)
   - sirf 2 articles/pages se link mila (kam se kam 3 chahiye)
+- **time-restricted-eating-research-kya-kehti-hai.html**
+  - title lamba (79)
+  - description 188 akshar (70-175 behtar)
+  - sirf 0 articles/pages se link mila (kam se kam 3 chahiye)
 - **vegetarian-protein-kaise-badhaye.html**
   - title lamba (93)
   - sirf 2 articles/pages se link mila (kam se kam 3 chahiye)

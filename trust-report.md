@@ -1,6 +1,6 @@
 # Health Trust Report (apne aap banti hai)
 
-Aakhri jaanch: 2026-12-19 | Articles: 27
+Aakhri jaanch: 2026-12-19 | Articles: 28
 
 Ye jaanch sirf yaad dilati hai. Ye nahi bata sakti ki sandarbh daave ko sach me support karte hain ya nahi, wo aap dekhein.
 
@@ -32,6 +32,7 @@ Ye jaanch sirf yaad dilati hai. Ye nahi bata sakti ki sandarbh daave ko sach me 
 | phal-khane-ka-sahi-samay | ✅ | ✅ | ✅ 5 | ✅ | ✅ | ✅ |
 | raat-ko-late-khana-sahi-ya-galat | ✅ | ✅ | ✅ 4 | ✅ | ✅ | ✅ |
 | santulit-bharatiya-thali-kaise-banayein | ✅ | ✅ | ✅ 2 | ✅ | ✅ | ✅ |
+| time-restricted-eating-research-kya-kehti-hai | ✅ | ✅ | ✅ 2 | ✅ | ✅ | ✅ |
 | vegetarian-protein-kaise-badhaye | ✅ | ✅ | ✅ 4 | ✅ | ✅ | ✅ |
 
 ## Kya dekhna hai
