@@ -1,0 +1,89 @@
+name: Telegram par purane articles bhejo
+
+on:
+  workflow_dispatch:
+    inputs:
+      files:
+        description: "Article file ke naam (comma se alag), jaise: fal-khane-ka-sahi-samay.html  ya  all (sab articles)"
+        required: true
+        default: "all"
+
+permissions:
+  contents: read
+
+jobs:
+  telegram:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Articles Telegram par bhejo
+        env:
+          TG_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TG_CHAT: ${{ secrets.TELEGRAM_CHAT_ID }}
+          WHICH: ${{ github.event.inputs.files }}
+        run: |
+          python3 - <<'PY'
+          import os, re, glob, html, time, urllib.request, urllib.parse, urllib.error
+
+          SITE = "https://manthanbites.github.io/"
+          WA = "https://whatsapp.com/channel/0029Vb9auDaGehEKg9tXzT3p"
+          token = os.environ.get("TG_TOKEN", "")
+          chat = os.environ.get("TG_CHAT", "")
+          if not token or not chat:
+              raise SystemExit("TELEGRAM_BOT_TOKEN ya TELEGRAM_CHAT_ID secret nahi mila.")
+
+          which = os.environ["WHICH"].strip()
+
+          def info(f):
+              s = open(f, encoding="utf8").read()
+              if 'property="og:type" content="article"' not in s:
+                  return None
+              title = html.unescape(re.search(r'property="og:title" content="(.*?)"', s).group(1))
+              title = title.replace(" | ManthanBites", "").strip()
+              desc = html.unescape(re.search(r'<meta name="description" content="(.*?)"', s).group(1)).strip()
+              m = re.search(r'property="article:published_time" content="(.*?)"', s)
+              return (m.group(1) if m else "", f, title, desc)
+
+          if which.lower() == "all":
+              names = glob.glob("*.html")
+          else:
+              names = [n.strip() for n in which.split(",") if n.strip()]
+
+          items = []
+          for n in names:
+              if not os.path.exists(n):
+                  print("File nahi mili, chhod raha hoon:", n)
+                  continue
+              i = info(n)
+              if i:
+                  items.append(i)
+          items.sort()  # sabse purana pehle
+
+          def esc(t):
+              return html.escape(t, quote=False)
+
+          sent = 0
+          for _, f, title, desc in items:
+              url = SITE + f
+              text = (
+                  "🌿 <b>" + esc(title) + "</b>\n\n"
+                  + esc(desc) + "\n\n"
+                  + '👉 <a href="' + url + '">पूरा लेख पढ़ें</a>\n\n'
+                  + '📲 <a href="' + WA + '">WhatsApp Channel से जुड़ें</a>'
+              )
+              data = urllib.parse.urlencode({
+                  "chat_id": chat, "text": text, "parse_mode": "HTML",
+              }).encode()
+              req = urllib.request.Request(
+                  "https://api.telegram.org/bot" + token + "/sendMessage", data=data)
+              try:
+                  urllib.request.urlopen(req, timeout=30)
+                  print("Bheja gaya:", f)
+                  sent += 1
+              except urllib.error.HTTPError as e:
+                  print("Telegram error:", f, e.read().decode())
+                  raise SystemExit(1)
+              time.sleep(5)
+          print("Total posts:", sent)
+          PY
