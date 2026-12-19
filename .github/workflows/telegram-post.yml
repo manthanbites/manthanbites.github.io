@@ -1,0 +1,101 @@
+name: Telegram Channel mein post
+
+on:
+  push:
+    branches: [main]
+    paths: ['*.html']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  telegram:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Naya article Telegram par bhejo
+        env:
+          TG_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TG_CHAT: ${{ secrets.TELEGRAM_CHAT_ID }}
+          BEFORE: ${{ github.event.before }}
+          AFTER: ${{ github.sha }}
+          EVENT: ${{ github.event_name }}
+        run: |
+          python3 - <<'PY'
+          import os, re, subprocess, html, time, urllib.request, urllib.parse, urllib.error
+
+          SITE = "https://manthanbites.github.io/"
+          WA = "https://whatsapp.com/channel/0029Vb9auDaGehEKg9tXzT3p"
+          token = os.environ.get("TG_TOKEN", "")
+          chat = os.environ.get("TG_CHAT", "")
+          if not token or not chat:
+              raise SystemExit("TELEGRAM_BOT_TOKEN ya TELEGRAM_CHAT_ID secret nahi mila.")
+
+          event = os.environ["EVENT"]
+          before = os.environ.get("BEFORE", "")
+          after = os.environ["AFTER"]
+
+          def run(cmd):
+              return subprocess.run(cmd, capture_output=True, text=True)
+
+          if event == "workflow_dispatch":
+              r = run(["git", "log", "--diff-filter=A", "--name-only", "--pretty=format:", "--", "*.html"])
+          else:
+              if not before or set(before) == {"0"}:
+                  raise SystemExit("Pehla push, kuch nahi karna.")
+              r = run(["git", "diff", "--name-only", "--diff-filter=A", before, after, "--", "*.html"])
+          files = [f for f in r.stdout.split() if "/" not in f]
+
+          def esc(t):
+              return html.escape(t, quote=False)
+
+          def wait_live(url):
+              for _ in range(12):
+                  try:
+                      if urllib.request.urlopen(url, timeout=20).status == 200:
+                          return
+                  except Exception:
+                      pass
+                  time.sleep(30)
+
+          sent = 0
+          for f in files:
+              s = open(f, encoding="utf8").read()
+              if 'property="og:type" content="article"' not in s:
+                  continue
+              title = html.unescape(re.search(r'property="og:title" content="(.*?)"', s).group(1))
+              title = title.replace(" | ManthanBites", "").strip()
+              desc = html.unescape(re.search(r'<meta name="description" content="(.*?)"', s).group(1)).strip()
+              url = SITE + f
+
+              if event != "workflow_dispatch":
+                  wait_live(url)
+
+              text = (
+                  "🌿 <b>" + esc(title) + "</b>\n\n"
+                  + esc(desc) + "\n\n"
+                  + '👉 <a href="' + url + '">पूरा लेख पढ़ें</a>\n\n'
+                  + '📲 <a href="' + WA + '">WhatsApp Channel से जुड़ें</a>'
+              )
+              data = urllib.parse.urlencode({
+                  "chat_id": chat,
+                  "text": text,
+                  "parse_mode": "HTML",
+              }).encode()
+              req = urllib.request.Request(
+                  "https://api.telegram.org/bot" + token + "/sendMessage", data=data)
+              try:
+                  urllib.request.urlopen(req, timeout=30)
+                  print("Bheja gaya:", f)
+                  sent += 1
+              except urllib.error.HTTPError as e:
+                  print("Telegram error:", e.read().decode())
+                  raise SystemExit(1)
+              if event == "workflow_dispatch":
+                  break
+          print("Total posts:", sent)
+          PY
