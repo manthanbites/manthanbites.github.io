@@ -22,25 +22,26 @@ jobs:
           python3 - <<'PY'
           import os, json, time, subprocess, datetime, urllib.request, urllib.parse
 
-          # ====== Yahan apne topics badal sakte hain (English mein, ek line mein ek topic) ======
+          # ====== Topics: (naam, PubMed search). Naya topic jodne ke liye ek nayi line banayein ======
           TOPICS = [
-              "mindful eating",
-              "sugar craving",
-              "vegetarian protein",
-              "meal timing",
-              "fruit intake",
-              "Indian diet",
-              "weight management",
-              "eating speed",
-              "ultra-processed food",
-              "sleep and diet",
+              ("Mindful eating", '"mindful eating"[tiab]'),
+              ("Sugar / Food craving", '"sugar craving"[tiab] OR "food craving"[tiab]'),
+              ("Vegetarian protein", 'vegetarian[tiab] AND protein[tiab]'),
+              ("Meal timing / Fasting", '"meal timing"[tiab] OR "time-restricted eating"[tiab] OR "intermittent fasting"[tiab]'),
+              ("Fruit intake", '"fruit intake"[tiab] OR "fruit consumption"[tiab]'),
+              ("Indian diet", 'India[tiab] AND diet[tiab]'),
+              ("Weight loss / management", '"weight loss"[tiab] OR "weight management"[tiab]'),
+              ("Eating speed", '"eating rate"[tiab] OR "eating speed"[tiab]'),
+              ("Ultra-processed food", '"ultra-processed food"[tiab]'),
+              ("Sleep and diet", 'sleep[tiab] AND diet[tiab]'),
           ]
-          # ======================================================================================
+          # ==========================================================================================
 
           DAYS = 7          # pichhle kitne din ka research
           PER_TOPIC = 5     # har topic ke liye kitne results
           BASE = "https://eutils.ncbi.nlm.nih.gov/entrez/eutils/"
           TYPES = "(systematic review[pt] OR meta-analysis[pt] OR randomized controlled trial[pt])"
+          EXCLUDE = " NOT (pregnan*[tiab] OR neonat*[tiab] OR infant*[tiab] OR newborn*[tiab] OR \"low birth weight\"[tiab] OR child*[tiab] OR adolescen*[tiab])"
           LABELS = ["Meta-Analysis", "Systematic Review", "Randomized Controlled Trial"]
 
           def get(url):
@@ -51,9 +52,9 @@ jobs:
 
           seen = set()
           sections = []
-          for topic in TOPICS:
+          for name, query in TOPICS:
               try:
-                  term = "(" + topic + ") AND " + TYPES
+                  term = "(" + query + ") AND " + TYPES + EXCLUDE
                   q = urllib.parse.urlencode({
                       "db": "pubmed", "term": term, "retmode": "json",
                       "sort": "date", "datetype": "edat", "reldate": DAYS,
@@ -76,15 +77,18 @@ jobs:
                       date = d.get("pubdate", "")
                       types = d.get("pubtype", [])
                       label = next((l for l in LABELS if l in types), "Research")
+                      warn = ""
+                      if "pilot" in title.lower():
+                          warn = " ⚠️ Pilot (बहुत छोटा अध्ययन, पक्का दावा न करें)"
                       lines.append(
-                          "- **" + title + "**\n"
+                          "- **" + title + "**" + warn + "\n"
                           "  " + journal + " • " + date + " • " + label + "\n"
                           "  https://pubmed.ncbi.nlm.nih.gov/" + i + "/"
                       )
                   if lines:
-                      sections.append("### " + topic + "\n\n" + "\n".join(lines))
+                      sections.append("### " + name + "\n\n" + "\n".join(lines))
               except Exception as e:
-                  print("Topic fail:", topic, e)
+                  print("Topic fail:", name, e)
 
           if not sections:
               print("Is hafte koi naya research nahi mila.")
