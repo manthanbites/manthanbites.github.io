@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-19",
-  "count": 28,
+  "updated": "2026-12-21",
+  "count": 29,
   "posts": [
+    {
+      "url": "weight-loss-app-kya-asar-tikta-hai.html",
+      "title": "Weight Loss App: क्या असर टिकता है?",
+      "description": "मोबाइल ऐप से घटा वज़न क्या टिकता है? 18 महीने की एक स्टडी के नतीजे, उसकी सीमाएँ और आपके लिए काम की बातें।",
+      "image": "assets/img/og-image.png",
+      "date": "2026-12-21",
+      "category": "वज़न संतुलन",
+      "minutes": 3
+    },
     {
       "url": "time-restricted-eating-research-kya-kehti-hai.html",
       "title": "Time-Restricted Eating (TRE) क्या है? नया Research क्या कहता है?",

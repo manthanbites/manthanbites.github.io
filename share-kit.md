@@ -2,7 +2,52 @@
 
 Har article ke liye ready WhatsApp message, Pinterest text aur Short ka hook. Bas copy-paste karein.
 
-Aakhri update: 2026-12-21 | Articles: 28
+Aakhri update: 2026-12-21 | Articles: 29
+
+---
+
+## Weight Loss App: क्या असर टिकता है?
+
+Link: https://manthanbites.github.io/weight-loss-app-kya-asar-tikta-hai.html
+Category: वज़न संतुलन | Date: 2026-12-21
+
+### 1) WhatsApp Channel message
+
+```
+📖 नया लेख: Weight Loss App: क्या असर टिकता है?
+
+मोबाइल ऐप से घटा वज़न क्या टिकता है? 18 महीने की एक स्टडी के नतीजे, उसकी सीमाएँ और आपके लिए काम की बातें।
+
+इसमें पढ़ें:
+• स्टडी में क्या हुआ?
+• शुरुआती महीने क्या बताते हैं?
+• इस स्टडी की सीमाएँ
+
+👉 पूरा लेख पढ़ें: https://manthanbites.github.io/weight-loss-app-kya-asar-tikta-hai.html
+
+🔔 ऐसे और लेख पाने के लिए हमारा चैनल फ़ॉलो करें:
+https://whatsapp.com/channel/0029Vb9auDaGehEKg9tXzT3p
+```
+
+### 2) Pinterest
+
+```
+Title: Weight Loss App: क्या असर टिकता है?
+Description: मोबाइल ऐप से घटा वज़न क्या टिकता है? 18 महीने की एक स्टडी के नतीजे, उसकी सीमाएँ और आपके लिए काम की बातें। #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+Link: https://manthanbites.github.io/weight-loss-app-kya-asar-tikta-hai.html
+```
+
+### 3) YouTube Short / Reel ka hook aur points
+
+```
+Hook (pehli line): Weight Loss App: क्या असर टिकता है?
+Points:
+1. स्टडी में क्या हुआ?
+2. शुरुआती महीने क्या बताते हैं?
+3. इस स्टडी की सीमाएँ
+Aakhri line: पूरा लेख पढ़ने के लिए link description में है।
+Caption: Weight Loss App: क्या असर टिकता है? #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+```
 
 ---
 

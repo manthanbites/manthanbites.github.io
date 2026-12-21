@@ -1,6 +1,6 @@
 # Health Trust Report (apne aap banti hai)
 
-Aakhri jaanch: 2026-12-21 | Articles: 28
+Aakhri jaanch: 2026-12-21 | Articles: 29
 
 Ye jaanch sirf yaad dilati hai. Ye nahi bata sakti ki sandarbh daave ko sach me support karte hain ya nahi, wo aap dekhein.
 
@@ -34,6 +34,7 @@ Ye jaanch sirf yaad dilati hai. Ye nahi bata sakti ki sandarbh daave ko sach me 
 | santulit-bharatiya-thali-kaise-banayein | ✅ | ✅ | ✅ 2 | ✅ | ✅ | ✅ |
 | time-restricted-eating-research-kya-kehti-hai | ✅ | ✅ | ✅ 2 | ✅ | ✅ | ✅ |
 | vegetarian-protein-kaise-badhaye | ✅ | ✅ | ✅ 4 | ✅ | ✅ | ✅ |
+| weight-loss-app-kya-asar-tikta-hai | ✅ | ✅ | ✅ 2 | ✅ | ✅ | ✅ |
 
 ## Kya dekhna hai
 
