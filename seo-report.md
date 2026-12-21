@@ -30,10 +30,8 @@ Aakhri jaanch: 2026-12-21 | Pages: 42 | Articles: 29
   - title lamba (93)
   - sirf 2 articles/pages se link mila (kam se kam 3 chahiye)
 - **weight-loss-app-kya-asar-tikta-hai.html**
-  - FAQ schema nahi
   - Breadcrumb schema nahi
   - sirf 0 articles/pages se link mila (kam se kam 3 chahiye)
-  - lekh chhota (537 shabd)
 
 ## Toote hue internal links
 

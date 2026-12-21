@@ -34,7 +34,7 @@ Ye jaanch sirf yaad dilati hai. Ye nahi bata sakti ki sandarbh daave ko sach me 
 | santulit-bharatiya-thali-kaise-banayein | ✅ | ✅ | ✅ 2 | ✅ | ✅ | ✅ |
 | time-restricted-eating-research-kya-kehti-hai | ✅ | ✅ | ✅ 2 | ✅ | ✅ | ✅ |
 | vegetarian-protein-kaise-badhaye | ✅ | ✅ | ✅ 4 | ✅ | ✅ | ✅ |
-| weight-loss-app-kya-asar-tikta-hai | ✅ | ✅ | ✅ 2 | ✅ | ✅ | ✅ |
+| weight-loss-app-kya-asar-tikta-hai | ✅ | ✅ | ✅ 2 | ✅ | ✅ | ⚠️ 2 |
 
 ## Kya dekhna hai
 
@@ -49,3 +49,7 @@ Ye jaanch sirf yaad dilati hai. Ye nahi bata sakti ki sandarbh daave ko sach me 
 - sirf 1 bharose layak sandarbh link (kam se kam 2 chahiye)
 - gair-suchi wale sandarbh (aap khud dekh lein): my.clevelandclinic.org
 - daave ki jaanch ("ilaaj/cure" shabd): "इसलिए अगर आदतें सुधारने पर भी तकलीफ़ बनी रहे, तो अंदाज़े से इलाज न करें"
+
+### weight-loss-app-kya-asar-tikta-hai.html
+- daave ki jaanch (kilo ghatane ka numeric daava): "ऐप तुरंत पाने वाले समूह का औसत वज़न: 6 महीने 2.5% औसत वज़न कम 12 महीने 2.1% औसत वज़न कम 18 महीने 1.5% लगभग 1.4…"
+- daave ki jaanch ("ilaaj/cure" shabd): "ऐप को सहारा मानें इसे इलाज या पक्का हल न समझें"

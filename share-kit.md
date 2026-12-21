@@ -19,9 +19,9 @@ Category: वज़न संतुलन | Date: 2026-12-21
 मोबाइल ऐप से घटा वज़न क्या टिकता है? 18 महीने की एक स्टडी के नतीजे, उसकी सीमाएँ और आपके लिए काम की बातें।
 
 इसमें पढ़ें:
-• स्टडी में क्या हुआ?
-• शुरुआती महीने क्या बताते हैं?
-• इस स्टडी की सीमाएँ
+• 1. स्टडी में क्या हुआ?
+• 2. नतीजे क्या रहे?
+• 3. शुरुआती महीने क्या बताते हैं?
 
 👉 पूरा लेख पढ़ें: https://manthanbites.github.io/weight-loss-app-kya-asar-tikta-hai.html
 
@@ -42,9 +42,9 @@ Link: https://manthanbites.github.io/weight-loss-app-kya-asar-tikta-hai.html
 ```
 Hook (pehli line): Weight Loss App: क्या असर टिकता है?
 Points:
-1. स्टडी में क्या हुआ?
-2. शुरुआती महीने क्या बताते हैं?
-3. इस स्टडी की सीमाएँ
+1. 1. स्टडी में क्या हुआ?
+2. 2. नतीजे क्या रहे?
+3. 3. शुरुआती महीने क्या बताते हैं?
 Aakhri line: पूरा लेख पढ़ने के लिए link description में है।
 Caption: Weight Loss App: क्या असर टिकता है? #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
 ```
