@@ -139,6 +139,7 @@
 
   /* ---- "यह भी पढ़ें" (articles ke end me): posts.json se apne aap, pehle wahi category ---- */
   function buildRelated(list) {
+    return; /* dohrav hataya: "aur lekh" ab sirf ek jagah dikhta hai */
     var idx = -1; list.forEach(function (a, i) { if (a.u === file) idx = i; });
     if (idx < 0) return;
     if (cur < 0) cur = idx;

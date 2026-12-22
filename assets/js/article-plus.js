@@ -352,7 +352,7 @@
   /* 7. "आपके लिए और लेख" - posts.json se apne aap 3 milte-julte article (photo ke saath) */
   function initRelated() {
     var main = $('main');
-    if (!main || $('.mbx-related', main) || !window.fetch) return;
+    if (!main || $('.mbx-related', main) || $('.related', main) || !window.fetch) return;
     var seg = location.pathname.split('/').pop() || 'index';
     var cur = seg.replace(/\.html$/, '');
     var base = function (u) { return String(u || '').split('#')[0].split('?')[0].split('/').pop().replace(/\.html$/, ''); };
@@ -436,6 +436,7 @@
     try { initProgress(); } catch (e) {}
     try { initToc(); } catch (e) {}
     try { initEndBlocks(); } catch (e) {}
+    try { if ($('.mbx-share')) $$('.share-section').forEach(function (x) { x.remove(); }); } catch (e) {}
     try { initMisc(); } catch (e) {}
     try { initRelated(); } catch (e) {}
   }
