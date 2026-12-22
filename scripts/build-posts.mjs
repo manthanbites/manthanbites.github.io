@@ -232,6 +232,19 @@ try {
     let h = home;
     const g = inner(h, 'mb-latest-grid');
     if (g) h = h.slice(0, g.start) + '\n' + posts.slice(0, 6).map(homeCard).join('\n') + '\n      ' + h.slice(g.end);
+    // Hero ka "naya lekh" button pehle se likha ho, taaki page load hote samay neeche na khisake
+    const top = posts[0];
+    h = h.replace(/<a class="mb-hero-latest"[^>]*>[\s\S]*?<\/a>/, () =>
+      `<a class="mb-hero-latest" id="mb-hero-latest" href="${esc(top.url)}"><b>नया लेख</b><span>${esc(top.title)}</span></a>`);
+    // Hero ki halki (WebP) photo, agar upload ho chuki hai
+    const hero = 'assets/img/articles/dheere-thali-hero.webp';
+    if (fs.existsSync(path.join(ROOT, hero))) {
+      h = h.replace(/(<link rel="preload" as="image" href=")assets\/img\/articles\/dheere-thali-top\.jpg"/, `$1${hero}"`)
+        .replace(/<img src="assets\/img\/articles\/dheere-thali-top\.jpg"([^>]*?)width="1000" height="562"/, `<img src="${hero}"$1width="562" height="562"`);
+    }
+    // Neeche wale hisse ki CSS page ko na roke
+    h = h.replace(/<link rel="stylesheet" href="(assets\/css\/trust\.css[^"]*)">/,
+      `<link rel="stylesheet" href="$1" media="print" onload="this.media='all'">`);
     save('index.html', counts(h), home);
 
     const list = read('articles.html');
