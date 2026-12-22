@@ -272,3 +272,32 @@ try {
     save('articles.html', counts(a), list);
   }
 } catch (e) { console.log('static cards skip:', e.message); }
+
+// ===== Milte-julte lekhon ko aapas me jodna ("यह भी पढ़ें" box) =====
+try {
+  const PAIRS = [
+    [['balanced-thali-kaise-banaye.html', 'थाली में रोटी, दाल और सब्ज़ी कितनी लें?'],
+     ['santulit-bharatiya-thali-kaise-banayein.html', 'संतुलित भारतीय थाली कैसे बनाएँ?']],
+    [['fal-khane-ka-sahi-samay.html', 'रोज़ कितना फल खाना चाहिए?'],
+     ['phal-khane-ka-sahi-samay.html', 'फल खाने का सही समय क्या है?']],
+    [['bar-bar-meetha-khane-ka-man-kyon-karta-hai.html', 'मीठे की craving आए तो अभी क्या करें?'],
+     ['mithe-ki-craving-kyun-hoti-hai.html', 'मीठा खाने की इच्छा क्यों होती है?']],
+    [['vegetarian-protein-kaise-badhaye.html', 'शाकाहारी भोजन में Protein कैसे बढ़ाएँ?'],
+     ['indian-diet-protein-gap.html', 'रोटी-दाल खाने पर भी Protein कम क्यों रह सकता है?']],
+  ];
+  const exists = (f) => fs.existsSync(path.join(ROOT, f));
+  for (const [a, b] of PAIRS) {
+    for (const [[file], [other, label]] of [[a, b], [b, a]]) {
+      if (!exists(file) || !exists(other)) continue;
+      const before = read(file);
+      if (before.includes('<!-- mb-related -->')) continue;
+      const box = `<!-- mb-related --><aside style="margin:32px 0;padding:18px 20px;border-left:4px solid #d8bd8e;border-radius:12px;background:rgba(216,189,142,.14)">` +
+        `<strong>यह भी पढ़ें:</strong> <a href="${other}">${label}</a></aside>\n`;
+      const tag = before.includes('</article>') ? '</article>' : '</main>';
+      const i = before.lastIndexOf(tag);
+      if (i < 0) continue;
+      fs.writeFileSync(path.join(ROOT, file), before.slice(0, i) + box + before.slice(i));
+      console.log(`${file}: "यह भी पढ़ें" link joda gaya`);
+    }
+  }
+} catch (e) { console.log('related links skip:', e.message); }
