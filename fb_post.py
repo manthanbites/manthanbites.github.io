@@ -33,9 +33,65 @@ def read_feed():
     sys.exit("Koi feed nahi padhi ja saki.")
 
 
+import re, html, zlib
+
+BASE_TAGS = ["#ManthanBites", "#HealthTips", "#Nutrition"]
+KEYWORD_TAGS = [
+    (["weight", "वज़न", "motapa", "मोटापा"], "#WeightManagement"),
+    (["mindful", "chaba", "चबा"], "#MindfulEating"),
+    (["mobile", "phone", "फ़ोन", "फोन", "tv"], "#MindfulEating"),
+    (["thali", "थाली", "roti", "रोटी"], "#BalancedDiet"),
+    (["protein", "प्रोटीन"], "#Protein"),
+    (["chai", "चाय"], "#ChaiLovers"),
+    (["sleep", "नींद"], "#SleepWell"),
+    (["sugar", "meetha", "मीठ", "चीनी"], "#SugarCravings"),
+    (["bloating", "gas", "पाचन", "pachan"], "#GutHealth"),
+    (["paani", "पानी", "water"], "#Hydration"),
+]
+QUESTIONS = [
+    "आपकी इस बारे में क्या राय है? कमेंट में बताइए 👇",
+    "क्या आप भी ऐसा करते हैं? कमेंट में लिखिए 👇",
+    "आपके लिए सबसे आसान आदत कौन-सी है? कमेंट में बताइए 👇",
+    "यह जानकारी किसी अपने के काम आ सकती है, उन्हें शेयर करें 💚",
+]
+
+
+def page_info(link, fallback_title):
+    title, desc = fallback_title, ""
+    try:
+        req = urllib.request.Request(link, headers={"User-Agent": "Mozilla/5.0"})
+        page = urllib.request.urlopen(req, timeout=30).read().decode("utf-8", "ignore")
+        m = re.search(r'<meta[^>]+property="og:description"[^>]+content="([^"]*)"', page)
+        if m:
+            desc = html.unescape(m.group(1)).strip()
+        m = re.search(r'<meta[^>]+property="og:title"[^>]+content="([^"]*)"', page)
+        if m:
+            title = html.unescape(m.group(1)).strip()
+    except Exception as e:
+        print("Page info nahi mili:", e)
+    return title, desc
+
+
+def make_message(link, title):
+    title, desc = page_info(link, title)
+    text = (title + " " + link).lower()
+    tags = list(BASE_TAGS)
+    for words, tag in KEYWORD_TAGS:
+        if tag not in tags and any(w.lower() in text for w in words):
+            tags.append(tag)
+    question = QUESTIONS[zlib.crc32(link.encode()) % len(QUESTIONS)]
+    parts = ["🌿 " + title]
+    if desc:
+        parts.append(desc)
+    parts.append(question)
+    parts.append("👉 पूरा लेख पढ़ें: " + link)
+    parts.append(" ".join(tags[:5]))
+    return "\n\n".join(parts)
+
+
 def post(link, title):
     data = urllib.parse.urlencode({
-        "message": "नया लेख: " + title + "\n\nपूरा पढ़ें 👇",
+        "message": make_message(link, title),
         "link": link,
         "access_token": os.environ["FB_PAGE_TOKEN"],
     }).encode()
