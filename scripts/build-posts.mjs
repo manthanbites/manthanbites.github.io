@@ -259,10 +259,11 @@ try {
     }
     // Card ke liye chhoti WebP photo (assets/img/thumbs), aur pehli 2 photo turant load
     let n = 0;
-    a = a.replace(/<img class="article-photo"[^>]*>/g, (tag) => {
+    a = a.replace(/<img\b[^>]*class="article-photo"[^>]*>/g, (tag) => {
       tag = tag.replace(/src="assets\/img\/(?!thumbs\/)(?:[^"]*\/)?([^"\/?]+)\.(?:jpe?g|png|webp)(?:\?[^"]*)?"/, (all, name) => {
-        const t = `assets/img/thumbs/${name}.webp`;
-        return fs.existsSync(path.join(ROOT, t)) ? `src="${t}"` : all;
+        const t = [`assets/img/thumbs/${name}.webp`, `assets/img/${name}.webp`]
+          .find((f) => fs.existsSync(path.join(ROOT, f)));
+        return t ? `src="${t}"` : all;
       });
       return tag.replace(/ loading="(?:lazy|eager)"| fetchpriority="high"/g, '')
         .replace('<img', n++ < 2 ? '<img loading="eager" fetchpriority="high"' : '<img loading="lazy"');
