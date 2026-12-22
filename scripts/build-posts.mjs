@@ -301,3 +301,26 @@ try {
     }
   }
 } catch (e) { console.log('related links skip:', e.message); }
+
+// ===== Lambe titles ko chhota karna (sirf <title>, lekh ki heading aur URL wahi) =====
+try {
+  const TITLES = {
+    'time-restricted-eating-research-kya-kehti-hai.html': 'Time-Restricted Eating (TRE) क्या है? नया Research',
+    'balanced-thali-kaise-banaye.html': 'थाली में कितनी रोटी, दाल, सब्जी? ICMR Portion गाइड',
+    'bar-bar-meetha-khane-ka-man-kyon-karta-hai.html': 'मीठे की Craving आए तो क्या करें? 10 मिनट का प्लान',
+    'fal-khane-ka-sahi-samay.html': 'रोज कितना फल खाना चाहिए? आसान गाइड',
+    'vegetarian-protein-kaise-badhaye.html': 'शाकाहारी Protein कैसे बढ़ाएं? सस्ते भारतीय विकल्प',
+    'bachchon-ko-khana-khilate-samay-mobile-dene-ke-nuksan.html': 'बच्चों को खाते समय मोबाइल: नुकसान और 7 विकल्प',
+    'khana-khate-samay-phone-dekhne-ki-aadat-kaise-chhodein.html': 'खाते समय फोन की आदत कैसे छोड़ें? 7 तरीके',
+    'khana-khate-samay-tv-dekhna-theek-hai-ya-nahi.html': 'खाते समय TV देखना ठीक है? शोध और सुझाव',
+    'mindful-eating-kya-hai-dhyan-se-khane-ke-7-tarike.html': 'Mindful Eating क्या है? 7 आसान तरीके',
+    'mobile-dekhte-hue-khane-se-motapa-badhta-hai-kya.html': 'मोबाइल देखते हुए खाना और मोटापा: शोध',
+    'mobile-dekhte-hue-khane-se-pachan-gas-bloating.html': 'मोबाइल देखते हुए खाना: क्या गैस और अपच होती है?'
+  };
+  for (const [file, title] of Object.entries(TITLES)) {
+    if (!fs.existsSync(path.join(ROOT, file))) continue;
+    const before = read(file);
+    const after = before.replace(/<title>[\s\S]*?<\/title>/, () => `<title>${title} | ManthanBites</title>`);
+    if (after !== before) { fs.writeFileSync(path.join(ROOT, file), after); console.log(`${file}: title chhota kiya`); }
+  }
+} catch (e) { console.log('titles skip:', e.message); }
