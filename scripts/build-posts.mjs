@@ -289,8 +289,14 @@ try {
   for (const [a, b] of PAIRS) {
     for (const [[file], [other, label]] of [[a, b], [b, a]]) {
       if (!exists(file) || !exists(other)) continue;
-      const before = read(file);
-      if (before.includes('<!-- mb-related -->')) continue;
+      const original = read(file);
+      // pehle purana box hatao; partner ka link page me pehle se ho to naya box mat lagao
+      const before = original.replace(/<!-- mb-related -->[\s\S]*?<\/aside>\n?/g, '');
+      if (before.includes(`href="${other}"`)) {
+        if (before !== original) fs.writeFileSync(path.join(ROOT, file), before);
+        continue;
+      }
+      if (original.includes('<!-- mb-related -->')) continue;
       const box = `<!-- mb-related --><aside style="margin:32px 0;padding:18px 20px;border-left:4px solid #d8bd8e;border-radius:12px;background:rgba(216,189,142,.14)">` +
         `<strong>यह भी पढ़ें:</strong> <a href="${other}">${label}</a></aside>\n`;
       const tag = before.includes('</article>') ? '</article>' : '</main>';
