@@ -182,3 +182,68 @@ try {
   if (old !== xml) { fs.writeFileSync(path.join(ROOT, 'sitemap.xml'), xml); console.log(`sitemap.xml: ${pages.length} URL, update ho gaya`); }
   else console.log('sitemap.xml: koi badlav nahi');
 } catch (e) { console.log('sitemap skip:', e.message); }
+
+// ===== Static cards: naye lekh seedhe index.html aur articles.html ke code me likhna =====
+// (taaki Google aur dusre bots ko JavaScript ke bina bhi sab lekh aur unke link dikhen)
+try {
+  const MONTHS = ['जनवरी', 'फ़रवरी', 'मार्च', 'अप्रैल', 'मई', 'जून', 'जुलाई', 'अगस्त', 'सितंबर', 'अक्टूबर', 'नवंबर', 'दिसंबर'];
+  const esc = (s) => String(s == null ? '' : s).replace(/[&<>"']/g, (c) =>
+    ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' })[c]);
+  const nice = (d) => {
+    const m = /^(\d{4})-(\d{2})-(\d{2})/.exec(d || '');
+    return m ? `${+m[3]} ${MONTHS[+m[2] - 1]} ${m[1]}` : '';
+  };
+  const img = (p) => p.image
+    ? `<img class="article-photo" src="${esc(p.image)}" alt="${esc(p.title)}" width="1200" height="675" loading="lazy" decoding="async">`
+    : '';
+  const body = (p, meta) => `<div class="article-body"><p class="article-meta">${meta}</p>` +
+    `<h3><a href="${esc(p.url)}">${esc(p.title)}</a></h3><p>${esc(p.description)}</p>` +
+    `<a class="read-link" href="${esc(p.url)}">लेख पढ़ें</a></div></article>`;
+  const homeCard = (p) => `<article class="article-card"><a class="article-art" href="${esc(p.url)}" aria-label="${esc(p.title)}" tabindex="-1">${img(p)}</a>` +
+    body(p, `<b class="mb-pill">${esc(p.category)}</b>` +
+      (p.date ? `<time datetime="${esc(p.date)}">${nice(p.date)}</time>` : '') + `<small>${p.minutes} मिनट</small>`);
+  const listCard = (p) => `<article class="article-card" data-keywords="${esc((p.category + ' ' + p.title).toLowerCase())}">` +
+    `<a class="article-art art-bite" href="${esc(p.url)}" aria-label="${esc(p.title)}"><span class="art-label">${esc(p.category)}</span>${img(p)}</a>` +
+    body(p, `${esc(p.category)} <span>•</span> ${p.minutes} मिनट में पढ़ें`);
+
+  // kisi <div id="..."> ke andar ka shuru aur ant dhoondhna
+  const inner = (html, id) => {
+    const open = new RegExp(`<div\\b[^>]*id="${id}"[^>]*>`).exec(html);
+    if (!open) return null;
+    const start = open.index + open[0].length;
+    const re = /<div\b|<\/div>/g;
+    re.lastIndex = start;
+    let depth = 1, m;
+    while ((m = re.exec(html))) {
+      depth += m[0] === '</div>' ? -1 : 1;
+      if (depth === 0) return { start, end: m.index };
+    }
+    return null;
+  };
+  const counts = (html) => html
+    .replace(/(<(\w+)[^>]*\sdata-posts-count[^>]*>)\d*(<\/\2>)/g, `$1${posts.length}$3`)
+    .replace(/\d+(?= सरल हिंदी लेख)/g, String(posts.length));
+  const save = (file, html, before) => {
+    if (html !== before) { fs.writeFileSync(path.join(ROOT, file), html); console.log(`${file}: cards update ho gaye`); }
+  };
+
+  if (posts.length) {
+    const home = read('index.html');
+    let h = home;
+    const g = inner(h, 'mb-latest-grid');
+    if (g) h = h.slice(0, g.start) + '\n' + posts.slice(0, 6).map(homeCard).join('\n') + '\n      ' + h.slice(g.end);
+    save('index.html', counts(h), home);
+
+    const list = read('articles.html');
+    let a = list.replace(/\n?<!-- mb-auto-start -->[\s\S]*?<!-- mb-auto-end -->/, '');
+    const g2 = inner(a, 'mb-article-grid');
+    if (g2) {
+      const current = a.slice(g2.start, g2.end);
+      const missing = posts.filter((p) => !current.includes(`href="${p.url}"`));
+      if (missing.length) {
+        a = a.slice(0, g2.start) + '\n<!-- mb-auto-start -->\n' + missing.map(listCard).join('\n') + '\n<!-- mb-auto-end -->' + a.slice(g2.start);
+      }
+    }
+    save('articles.html', counts(a), list);
+  }
+} catch (e) { console.log('static cards skip:', e.message); }
