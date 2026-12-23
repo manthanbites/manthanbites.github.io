@@ -349,3 +349,22 @@ try {
     }
   }
 } catch (e) { console.log('label checker link skip:', e.message); }
+
+// ===== Phone-Free Timer: homepage aur phone wale lekh se link =====
+try {
+  if (fs.existsSync(path.join(ROOT, 'phone-free-timer.html'))) {
+    const home = read('index.html');
+    if (!home.includes('href="phone-free-timer.html"')) {
+      const card = '<a class="topic-card" href="phone-free-timer.html">\n          <h3>⏱️ Phone-Free खाना Timer</h3>\n          <p>बिना स्क्रीन के आराम से खाना खाइए।</p>\n          <span class="card-link">अभी आज़माएँ</span>\n        </a>\n\n        ';
+      const next = home.replace('<a class="topic-card" href="thali-builder.html">', (m) => card + m);
+      if (next !== home) fs.writeFileSync(path.join(ROOT, 'index.html'), next);
+    }
+    const art = 'khana-khate-samay-phone-dekhne-ki-aadat-kaise-chhodein.html';
+    const before = read(art);
+    const i = before.lastIndexOf(before.includes('</article>') ? '</article>' : '</main>');
+    if (!before.includes('href="phone-free-timer.html"') && i > 0) {
+      const box = '<p><strong>आज ही आज़माएँ:</strong> <a href="phone-free-timer.html">Phone-Free खाना Timer</a></p>\n';
+      fs.writeFileSync(path.join(ROOT, art), before.slice(0, i) + box + before.slice(i));
+    }
+  }
+} catch (e) { console.log('timer link skip:', e.message); }
