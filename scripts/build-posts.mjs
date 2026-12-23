@@ -454,3 +454,15 @@ try {
     }
   }
 } catch (e) { console.log('tools section skip:', e.message); }
+
+// ===== Homepage safai: dohrav hatana aur Tools ki sahi ginti =====
+try {
+  const home = read('index.html');
+  let h = home
+    .replace(/[ \t]*<!-- WOW: aaj ki aadat -->\s*<section class="container">\s*<div class="wow-habit">[\s\S]*?<\/section>\n?/, '')
+    .replace(/[ \t]*<!-- QUIZ BAND -->\s*<section class="container">\s*<div class="mb-quiz-band">[\s\S]*?<\/section>\n?/, '')
+    .replace(/[ \t]*<div class="t-stats"[^>]*>(?:\s*<div class="t-stat">[\s\S]*?<\/div>)+\s*<\/div>\n?/, '');
+  const n = (h.match(/class="mbt-c[ "]/g) || []).length;
+  if (n) h = h.replace(/<b data-count="\d+">\d+<\/b>(<span>मुफ्त Tools<\/span>)/, `<b data-count="${n}">${n}</b>$1`);
+  if (h !== home) { fs.writeFileSync(path.join(ROOT, 'index.html'), h); console.log('index.html: safai ho gayi'); }
+} catch (e) { console.log('cleanup skip:', e.message); }
