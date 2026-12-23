@@ -1,0 +1,127 @@
+<!doctype html><html lang="hi-IN"><head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-V0XY1V5QNM"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-V0XY1V5QNM');
+</script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>नींद की आदत Checker | ManthanBites</title><meta name="description" content="सोने, जागने और रात के खाने का समय डालिए और अपनी नींद की आदत समझिए।"><meta property="og:type" content="website"><meta property="og:title" content="नींद की आदत Checker | ManthanBites"><meta property="og:description" content="सोने, जागने और रात के खाने का समय डालिए और अपनी नींद की आदत समझिए।"><meta property="og:url" content="https://manthanbites.github.io/sleep-habit-checker.html"><meta property="og:image" content="https://manthanbites.github.io/assets/img/og-image.png"><meta name="twitter:card" content="summary_large_image"><link rel="canonical" href="https://manthanbites.github.io/sleep-habit-checker.html"><meta name="theme-color" content="#173f35"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/css/style.css"><link rel="stylesheet" href="assets/css/hindi-fix.css"><link rel="stylesheet" href="engage.css">  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/shell-v2.css?v=1">
+  <link rel="stylesheet" href="assets/css/inner-v2.css?v=1">
+  <link rel="stylesheet" href="assets/css/tools-v2.css?v=1">
+
+<style>
+.lc{max-width:600px;margin:32px auto;padding:0 18px}.lc label{display:block;font-weight:700;margin:16px 0 6px}
+.lc input{box-sizing:border-box;width:100%;font:inherit;font-size:18px;padding:13px;border:1.5px solid #b9c4bd;border-radius:10px;background:#fff;color:#173f35}
+.lc button,.lc .wa{font:inherit;font-weight:700;border:0;border-radius:999px;padding:13px 24px;margin:18px 8px 0 0;background:#173f35;color:#fff;cursor:pointer;display:inline-block;text-decoration:none}
+#out{margin-top:20px;padding:20px;border-radius:14px;background:#f3ece1;color:#173f35}#spoons{font-size:30px;letter-spacing:3px;line-height:1.5}
+</style>
+</head>
+<body><a class="skip-link" href="#main">मुख्य सामग्री पर जाएँ</a>
+<header class="site-header"><div class="container nav-wrap"><a class="brand" href="index.html" aria-label="ManthanBites होम"><span class="brand-mark">M</span><span>Manthan<span class="brand-accent">Bites</span><small>HEALTH • HABITS • HARMONY</small></span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="मेन्यू खोलें"><span></span><span></span><span></span></button><nav id="primary-nav" class="nav-links" aria-label="मुख्य Navigation">
+        <a href="articles.html">सभी लेख</a>
+        <a href="index.html#tools">मुफ्त Tools</a>
+        <a href="index.html#approach">हमारा तरीका</a>
+        <a href="index.html#community">समुदाय</a>
+        <a class="nav-cta" href="index.html#program">मुफ्त Program</a>
+      </nav></div></header>
+<main id="main" class="tool-main"><div class="lc">
+<h1>नींद की आदत Checker</h1>
+<p>आम तौर पर बीती रातें कैसी रहती हैं, वह भरिए। यह 18 से 60 साल के लोगों के लिए है।</p>
+<label for="d">रात का खाना कब खत्म होता है?</label><input id="d" type="time">
+<label for="b">सोने कब जाते हैं?</label><input id="b" type="time">
+<label for="w">सुबह कब जागते हैं?</label><input id="w" type="time">
+<button type="button" id="go">जाँचें</button>
+<div id="out" aria-live="polite" hidden><h2 id="res"></h2><p id="sl"></p><p id="gap"></p></div>
+<p>7 घंटे या ज़्यादा नींद की सलाह वयस्कों के लिए दी जाती है, और भारी खाना सोने से 2–3 घंटे पहले खत्म करने की। अगर पूरी नींद के बाद भी थकान रहे, ज़ोर के खर्राटे हों या अक्सर नींद न आए, तो डॉक्टर से मिलें। रात की shift में काम करने वालों के लिए सलाह अलग हो सकती है।</p>
+<p><a href="habit-tracker.html">Habit Tracker भी आज़माएँ</a></p>
+</div></main>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+function min(id){var p=$(id).value.split(':');return p.length<2?null:p[0]*60+ +p[1];}
+function gapm(a,b){return (b-a+1440)%1440;}
+function txt(m){return Math.floor(m/60)+' घंटे'+(m%60?' '+(m%60)+' मिनट':'');}
+$('go').onclick=function(){
+  var d=min('d'),b=min('b'),w=min('w');$('out').hidden=false;$('sl').textContent=$('gap').textContent='';
+  if(d===null||b===null||w===null){$('res').textContent='तीनों समय भरें';return;}
+  var s=gapm(b,w),g=gapm(d,b);
+  if(s<120||s>960||g>720){$('res').textContent='समय दोबारा जाँचें';$('sl').textContent='AM और PM सही चुना है, यह देख लें।';return;}
+  $('res').textContent='बिस्तर में समय: '+txt(s);
+  $('sl').textContent=s>=420?'7 घंटे या ज़्यादा का समय है। असली नींद इससे थोड़ी कम हो सकती है।':'यह 7 घंटे से कम है। सोने का समय 15–30 मिनट पहले करके शुरुआत कर सकते हैं।';
+  $('gap').textContent='खाने और सोने के बीच: '+txt(g)+'। '+(g>=120?'यह अंतर ठीक है।':'कोशिश करें कि खाना सोने से कम से कम 2 घंटे पहले हो जाए।');
+};
+})();
+</script>
+<footer class="site-footer">
+
+  <div class="container footer-main">
+
+    <div class="footer-brand">
+
+      <a class="brand brand-footer" href="index.html">
+        <span class="brand-mark">M</span>
+        <span>
+          Manthan<span class="brand-accent">Bites</span>
+          <small>HEALTH • HABITS • HARMONY</small>
+        </span>
+      </a>
+
+      <p>
+        रोज़मर्रा के बेहतर विकल्पों के लिए Nutrition से जुड़ी सरल और उपयोगी जानकारी।
+      </p>
+
+    </div>
+
+
+    <div class="footer-col">
+
+      <h4>जानें</h4>
+      <a href="articles.html">सभी लेख</a>
+      <a href="index.html#tools">मुफ्त Tools</a>
+      <a href="index.html#program">मुफ्त Program</a>
+
+    </div>
+
+
+    <div class="footer-col">
+
+      <h4>भरोसा</h4>
+      <a href="author.html">लेखक</a>
+      <a href="editorial-policy.html">संपादकीय नीति</a>
+      <a href="references.html">संदर्भ</a>
+
+    </div>
+
+
+    <div class="footer-col">
+
+      <h4>जानकारी</h4>
+      <a href="disclaimer.html">स्वास्थ्य अस्वीकरण</a>
+      <a href="contact.html">संपर्क</a>
+      <a href="privacy.html">गोपनीयता नीति</a>
+
+    </div>
+
+  </div>
+
+
+  <div class="container footer-bottom">
+
+    <span>© 2026 ManthanBites. सर्वाधिकार सुरक्षित।</span>
+
+    <span>जिज्ञासा से सीखें, संतुलन से जिएँ।</span>
+
+  </div>
+
+
+  <div class="container footer-disclaimer">
+
+    इस वेबसाइट की सामग्री केवल सामान्य शैक्षिक जानकारी के लिए है। यह किसी व्यक्तिगत मेडिकल या डाइट सलाह का विकल्प नहीं है।
+
+  </div>
+
+</footer>
+<script src="assets/js/main.js" defer></script></body></html>
