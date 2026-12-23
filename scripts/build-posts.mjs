@@ -392,3 +392,65 @@ try {
     }
   }
 } catch (e) { console.log('protein link skip:', e.message); }
+
+// ===== Premium Tools section (homepage) =====
+try {
+  const I = {
+    gauge: '<path d="M4 17a8 8 0 1 1 16 0"/><path d="M12 17l4-5"/>',
+    plate: '<circle cx="12" cy="12" r="9"/><circle cx="12" cy="12" r="5"/><path d="M12 7v10"/>',
+    pack: '<path d="M7 3h10l-1 4 2 14H6L8 7z"/><path d="M9.5 12h5M9.5 16h5"/>',
+    timer: '<circle cx="12" cy="13" r="8"/><path d="M12 9v4l3 2M9 2h6"/>',
+    tape: '<rect x="3" y="8" width="18" height="8" rx="2"/><path d="M7 8v3M11 8v4M15 8v3M18 8v4"/>',
+    moon: '<path d="M20 14.5A8.5 8.5 0 1 1 9.5 4a7 7 0 0 0 10.5 10.5z"/>',
+    bean: '<path d="M8 4c6-2 13 4 11 11s-10 7-10 2 1-4-2-6-3-6 1-7z"/>',
+    quiz: '<circle cx="12" cy="12" r="9"/><path d="M9.5 9.5a2.5 2.5 0 1 1 3.5 2.3c-.7.3-1 .9-1 1.7M12 17h.01"/>',
+    check: '<path d="M4 7l2 2 4-4M13 7h7M4 16l2 2 4-4M13 16h7"/>',
+    cal: '<rect x="4" y="5" width="16" height="16" rx="2"/><path d="M8 3v4M16 3v4M4 10h16M9 15l2 2 4-4"/>',
+    chart: '<path d="M5 20V12M12 20V5M19 20v-5M3 20h18"/>'
+  };
+  const TOOLS = [
+    ['bmi-calculator', 'gauge', 'BMI कैलकुलेटर', 'भारतीय मानकों से अपना BMI जानें।'],
+    ['waist-height-calculator', 'tape', 'कमर–लंबाई Ratio', 'पेट के आसपास की चर्बी का अंदाज़ा।'],
+    ['thali-builder', 'plate', 'अपनी थाली बनाइए', 'देखें थाली में क्या जोड़ सकते हैं।'],
+    ['protein-counter', 'bean', 'Protein गिनती', 'आज के खाने का अंदाज़न Protein।'],
+    ['label-checker', 'pack', 'चीनी Label Checker', 'पैकेट में कितने चम्मच चीनी है।'],
+    ['phone-free-timer', 'timer', 'Phone-Free खाना Timer', 'बिना स्क्रीन के आराम से खाइए।'],
+    ['mindful-eating-quiz', 'quiz', 'Mindful Eating क्विज़', '10 सवालों में अपनी आदत समझें।'],
+    ['sleep-habit-checker', 'moon', 'नींद की आदत Checker', 'नींद और रात के खाने का अंतर जाँचें।'],
+    ['habit-tracker', 'check', 'Habit Tracker', 'रोज़ की आदतों पर टिक लगाएँ।'],
+    ['7-day-healthy-habits-challenge', 'cal', '7 दिन का Challenge', 'एक हफ़्ता, 7 छोटी आदतें।'],
+    ['dashboard', 'chart', 'मेरा Wellness Dashboard', 'अपने लक्ष्य और साप्ताहिक प्रगति एक जगह देखें।']
+  ];
+  const icon = (k) => `<span class="mbt-i"><svg viewBox="0 0 24 24" aria-hidden="true">${I[k]}</svg></span>`;
+  const cards = TOOLS.filter(([f]) => fs.existsSync(path.join(ROOT, f + '.html'))).map(([f, k, t, d]) =>
+    `<a class="mbt-c${f === 'dashboard' ? ' mbt-wide' : ''}" href="${f}.html">${icon(k)}<span class="mbt-t"><strong>${t}</strong><small>${d}</small></span><span class="mbt-go">खोलें</span></a>`);
+  const css = `<style>
+.mbt{display:flex;flex-wrap:wrap;justify-content:center;gap:16px}
+.mbt-c{flex:0 0 calc((100% - 64px)/5);box-sizing:border-box;display:flex;flex-direction:column;gap:14px;padding:22px 18px 18px;border-radius:18px;background:#fff;border:1px solid #e6dfcf;color:#173f35;text-decoration:none;transition:border-color .2s,box-shadow .2s}
+.mbt-c:hover,.mbt-c:focus-visible{border-color:#c99a3b;box-shadow:0 14px 30px -18px rgba(23,63,53,.45)}
+.mbt-c:focus-visible{outline:3px solid #e5a823;outline-offset:2px}
+.mbt-i{flex:none;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:#173f35;box-shadow:0 0 0 4px #fff,0 0 0 5px #d8bd8e;margin:4px}
+.mbt-i svg{width:28px;height:28px;fill:none;stroke:#f3d79a;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round}
+.mbt-t{flex:1;display:flex;flex-direction:column;gap:6px}.mbt-t strong{font-size:17px;line-height:1.4}.mbt-t small{font-size:14px;line-height:1.6;color:#5d6d66}
+.mbt-go{font-size:14px;font-weight:700;color:#8a6410;border-top:1px solid #eee7d8;padding-top:12px}
+.mbt-c.mbt-wide{flex-basis:100%;flex-direction:row;align-items:center;background:#173f35;border-color:#173f35;color:#fff;padding:22px 26px}
+.mbt-wide .mbt-i{background:#f3d79a;box-shadow:none}.mbt-wide .mbt-i svg{stroke:#173f35}.mbt-wide small{color:#d5e2dc}.mbt-wide .mbt-go{color:#f3d79a;border:0;padding:0}
+:root[data-theme="dark"] .mbt-c,[data-theme="dark"] .mbt-c{background:#132b24;border-color:#2c473e;color:#f1ede2}
+[data-theme="dark"] .mbt-c small{color:#b7c8c0}[data-theme="dark"] .mbt-go{color:#f3d79a;border-color:#2c473e}[data-theme="dark"] .mbt-i{box-shadow:0 0 0 4px #132b24,0 0 0 5px #8d7444}
+@media(max-width:1000px){.mbt-c{flex-basis:calc((100% - 32px)/3)}}
+@media(max-width:700px){.mbt{gap:12px}.mbt-c{flex-basis:calc((100% - 12px)/2);padding:16px 14px;gap:10px}.mbt-t strong{font-size:15px}.mbt-t small{font-size:13px}.mbt-c.mbt-wide{flex-direction:column;align-items:flex-start}}
+</style>`;
+  const home = read('index.html');
+  const open = /<div class="(?:topic-grid tools-grid|mbt tools-grid|mbt)">/.exec(home);
+  if (open) {
+    const re = /<div\b|<\/div>/g;
+    re.lastIndex = open.index + open[0].length;
+    let depth = 1, m;
+    while (depth && (m = re.exec(home))) depth += m[0] === '</div>' ? -1 : 1;
+    if (!depth) {
+      const before = home.slice(0, open.index).replace(/<!-- mbt-css -->[\s\S]*?<!-- \/mbt-css -->\n?/, '');
+      const next = before + `<!-- mbt-css -->${css}<!-- /mbt-css -->\n<div class="mbt">\n${cards.join('\n')}\n</div>` + home.slice(re.lastIndex);
+      if (next !== home) fs.writeFileSync(path.join(ROOT, 'index.html'), next);
+    }
+  }
+} catch (e) { console.log('tools section skip:', e.message); }
