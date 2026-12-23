@@ -276,7 +276,7 @@ Caption: शाकाहारी भोजन में Protein कैसे �
 
 ---
 
-## बच्चों को खाना खिलाते समय मोबाइल देने के नुकसान और 7 आसान विकल्प
+## बच्चों को मोबाइल दिखाकर खाना खिलाने के नुकसान और 7 उपाय
 
 Link: https://manthanbites.github.io/bachchon-ko-khana-khilate-samay-mobile-dene-ke-nuksan.html
 Category: सेहत | Date: 2026-12-16
@@ -284,9 +284,9 @@ Category: सेहत | Date: 2026-12-16
 ### 1) WhatsApp Channel message
 
 ```
-📖 नया लेख: बच्चों को खाना खिलाते समय मोबाइल देने के नुकसान और 7 आसान विकल्प
+📖 नया लेख: बच्चों को मोबाइल दिखाकर खाना खिलाने के नुकसान और 7 उपाय
 
-बच्चों को खाना खिलाते समय मोबाइल देना कितना ठीक है? जानिए विशेषज्ञ क्या सलाह देते हैं, संभावित नुकसान क्या हैं और मोबाइल के बिना बच्चे को खिलाने के 7 आसान तरीक…
+बच्चा मोबाइल के बिना खाना नहीं खाता? जानें मोबाइल दिखाकर खिलाने के संभावित नुकसान और बिना डाँटे आदत बदलने के 7 आसान उपाय।
 
 इसमें पढ़ें:
 • 1. माता-पिता बच्चे को मोबाइल क्यों दे देते हैं?
@@ -302,21 +302,21 @@ https://whatsapp.com/channel/0029Vb9auDaGehEKg9tXzT3p
 ### 2) Pinterest
 
 ```
-Title: बच्चों को खाना खिलाते समय मोबाइल देने के नुकसान और 7 आसान विकल्प
-Description: बच्चों को खाना खिलाते समय मोबाइल देना कितना ठीक है? जानिए विशेषज्ञ क्या सलाह देते हैं, संभावित नुकसान क्या हैं और मोबाइल के बिना बच्चे को खिलाने के 7 आसान तरीके। #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+Title: बच्चों को मोबाइल दिखाकर खाना खिलाने के नुकसान और 7 उपाय
+Description: बच्चा मोबाइल के बिना खाना नहीं खाता? जानें मोबाइल दिखाकर खिलाने के संभावित नुकसान और बिना डाँटे आदत बदलने के 7 आसान उपाय। #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
 Link: https://manthanbites.github.io/bachchon-ko-khana-khilate-samay-mobile-dene-ke-nuksan.html
 ```
 
 ### 3) YouTube Short / Reel ka hook aur points
 
 ```
-Hook (pehli line): बच्चों को खाना खिलाते समय मोबाइल देने के नुकसान और 7 आसान विकल्प
+Hook (pehli line): बच्चों को मोबाइल दिखाकर खाना खिलाने के नुकसान और 7 उपाय
 Points:
 1. 1. माता-पिता बच्चे को मोबाइल क्यों दे देते हैं?
 2. 2. विशेषज्ञ क्या सलाह देते हैं?
 3. 3. खाने के समय मोबाइल देने के संभावित नुकसान
 Aakhri line: पूरा लेख पढ़ने के लिए link description में है।
-Caption: बच्चों को खाना खिलाते समय मोबाइल देने के नुकसान और 7 आसान विकल्प #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+Caption: बच्चों को मोबाइल दिखाकर खाना खिलाने के नुकसान और 7 उपाय #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
 ```
 
 ---
@@ -366,7 +366,7 @@ Caption: खाना खाते समय फोन देखने की �
 
 ---
 
-## खाना खाते समय टीवी देखना ठीक है या नहीं? शोध और आसान सुझाव
+## खाना खाते समय TV देखना चाहिए या नहीं? जानें असर
 
 Link: https://manthanbites.github.io/khana-khate-samay-tv-dekhna-theek-hai-ya-nahi.html
 Category: रोज़ की आदत | Date: 2026-12-16
@@ -374,9 +374,9 @@ Category: रोज़ की आदत | Date: 2026-12-16
 ### 1) WhatsApp Channel message
 
 ```
-📖 नया लेख: खाना खाते समय टीवी देखना ठीक है या नहीं? शोध और आसान सुझाव
+📖 नया लेख: खाना खाते समय TV देखना चाहिए या नहीं? जानें असर
 
-खाना खाते समय टीवी देखना ठीक है या नहीं? जानिए शोध क्या कहता है, टीवी और मोबाइल में क्या फ़र्क है और टीवी के बिना खाने की आदत बनाने के आसान तरीके।
+खाना खाते समय TV देखना चाहिए या नहीं? जानें खाने की मात्रा पर असर, TV और मोबाइल का फ़र्क और आदत बदलने के आसान तरीके।
 
 इसमें पढ़ें:
 • 1. सीधा जवाब
@@ -392,21 +392,21 @@ https://whatsapp.com/channel/0029Vb9auDaGehEKg9tXzT3p
 ### 2) Pinterest
 
 ```
-Title: खाना खाते समय टीवी देखना ठीक है या नहीं? शोध और आसान सुझाव
-Description: खाना खाते समय टीवी देखना ठीक है या नहीं? जानिए शोध क्या कहता है, टीवी और मोबाइल में क्या फ़र्क है और टीवी के बिना खाने की आदत बनाने के आसान तरीके। #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+Title: खाना खाते समय TV देखना चाहिए या नहीं? जानें असर
+Description: खाना खाते समय TV देखना चाहिए या नहीं? जानें खाने की मात्रा पर असर, TV और मोबाइल का फ़र्क और आदत बदलने के आसान तरीके। #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
 Link: https://manthanbites.github.io/khana-khate-samay-tv-dekhna-theek-hai-ya-nahi.html
 ```
 
 ### 3) YouTube Short / Reel ka hook aur points
 
 ```
-Hook (pehli line): खाना खाते समय टीवी देखना ठीक है या नहीं? शोध और आसान सुझाव
+Hook (pehli line): खाना खाते समय TV देखना चाहिए या नहीं? जानें असर
 Points:
 1. 1. सीधा जवाब
 2. 2. शोध क्या कहता है?
 3. 3. टीवी और मोबाइल में क्या फ़र्क है?
 Aakhri line: पूरा लेख पढ़ने के लिए link description में है।
-Caption: खाना खाते समय टीवी देखना ठीक है या नहीं? शोध और आसान सुझाव #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+Caption: खाना खाते समय TV देखना चाहिए या नहीं? जानें असर #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
 ```
 
 ---
@@ -501,7 +501,7 @@ Caption: मोबाइल देखते हुए खाने से मो
 
 ---
 
-## मोबाइल देखते हुए खाने से गैस, पेट फूलना या अपच होता है क्या?
+## मोबाइल देखते हुए खाने से गैस और अपच? जानें सच
 
 Link: https://manthanbites.github.io/mobile-dekhte-hue-khane-se-pachan-gas-bloating.html
 Category: पाचन और Gut | Date: 2026-12-16
@@ -509,9 +509,9 @@ Category: पाचन और Gut | Date: 2026-12-16
 ### 1) WhatsApp Channel message
 
 ```
-📖 नया लेख: मोबाइल देखते हुए खाने से गैस, पेट फूलना या अपच होता है क्या?
+📖 नया लेख: मोबाइल देखते हुए खाने से गैस और अपच? जानें सच
 
-क्या मोबाइल देखते हुए खाने से गैस, पेट फूलना या अपच होता है? जानिए क्या पक्का है और क्या नहीं, निगली गई हवा का रोल, और खाने के बाद आराम पाने के आसान तरीके।
+क्या मोबाइल देखते हुए खाने से गैस, अपच या पेट फूलता है? जानें क्या पक्का है, क्या नहीं, और आराम पाने के आसान तरीके।
 
 इसमें पढ़ें:
 • 1. सीधा जवाब
@@ -527,21 +527,21 @@ https://whatsapp.com/channel/0029Vb9auDaGehEKg9tXzT3p
 ### 2) Pinterest
 
 ```
-Title: मोबाइल देखते हुए खाने से गैस, पेट फूलना या अपच होता है क्या?
-Description: क्या मोबाइल देखते हुए खाने से गैस, पेट फूलना या अपच होता है? जानिए क्या पक्का है और क्या नहीं, निगली गई हवा का रोल, और खाने के बाद आराम पाने के आसान तरीके। #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+Title: मोबाइल देखते हुए खाने से गैस और अपच? जानें सच
+Description: क्या मोबाइल देखते हुए खाने से गैस, अपच या पेट फूलता है? जानें क्या पक्का है, क्या नहीं, और आराम पाने के आसान तरीके। #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
 Link: https://manthanbites.github.io/mobile-dekhte-hue-khane-se-pachan-gas-bloating.html
 ```
 
 ### 3) YouTube Short / Reel ka hook aur points
 
 ```
-Hook (pehli line): मोबाइल देखते हुए खाने से गैस, पेट फूलना या अपच होता है क्या?
+Hook (pehli line): मोबाइल देखते हुए खाने से गैस और अपच? जानें सच
 Points:
 1. 1. सीधा जवाब
 2. 2. निगली हुई हवा: गैस और डकार की आम वजह
 3. 3. मोबाइल देखने का इससे क्या संबंध हो सकता है?
 Aakhri line: पूरा लेख पढ़ने के लिए link description में है।
-Caption: मोबाइल देखते हुए खाने से गैस, पेट फूलना या अपच होता है क्या? #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+Caption: मोबाइल देखते हुए खाने से गैस और अपच? जानें सच #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
 ```
 
 ---
@@ -636,7 +636,7 @@ Caption: संतुलित भारतीय थाली कैसे ब�
 
 ---
 
-## खाना खाते समय मोबाइल देखने से क्या होता है?
+## खाना खाते समय मोबाइल देखना चाहिए या नहीं? क्या होता है
 
 Link: https://manthanbites.github.io/khana-khate-samay-mobile-dekhne-se-kya-hota-hai.html
 Category: सेहत | Date: 2026-12-11
@@ -644,9 +644,9 @@ Category: सेहत | Date: 2026-12-11
 ### 1) WhatsApp Channel message
 
 ```
-📖 नया लेख: खाना खाते समय मोबाइल देखने से क्या होता है?
+📖 नया लेख: खाना खाते समय मोबाइल देखना चाहिए या नहीं? क्या होता है
 
-खाना खाते समय मोबाइल देखने से क्या होता है? जानिए शोध क्या कहता है: ध्यान बँटने पर ज़्यादा खाने की संभावना, अगले भोजन पर असर और मोबाइल-फ्री खाने के 6 आसान तरीक…
+खाना खाते समय मोबाइल देखना चाहिए या नहीं? जानें इससे क्या होता है, शोध क्या कहता है और बिना मोबाइल खाने के 6 आसान तरीके।
 
 इसमें पढ़ें:
 • 1. शोध क्या कहता है?
@@ -662,21 +662,21 @@ https://whatsapp.com/channel/0029Vb9auDaGehEKg9tXzT3p
 ### 2) Pinterest
 
 ```
-Title: खाना खाते समय मोबाइल देखने से क्या होता है?
-Description: खाना खाते समय मोबाइल देखने से क्या होता है? जानिए शोध क्या कहता है: ध्यान बँटने पर ज़्यादा खाने की संभावना, अगले भोजन पर असर और मोबाइल-फ्री खाने के 6 आसान तरीके। #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+Title: खाना खाते समय मोबाइल देखना चाहिए या नहीं? क्या होता है
+Description: खाना खाते समय मोबाइल देखना चाहिए या नहीं? जानें इससे क्या होता है, शोध क्या कहता है और बिना मोबाइल खाने के 6 आसान तरीके। #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
 Link: https://manthanbites.github.io/khana-khate-samay-mobile-dekhne-se-kya-hota-hai.html
 ```
 
 ### 3) YouTube Short / Reel ka hook aur points
 
 ```
-Hook (pehli line): खाना खाते समय मोबाइल देखने से क्या होता है?
+Hook (pehli line): खाना खाते समय मोबाइल देखना चाहिए या नहीं? क्या होता है
 Points:
 1. 1. शोध क्या कहता है?
 2. 2. मोबाइल देखकर खाने से असल में क्या होता है?
 3. 3. इस शोध की सीमाएँ
 Aakhri line: पूरा लेख पढ़ने के लिए link description में है।
-Caption: खाना खाते समय मोबाइल देखने से क्या होता है? #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+Caption: खाना खाते समय मोबाइल देखना चाहिए या नहीं? क्या होता है #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
 ```
 
 ---
