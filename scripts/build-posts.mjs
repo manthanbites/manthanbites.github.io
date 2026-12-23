@@ -380,3 +380,15 @@ try {
     }
   }
 } catch (e) { console.log('waist link skip:', e.message); }
+
+// ===== Protein Ginti: homepage card =====
+try {
+  if (fs.existsSync(path.join(ROOT, 'protein-counter.html'))) {
+    const home = read('index.html');
+    if (!home.includes('href="protein-counter.html"')) {
+      const card = '<a class="topic-card" href="protein-counter.html">\n          <h3>🫘 Protein गिनती</h3>\n          <p>आज के खाने में अंदाज़न Protein देखें।</p>\n          <span class="card-link">अभी आज़माएँ</span>\n        </a>\n\n        ';
+      const next = home.replace('<a class="topic-card" href="thali-builder.html">', (m) => card + m);
+      if (next !== home) fs.writeFileSync(path.join(ROOT, 'index.html'), next);
+    }
+  }
+} catch (e) { console.log('protein link skip:', e.message); }
