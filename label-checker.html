@@ -1,0 +1,127 @@
+<!doctype html><html lang="hi-IN"><head>
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-V0XY1V5QNM"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+  gtag('config', 'G-V0XY1V5QNM');
+</script>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>Sugar Label Checker: पैकेट में कितने चम्मच चीनी? | ManthanBites</title><meta name="description" content="पैकेट पर लिखे Sugar के ग्राम डालिए और देखिए कि आपने लगभग कितने चम्मच चीनी ली।"><meta property="og:type" content="website"><meta property="og:title" content="Sugar Label Checker: पैकेट में कितने चम्मच चीनी? | ManthanBites"><meta property="og:description" content="पैकेट पर लिखे Sugar के ग्राम डालिए और देखिए कि आपने लगभग कितने चम्मच चीनी ली।"><meta property="og:url" content="https://manthanbites.github.io/label-checker.html"><meta property="og:image" content="https://manthanbites.github.io/assets/img/og-image.png"><meta name="twitter:card" content="summary_large_image"><link rel="canonical" href="https://manthanbites.github.io/label-checker.html"><meta name="theme-color" content="#173f35"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+Devanagari:wght@400;500;600;700;800&display=swap" rel="stylesheet"><link rel="stylesheet" href="assets/css/style.css"><link rel="stylesheet" href="assets/css/hindi-fix.css"><link rel="stylesheet" href="engage.css">  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;700&family=Noto+Sans+Devanagari:wght@400;500;600;700&family=Tiro+Devanagari+Hindi&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/shell-v2.css?v=1">
+  <link rel="stylesheet" href="assets/css/inner-v2.css?v=1">
+  <link rel="stylesheet" href="assets/css/tools-v2.css?v=1">
+
+<style>
+.lc{max-width:600px;margin:32px auto;padding:0 18px}.lc label{display:block;font-weight:700;margin:16px 0 6px}
+.lc input{box-sizing:border-box;width:100%;font:inherit;font-size:18px;padding:13px;border:1.5px solid #b9c4bd;border-radius:10px;background:#fff;color:#173f35}
+.lc button,.lc .wa{font:inherit;font-weight:700;border:0;border-radius:999px;padding:13px 24px;margin:18px 8px 0 0;background:#173f35;color:#fff;cursor:pointer;display:inline-block;text-decoration:none}
+#out{margin-top:20px;padding:20px;border-radius:14px;background:#f3ece1;color:#173f35}#spoons{font-size:30px;letter-spacing:3px;line-height:1.5}
+</style>
+</head>
+<body><a class="skip-link" href="#main">मुख्य सामग्री पर जाएँ</a>
+<header class="site-header"><div class="container nav-wrap"><a class="brand" href="index.html" aria-label="ManthanBites होम"><span class="brand-mark">M</span><span>Manthan<span class="brand-accent">Bites</span><small>HEALTH • HABITS • HARMONY</small></span></a><button class="menu-toggle" type="button" aria-expanded="false" aria-controls="primary-nav" aria-label="मेन्यू खोलें"><span></span><span></span><span></span></button><nav id="primary-nav" class="nav-links" aria-label="मुख्य Navigation">
+        <a href="articles.html">सभी लेख</a>
+        <a href="index.html#tools">मुफ्त Tools</a>
+        <a href="index.html#approach">हमारा तरीका</a>
+        <a href="index.html#community">समुदाय</a>
+        <a class="nav-cta" href="index.html#program">मुफ्त Program</a>
+      </nav></div></header>
+<main id="main" class="tool-main"><div class="lc">
+<h1>पैकेट में कितने चम्मच चीनी?</h1>
+<p>पैकेट के पीछे Nutrition वाली तालिका देखिए। "Added Sugar" लिखा हो तो वही डालिए, वरना "Total Sugar" (इसमें दूध या फल की अपनी मिठास भी गिनी जाती है)।</p>
+<label for="s">100 g या 100 ml में Sugar (ग्राम)</label><input id="s" type="number" inputmode="decimal" min="0" max="100" step="any" placeholder="जैसे 22">
+<label for="q">आपने कितना खाया या पिया? (g या ml)</label><input id="q" type="number" inputmode="decimal" min="0" max="5000" step="any" placeholder="जैसे 75">
+<button type="button" id="go">चीनी गिनें</button>
+<div id="out" aria-live="polite" hidden><h2 id="res"></h2><div id="spoons" aria-hidden="true"></div><p id="note"></p><a class="wa" id="wa" target="_blank" rel="noopener">WhatsApp पर भेजें</a></div>
+<p>1 चम्मच = लगभग 4 ग्राम चीनी। ICMR-NIN 2024 दिन भर में Added Sugar लगभग 25 ग्राम तक सीमित रखने की सलाह देता है, और 2 साल से छोटे बच्चों को चीनी न देने की। डायबिटीज़ या किसी और बीमारी में अपने डॉक्टर या Dietitian की सलाह मानें।</p>
+<p><a href="packaged-food-label-kaise-padhein.html">पैकेट का Food Label कैसे पढ़ें?</a></p>
+</div></main>
+<script>
+(function(){
+var $=function(i){return document.getElementById(i)};
+$('go').onclick=function(){
+  var s=parseFloat($('s').value),q=parseFloat($('q').value);
+  $('out').hidden=false;
+  var ok=s>=0&&s<=100&&q>0&&q<=5000;
+  $('wa').hidden=!ok;$('spoons').textContent='';
+  if(!ok){$('res').textContent='दोनों खाने सही भरें';$('note').textContent='Sugar 0 से 100 के बीच और मात्रा 1 से 5000 के बीच लिखें।';return;}
+  var g=s*q/100,c=g/4,f=function(n){return Math.round(n*10)/10};
+  var t='लगभग '+f(c)+' चम्मच चीनी ('+f(g)+' ग्राम)';
+  $('res').textContent=t;
+  $('spoons').textContent='🥄'.repeat(Math.min(Math.round(c),40));
+  $('note').textContent=g>25?'यह अकेली चीज़ 25 ग्राम से ज़्यादा है। अगर यह Added Sugar है, तो दिन की सीमा पार हो गई।':'यह 25 ग्राम का लगभग '+Math.round(g/25*100)+'% है। दिन की बाकी चीज़ों की चीनी भी जुड़ती है।';
+  $('wa').href='https://wa.me/?text='+encodeURIComponent('मैंने जाँचा: '+t+'। आप भी देखें: https://manthanbites.github.io/label-checker.html');
+};
+})();
+</script>
+<footer class="site-footer">
+
+  <div class="container footer-main">
+
+    <div class="footer-brand">
+
+      <a class="brand brand-footer" href="index.html">
+        <span class="brand-mark">M</span>
+        <span>
+          Manthan<span class="brand-accent">Bites</span>
+          <small>HEALTH • HABITS • HARMONY</small>
+        </span>
+      </a>
+
+      <p>
+        रोज़मर्रा के बेहतर विकल्पों के लिए Nutrition से जुड़ी सरल और उपयोगी जानकारी।
+      </p>
+
+    </div>
+
+
+    <div class="footer-col">
+
+      <h4>जानें</h4>
+      <a href="articles.html">सभी लेख</a>
+      <a href="index.html#tools">मुफ्त Tools</a>
+      <a href="index.html#program">मुफ्त Program</a>
+
+    </div>
+
+
+    <div class="footer-col">
+
+      <h4>भरोसा</h4>
+      <a href="author.html">लेखक</a>
+      <a href="editorial-policy.html">संपादकीय नीति</a>
+      <a href="references.html">संदर्भ</a>
+
+    </div>
+
+
+    <div class="footer-col">
+
+      <h4>जानकारी</h4>
+      <a href="disclaimer.html">स्वास्थ्य अस्वीकरण</a>
+      <a href="contact.html">संपर्क</a>
+      <a href="privacy.html">गोपनीयता नीति</a>
+
+    </div>
+
+  </div>
+
+
+  <div class="container footer-bottom">
+
+    <span>© 2026 ManthanBites. सर्वाधिकार सुरक्षित।</span>
+
+    <span>जिज्ञासा से सीखें, संतुलन से जिएँ।</span>
+
+  </div>
+
+
+  <div class="container footer-disclaimer">
+
+    इस वेबसाइट की सामग्री केवल सामान्य शैक्षिक जानकारी के लिए है। यह किसी व्यक्तिगत मेडिकल या डाइट सलाह का विकल्प नहीं है।
+
+  </div>
+
+</footer>
+<script src="assets/js/main.js" defer></script></body></html>
