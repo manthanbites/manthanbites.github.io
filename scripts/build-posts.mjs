@@ -368,3 +368,15 @@ try {
     }
   }
 } catch (e) { console.log('timer link skip:', e.message); }
+
+// ===== Kamar–Height Calculator: homepage card =====
+try {
+  if (fs.existsSync(path.join(ROOT, 'waist-height-calculator.html'))) {
+    const home = read('index.html');
+    if (!home.includes('href="waist-height-calculator.html"')) {
+      const card = '<a class="topic-card" href="waist-height-calculator.html">\n          <h3>📏 कमर–लंबाई Ratio</h3>\n          <p>पेट के आसपास की चर्बी का आसान अंदाज़ा।</p>\n          <span class="card-link">अभी आज़माएँ</span>\n        </a>\n\n        ';
+      const next = home.replace('<a class="topic-card" href="thali-builder.html">', (m) => card + m);
+      if (next !== home) fs.writeFileSync(path.join(ROOT, 'index.html'), next);
+    }
+  }
+} catch (e) { console.log('waist link skip:', e.message); }
