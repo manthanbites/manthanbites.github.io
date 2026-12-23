@@ -466,3 +466,16 @@ try {
   if (n) h = h.replace(/<b data-count="\d+">\d+<\/b>(<span>मुफ्त Tools<\/span>)/, `<b data-count="${n}">${n}</b>$1`);
   if (h !== home) { fs.writeFileSync(path.join(ROOT, 'index.html'), h); console.log('index.html: safai ho gayi'); }
 } catch (e) { console.log('cleanup skip:', e.message); }
+
+// ===== Homepage ke hisson ke beech ki khali jagah kam karna =====
+try {
+  const home = read('index.html');
+  if (!home.includes('id="mb-spacing"')) {
+    const css = `<style id="mb-spacing">
+body main>section.section,body main>section.mb-trust,body main>section.mb-reader-section,body main>section.feature-band{padding-top:48px!important;padding-bottom:48px!important;margin-top:0!important;margin-bottom:0!important}
+body main>section.mb-reader-section{padding-top:24px!important}
+@media(max-width:700px){body main>section.section,body main>section.mb-trust,body main>section.mb-reader-section,body main>section.feature-band{padding-top:30px!important;padding-bottom:30px!important}}
+</style>\n`;
+    fs.writeFileSync(path.join(ROOT, 'index.html'), home.replace('</body>', () => css + '</body>'));
+  }
+} catch (e) { console.log('spacing skip:', e.message); }
