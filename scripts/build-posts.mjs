@@ -330,3 +330,22 @@ try {
     if (after !== before) { fs.writeFileSync(path.join(ROOT, file), after); console.log(`${file}: title chhota kiya`); }
   }
 } catch (e) { console.log('titles skip:', e.message); }
+
+// ===== Label Checker: homepage aur label wale lekh se link =====
+try {
+  if (fs.existsSync(path.join(ROOT, 'label-checker.html'))) {
+    const home = read('index.html');
+    if (!home.includes('href="label-checker.html"')) {
+      const card = '<a class="topic-card" href="label-checker.html">\n          <h3>🥄 चीनी Label Checker</h3>\n          <p>पैकेट में कितने चम्मच चीनी है, पता करें।</p>\n          <span class="card-link">अभी आज़माएँ</span>\n        </a>\n\n        ';
+      const next = home.replace('<a class="topic-card" href="thali-builder.html">', (m) => card + m);
+      if (next !== home) fs.writeFileSync(path.join(ROOT, 'index.html'), next);
+    }
+    const art = 'packaged-food-label-kaise-padhein.html';
+    const before = read(art);
+    const i = before.lastIndexOf('</article>');
+    if (!before.includes('href="label-checker.html"') && i > 0) {
+      const box = '<p><strong>खुद जाँचें:</strong> <a href="label-checker.html">पैकेट में कितने चम्मच चीनी है?</a></p>\n';
+      fs.writeFileSync(path.join(ROOT, art), before.slice(0, i) + box + before.slice(i));
+    }
+  }
+} catch (e) { console.log('label checker link skip:', e.message); }
