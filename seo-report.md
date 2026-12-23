@@ -1,11 +1,13 @@
 # SEO Report (apne aap banti hai)
 
-Aakhri jaanch: 2026-12-23 | Pages: 46 | Articles: 29
+Aakhri jaanch: 2026-12-23 | Pages: 47 | Articles: 29
 
-## Sudhaar layak (4 pages)
+## Sudhaar layak (5 pages)
 
 - **protein-counter.html**
   - description 64 akshar (70-175 behtar)
+- **sleep-habit-checker.html**
+  - description 66 akshar (70-175 behtar)
 - **time-restricted-eating-research-kya-kehti-hai.html**
   - description 188 akshar (70-175 behtar)
   - sirf 2 articles/pages se link mila (kam se kam 3 chahiye)
