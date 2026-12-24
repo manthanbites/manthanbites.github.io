@@ -15,7 +15,7 @@ const decode = (s = '') => s.replace(/&amp;/g, '&').replace(/&quot;/g, '"').repl
 
 // Bharose layak sources (naya source jodna ho to yahan naam likh dein)
 const TRUSTED = [
-  'pubmed.ncbi.nlm.nih.gov', 'ncbi.nlm.nih.gov', 'nih.gov', 'who.int', 'cdc.gov', 'nhs.uk', 'bmj.com',
+  'pubmed.ncbi.nlm.nih.gov', 'ncbi.nlm.nih.gov', 'nih.gov', 'who.int', 'healthychildren.org', 'cdc.gov', 'nhs.uk', 'bmj.com',
   'thelancet.com', 'nature.com', 'jamanetwork.com', 'doi.org', 'mayoclinic.org', 'health.harvard.edu',
   'harvard.edu', 'sciencedirect.com', 'springer.com', 'wiley.com', 'frontiersin.org', 'nutrition.org',
   'heart.org', 'diabetes.org', 'cochranelibrary.com', 'plos.org', 'oup.com', 'tandfonline.com',
