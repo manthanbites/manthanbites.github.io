@@ -61,7 +61,7 @@ Category: NUTRITION • नया Research | Date: 2026-12-19
 ```
 📖 नया लेख: Time-Restricted Eating (TRE) क्या है? नया Research क्या कहता है?
 
-Time-Restricted Eating यानी तय समय में खाना क्या है? दिसंबर 2026 के Systematic Review के निष्कर्ष, उनकी सीमाएँ, सावधानियाँ और रोज़मर्रा की संतुलित आदतें सरल हि…
+Time-Restricted Eating (तय समय में खाना) क्या है? नए Systematic Review के निष्कर्ष, सीमाएँ और सावधानियाँ सरल हिंदी में जानें।
 
 इसमें पढ़ें:
 • 1. Time-Restricted Eating (TRE) क्या है?
@@ -78,7 +78,7 @@ https://whatsapp.com/channel/0029Vb9auDaGehEKg9tXzT3p
 
 ```
 Title: Time-Restricted Eating (TRE) क्या है? नया Research क्या कहता है?
-Description: Time-Restricted Eating यानी तय समय में खाना क्या है? दिसंबर 2026 के Systematic Review के निष्कर्ष, उनकी सीमाएँ, सावधानियाँ और रोज़मर्रा की संतुलित आदतें सरल हिंदी में जानें। #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+Description: Time-Restricted Eating (तय समय में खाना) क्या है? नए Systematic Review के निष्कर्ष, सीमाएँ और सावधानियाँ सरल हिंदी में जानें। #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
 Link: https://manthanbites.github.io/time-restricted-eating-research-kya-kehti-hai.html
 ```
 
@@ -591,7 +591,7 @@ Caption: नाश्ता छोड़ना सही या गलत? र�
 
 ---
 
-## संतुलित भारतीय थाली कैसे बनाएँ? रोज़ की आसान गाइड
+## संतुलित भारतीय थाली क्या है? 5 भोजन-समूह से थाली कैसे सजाएँ
 
 Link: https://manthanbites.github.io/santulit-bharatiya-thali-kaise-banayein.html
 Category: संतुलित पोषण | Date: 2026-12-12
@@ -599,7 +599,7 @@ Category: संतुलित पोषण | Date: 2026-12-12
 ### 1) WhatsApp Channel message
 
 ```
-📖 नया लेख: संतुलित भारतीय थाली कैसे बनाएँ? रोज़ की आसान गाइड
+📖 नया लेख: संतुलित भारतीय थाली क्या है? 5 भोजन-समूह से थाली कैसे सजाएँ
 
 संतुलित भारतीय थाली का मतलब क्या है? ICMR-NIN की “My Plate for the Day” के आधार पर रोटी, दाल, सब्ज़ी, सलाद और दही को आसानी से थाली में जोड़ने के तरीके जानें।
 
@@ -617,7 +617,7 @@ https://whatsapp.com/channel/0029Vb9auDaGehEKg9tXzT3p
 ### 2) Pinterest
 
 ```
-Title: संतुलित भारतीय थाली कैसे बनाएँ? रोज़ की आसान गाइड
+Title: संतुलित भारतीय थाली क्या है? 5 भोजन-समूह से थाली कैसे सजाएँ
 Description: संतुलित भारतीय थाली का मतलब क्या है? ICMR-NIN की “My Plate for the Day” के आधार पर रोटी, दाल, सब्ज़ी, सलाद और दही को आसानी से थाली में जोड़ने के तरीके जानें। #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
 Link: https://manthanbites.github.io/santulit-bharatiya-thali-kaise-banayein.html
 ```
@@ -625,13 +625,13 @@ Link: https://manthanbites.github.io/santulit-bharatiya-thali-kaise-banayein.htm
 ### 3) YouTube Short / Reel ka hook aur points
 
 ```
-Hook (pehli line): संतुलित भारतीय थाली कैसे बनाएँ? रोज़ की आसान गाइड
+Hook (pehli line): संतुलित भारतीय थाली क्या है? 5 भोजन-समूह से थाली कैसे सजाएँ
 Points:
 1. थाली “संतुलित” होने का मतलब क्या है?
 2. ICMR-NIN की “My Plate for the Day” क्या सुझाती है?
 3. रोज़ की थाली में पाँच समूह कैसे जोड़ें?
 Aakhri line: पूरा लेख पढ़ने के लिए link description में है।
-Caption: संतुलित भारतीय थाली कैसे बनाएँ? रोज़ की आसान गाइड #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+Caption: संतुलित भारतीय थाली क्या है? 5 भोजन-समूह से थाली कैसे सजाएँ #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
 ```
 
 ---
