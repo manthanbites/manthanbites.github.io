@@ -6,7 +6,7 @@ Ye jaanch sirf yaad dilati hai. Ye nahi bata sakti ki sandarbh daave ko sach me 
 
 | Article | Lekhak | Policy link | Sandarbh (bharose layak) | Disclaimer | Doctor salah | Bade daave |
 |---|---|---|---|---|---|---|
-| bachchon-ko-khana-khilate-samay-mobile-dene-ke-nuksan | ✅ | ✅ | ✅ 2 | ✅ | ✅ | ✅ |
+| bachchon-ko-khana-khilate-samay-mobile-dene-ke-nuksan | ✅ | ✅ | ✅ 3 | ✅ | ✅ | ✅ |
 | balanced-thali-kaise-banaye | ✅ | ✅ | ✅ 5 | ✅ | ✅ | ✅ |
 | bar-bar-meetha-khane-ka-man-kyon-karta-hai | ✅ | ✅ | ✅ 3 | ✅ | ✅ | ✅ |
 | bina-stress-ke-weight-balance | ✅ | ✅ | ✅ 4 | ✅ | ✅ | ✅ |
