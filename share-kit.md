@@ -636,7 +636,7 @@ Caption: संतुलित भारतीय थाली क्या ह�
 
 ---
 
-## खाना खाते समय मोबाइल देखना चाहिए या नहीं? क्या होता है
+## खाना खाते समय मोबाइल देखने से क्या होता है?
 
 Link: https://manthanbites.github.io/khana-khate-samay-mobile-dekhne-se-kya-hota-hai.html
 Category: सेहत | Date: 2026-12-11
@@ -644,7 +644,7 @@ Category: सेहत | Date: 2026-12-11
 ### 1) WhatsApp Channel message
 
 ```
-📖 नया लेख: खाना खाते समय मोबाइल देखना चाहिए या नहीं? क्या होता है
+📖 नया लेख: खाना खाते समय मोबाइल देखने से क्या होता है?
 
 खाना खाते समय मोबाइल देखना चाहिए या नहीं? जानें इससे क्या होता है, शोध क्या कहता है और बिना मोबाइल खाने के 6 आसान तरीके।
 
@@ -662,7 +662,7 @@ https://whatsapp.com/channel/0029Vb9auDaGehEKg9tXzT3p
 ### 2) Pinterest
 
 ```
-Title: खाना खाते समय मोबाइल देखना चाहिए या नहीं? क्या होता है
+Title: खाना खाते समय मोबाइल देखने से क्या होता है?
 Description: खाना खाते समय मोबाइल देखना चाहिए या नहीं? जानें इससे क्या होता है, शोध क्या कहता है और बिना मोबाइल खाने के 6 आसान तरीके। #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
 Link: https://manthanbites.github.io/khana-khate-samay-mobile-dekhne-se-kya-hota-hai.html
 ```
@@ -670,13 +670,13 @@ Link: https://manthanbites.github.io/khana-khate-samay-mobile-dekhne-se-kya-hota
 ### 3) YouTube Short / Reel ka hook aur points
 
 ```
-Hook (pehli line): खाना खाते समय मोबाइल देखना चाहिए या नहीं? क्या होता है
+Hook (pehli line): खाना खाते समय मोबाइल देखने से क्या होता है?
 Points:
 1. 1. शोध क्या कहता है?
 2. 2. मोबाइल देखकर खाने से असल में क्या होता है?
 3. 3. इस शोध की सीमाएँ
 Aakhri line: पूरा लेख पढ़ने के लिए link description में है।
-Caption: खाना खाते समय मोबाइल देखना चाहिए या नहीं? क्या होता है #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+Caption: खाना खाते समय मोबाइल देखने से क्या होता है? #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
 ```
 
 ---
