@@ -2,10 +2,12 @@
 
 Aakhri jaanch: 2026-12-24 | Pages: 47 | Articles: 29
 
-## Sudhaar layak (1 pages)
+## Sudhaar layak (2 pages)
 
-- **santulit-bharatiya-thali-kaise-banayein.html**
-  - title lamba (74)
+- **khana-khate-samay-mobile-dekhne-se-kya-hota-hai.html**
+  - title lamba (73)
+- **mithe-ki-craving-kyun-hoti-hai.html**
+  - title lamba (72)
 
 ## Toote hue internal links
 
