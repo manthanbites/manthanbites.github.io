@@ -257,7 +257,7 @@ try {
         a = a.slice(0, g2.start) + '\n<!-- mb-auto-start -->\n' + missing.map(listCard).join('\n') + '\n<!-- mb-auto-end -->' + a.slice(g2.start);
       }
     }
-    // Card ke liye chhoti WebP photo (assets/img/thumbs), aur pehli 2 photo turant load
+    // Card ke liye chhoti WebP photo (assets/img/thumbs), aur pehli 1 photo turant load
     let n = 0;
     a = a.replace(/<img\b[^>]*class="article-photo"[^>]*>/g, (tag) => {
       tag = tag.replace(/src="assets\/img\/(?!thumbs\/)(?:[^"]*\/)?([^"\/?]+)\.(?:jpe?g|png|webp)(?:\?[^"]*)?"/, (all, name) => {
@@ -266,7 +266,7 @@ try {
         return t ? `src="${t}"` : all;
       });
       return tag.replace(/ loading="(?:lazy|eager)"| fetchpriority="high"/g, '')
-        .replace('<img', n++ < 2 ? '<img loading="eager" fetchpriority="high"' : '<img loading="lazy"');
+        .replace('<img', n++ < 1 ? '<img loading="eager" fetchpriority="high"' : '<img loading="lazy"');
     });
     a = a.replace(/(<strong>)\d+(<\/strong> उपयोगी लेख)/, `$1${posts.length}$2`);
     save('articles.html', counts(a), list);
