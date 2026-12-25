@@ -194,7 +194,7 @@ try {
     return m ? `${+m[3]} ${MONTHS[+m[2] - 1]} ${m[1]}` : '';
   };
   const img = (p) => p.image
-    ? `<img class="article-photo" src="${esc(p.image)}" alt="${esc(p.title)}" width="1200" height="675" loading="lazy" decoding="async">`
+    ? `<img class="article-photo" src="${esc(p.image.replace(/^assets\/img\/articles\/(.+)\.jpg$/, 'assets/img/$1.webp'))}" alt="${esc(p.title)}" width="1200" height="675" loading="lazy" decoding="async">`
     : '';
   const body = (p, meta) => `<div class="article-body"><p class="article-meta">${meta}</p>` +
     `<h3><a href="${esc(p.url)}">${esc(p.title)}</a></h3><p>${esc(p.description)}</p>` +
