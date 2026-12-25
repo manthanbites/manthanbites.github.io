@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-24",
-  "count": 29,
+  "updated": "2026-12-25",
+  "count": 30,
   "posts": [
+    {
+      "url": "makar-sankranti-til-gud-kitna-khayein.html",
+      "title": "मकर संक्रांति पर तिल-गुड़ कितना खाएँ? फ़ायदे और सही मात्रा",
+      "description": "मकर संक्रांति पर तिल-गुड़ का मज़ा लें, पर कितना? जानें तिल के पोषण, गुड़ और चीनी का सच, सही मात्रा और त्योहार की संतुलित थाली।",
+      "image": "assets/img/articles/til-gud-sankranti.jpg",
+      "date": "2026-12-25",
+      "category": "संतुलित पोषण",
+      "minutes": 4
+    },
     {
       "url": "weight-loss-app-kya-asar-tikta-hai.html",
       "title": "Weight Loss App: क्या असर टिकता है?",

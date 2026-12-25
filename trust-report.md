@@ -1,6 +1,6 @@
 # Health Trust Report (apne aap banti hai)
 
-Aakhri jaanch: 2026-12-25 | Articles: 29
+Aakhri jaanch: 2026-12-25 | Articles: 30
 
 Ye jaanch sirf yaad dilati hai. Ye nahi bata sakti ki sandarbh daave ko sach me support karte hain ya nahi, wo aap dekhein.
 
@@ -20,6 +20,7 @@ Ye jaanch sirf yaad dilati hai. Ye nahi bata sakti ki sandarbh daave ko sach me 
 | khana-khate-samay-tv-dekhna-theek-hai-ya-nahi | ✅ | ✅ | ✅ 2 | ✅ | ✅ | ✅ |
 | khane-ke-baad-bloating-kyun-hoti-hai | ✅ | ✅ | ✅ 4 | ✅ | ✅ | ✅ |
 | khane-ke-baad-sair-kitni-der-aur-kab | ✅ | ✅ | ✅ 3 | ✅ | ✅ | ✅ |
+| makar-sankranti-til-gud-kitna-khayein | ✅ | ✅ | ⚠️ 1 | ✅ | ✅ | ✅ |
 | meal-timing-gut-health-body-clock | ✅ | ✅ | ✅ 4 | ✅ | ✅ | ✅ |
 | mindful-eating-kya-hai-dhyan-se-khane-ke-7-tarike | ✅ | ✅ | ✅ 3 | ✅ | ✅ | ✅ |
 | mithe-ki-craving-kyun-hoti-hai | ✅ | ✅ | ✅ 2 | ✅ | ✅ | ✅ |
@@ -37,6 +38,9 @@ Ye jaanch sirf yaad dilati hai. Ye nahi bata sakti ki sandarbh daave ko sach me 
 | weight-loss-app-kya-asar-tikta-hai | ✅ | ✅ | ✅ 2 | ✅ | ✅ | ⚠️ 2 |
 
 ## Kya dekhna hai
+
+### makar-sankranti-til-gud-kitna-khayein.html
+- sirf 1 bharose layak sandarbh link (kam se kam 2 chahiye)
 
 ### mobile-dekhte-hue-khane-se-pachan-gas-bloating.html
 - gair-suchi wale sandarbh (aap khud dekh lein): my.clevelandclinic.org

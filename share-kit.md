@@ -2,7 +2,52 @@
 
 Har article ke liye ready WhatsApp message, Pinterest text aur Short ka hook. Bas copy-paste karein.
 
-Aakhri update: 2026-12-25 | Articles: 29
+Aakhri update: 2026-12-25 | Articles: 30
+
+---
+
+## मकर संक्रांति पर तिल-गुड़ कितना खाएँ? फ़ायदे और सही मात्रा
+
+Link: https://manthanbites.github.io/makar-sankranti-til-gud-kitna-khayein.html
+Category: संतुलित पोषण | Date: 2026-12-25
+
+### 1) WhatsApp Channel message
+
+```
+📖 नया लेख: मकर संक्रांति पर तिल-गुड़ कितना खाएँ? फ़ायदे और सही मात्रा
+
+मकर संक्रांति पर तिल-गुड़ का मज़ा लें, पर कितना? जानें तिल के पोषण, गुड़ और चीनी का सच, सही मात्रा और त्योहार की संतुलित थाली।
+
+इसमें पढ़ें:
+• 1. तिल में क्या मिलता है?
+• 2. गुड़ या चीनी: क्या गुड़ "हेल्दी" है?
+• 3. तिल-गुड़ कितना खाएँ?
+
+👉 पूरा लेख पढ़ें: https://manthanbites.github.io/makar-sankranti-til-gud-kitna-khayein.html
+
+🔔 ऐसे और लेख पाने के लिए हमारा चैनल फ़ॉलो करें:
+https://whatsapp.com/channel/0029Vb9auDaGehEKg9tXzT3p
+```
+
+### 2) Pinterest
+
+```
+Title: मकर संक्रांति पर तिल-गुड़ कितना खाएँ? फ़ायदे और सही मात्रा
+Description: मकर संक्रांति पर तिल-गुड़ का मज़ा लें, पर कितना? जानें तिल के पोषण, गुड़ और चीनी का सच, सही मात्रा और त्योहार की संतुलित थाली। #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+Link: https://manthanbites.github.io/makar-sankranti-til-gud-kitna-khayein.html
+```
+
+### 3) YouTube Short / Reel ka hook aur points
+
+```
+Hook (pehli line): मकर संक्रांति पर तिल-गुड़ कितना खाएँ? फ़ायदे और सही मात्रा
+Points:
+1. 1. तिल में क्या मिलता है?
+2. 2. गुड़ या चीनी: क्या गुड़ "हेल्दी" है?
+3. 3. तिल-गुड़ कितना खाएँ?
+Aakhri line: पूरा लेख पढ़ने के लिए link description में है।
+Caption: मकर संक्रांति पर तिल-गुड़ कितना खाएँ? फ़ायदे और सही मात्रा #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+```
 
 ---
 
