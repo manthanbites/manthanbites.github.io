@@ -134,3 +134,12 @@ body.mb-home a:focus-visible,body.mb-home button:focus-visible,body.mb-home summ
   html{scroll-behavior:auto}
   body.mb-home *,body.mb-home *:before,body.mb-home *:after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important;scroll-behavior:auto!important}
 }
+
+/* === Audit fixes (Dec 2026) === */
+body.mb-home .hero h1{letter-spacing:0}
+body.mb-home .brand small{font-size:.68rem;letter-spacing:.08em;opacity:.85}
+body.mb-home :is(.mb-hero-sub a,.mb-ci-more,.text-link,.read-link,.mb-reader-progress a,.t-author a){display:inline-flex;align-items:center;min-height:44px}
+@media(max-width:700px){
+  body.mb-home #mb-latest-grid .article-card:nth-child(n+5){display:none}
+  body.mb-home :is(.mb-search-fab,.mb-theme-toggle){width:40px;min-width:40px;height:40px;padding:0;left:6px;opacity:.85}
+}
