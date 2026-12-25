@@ -143,3 +143,8 @@ body.mb-home :is(.mb-hero-sub a,.mb-ci-more,.text-link,.read-link,.mb-reader-pro
   body.mb-home #mb-latest-grid .article-card:nth-child(n+5){display:none}
   body.mb-home :is(.mb-search-fab,.mb-theme-toggle){width:40px;min-width:40px;height:40px;padding:0;left:6px;opacity:.85}
 }
+
+/* === Contrast fix (light mode) === */
+html:not([data-theme="dark"]) body.mb-home .article-meta :is(time,small){color:#5f6d63!important}
+html:not([data-theme="dark"]) body.mb-home .mb-reader-stat small{color:#57655c!important}
+html:not([data-theme="dark"]) body.mb-home .mb-trust .t-head>small{color:#8a5526!important}
