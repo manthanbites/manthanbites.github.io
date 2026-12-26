@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-25",
-  "count": 30,
+  "updated": "2026-12-26",
+  "count": 31,
   "posts": [
+    {
+      "url": "new-year-healthy-habits.html",
+      "title": "New Year पर Crash Diet नहीं, ये 7 छोटी आदतें अपनाएँ",
+      "description": "नए साल पर सख़्त डाइट के बजाय 7 छोटी और टिकने वाली आदतें अपनाएँ। जानें हर हफ़्ते एक आदत जोड़ने का आसान तरीका।",
+      "image": "assets/img/articles/new-year-healthy-habits.jpg",
+      "date": "2026-12-26",
+      "category": "रोज़ की आदत",
+      "minutes": 3
+    },
     {
       "url": "makar-sankranti-til-gud-kitna-khayein.html",
       "title": "मकर संक्रांति पर तिल-गुड़ कितना खाएँ? फ़ायदे और सही मात्रा",

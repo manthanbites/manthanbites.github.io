@@ -2,7 +2,52 @@
 
 Har article ke liye ready WhatsApp message, Pinterest text aur Short ka hook. Bas copy-paste karein.
 
-Aakhri update: 2026-12-26 | Articles: 30
+Aakhri update: 2026-12-26 | Articles: 31
+
+---
+
+## New Year पर Crash Diet नहीं, ये 7 छोटी आदतें अपनाएँ
+
+Link: https://manthanbites.github.io/new-year-healthy-habits.html
+Category: रोज़ की आदत | Date: 2026-12-26
+
+### 1) WhatsApp Channel message
+
+```
+📖 नया लेख: New Year पर Crash Diet नहीं, ये 7 छोटी आदतें अपनाएँ
+
+नए साल पर सख़्त डाइट के बजाय 7 छोटी और टिकने वाली आदतें अपनाएँ। जानें हर हफ़्ते एक आदत जोड़ने का आसान तरीका।
+
+इसमें पढ़ें:
+• 1. संकल्प क्यों टूट जाते हैं?
+• 2. 7 छोटी आदतें
+• 3. शुरू कैसे करें?
+
+👉 पूरा लेख पढ़ें: https://manthanbites.github.io/new-year-healthy-habits.html
+
+🔔 ऐसे और लेख पाने के लिए हमारा चैनल फ़ॉलो करें:
+https://whatsapp.com/channel/0029Vb9auDaGehEKg9tXzT3p
+```
+
+### 2) Pinterest
+
+```
+Title: New Year पर Crash Diet नहीं, ये 7 छोटी आदतें अपनाएँ
+Description: नए साल पर सख़्त डाइट के बजाय 7 छोटी और टिकने वाली आदतें अपनाएँ। जानें हर हफ़्ते एक आदत जोड़ने का आसान तरीका। #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+Link: https://manthanbites.github.io/new-year-healthy-habits.html
+```
+
+### 3) YouTube Short / Reel ka hook aur points
+
+```
+Hook (pehli line): New Year पर Crash Diet नहीं, ये 7 छोटी आदतें अपनाएँ
+Points:
+1. 1. संकल्प क्यों टूट जाते हैं?
+2. 2. 7 छोटी आदतें
+3. 3. शुरू कैसे करें?
+Aakhri line: पूरा लेख पढ़ने के लिए link description में है।
+Caption: New Year पर Crash Diet नहीं, ये 7 छोटी आदतें अपनाएँ #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+```
 
 ---
 
