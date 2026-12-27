@@ -2,7 +2,52 @@
 
 Har article ke liye ready WhatsApp message, Pinterest text aur Short ka hook. Bas copy-paste karein.
 
-Aakhri update: 2026-12-27 | Articles: 33
+Aakhri update: 2026-12-27 | Articles: 34
+
+---
+
+## New Year Party में क्या खाएँ? बिना सख़्त Diet के आसान तरीके
+
+Link: https://manthanbites.github.io/new-year-party-mein-kya-khayein.html
+Category: सेहत | Date: 2026-12-27
+
+### 1) WhatsApp Channel message
+
+```
+📖 नया लेख: New Year Party में क्या खाएँ? बिना सख़्त Diet के आसान तरीके
+
+नए साल की पार्टी का मज़ा लें, बिना सख़्त डाइट के। थाली, Snacks, पेय और घर के खाने की सुरक्षा के आसान तरीके जानें।
+
+इसमें पढ़ें:
+• 1. पार्टी से पहले
+• 2. पार्टी के समय
+• 3. घर पर पार्टी हो तो
+
+👉 पूरा लेख पढ़ें: https://manthanbites.github.io/new-year-party-mein-kya-khayein.html
+
+🔔 ऐसे और लेख पाने के लिए हमारा चैनल फ़ॉलो करें:
+https://whatsapp.com/channel/0029Vb9auDaGehEKg9tXzT3p
+```
+
+### 2) Pinterest
+
+```
+Title: New Year Party में क्या खाएँ? बिना सख़्त Diet के आसान तरीके
+Description: नए साल की पार्टी का मज़ा लें, बिना सख़्त डाइट के। थाली, Snacks, पेय और घर के खाने की सुरक्षा के आसान तरीके जानें। #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+Link: https://manthanbites.github.io/new-year-party-mein-kya-khayein.html
+```
+
+### 3) YouTube Short / Reel ka hook aur points
+
+```
+Hook (pehli line): New Year Party में क्या खाएँ? बिना सख़्त Diet के आसान तरीके
+Points:
+1. 1. पार्टी से पहले
+2. 2. पार्टी के समय
+3. 3. घर पर पार्टी हो तो
+Aakhri line: पूरा लेख पढ़ने के लिए link description में है।
+Caption: New Year Party में क्या खाएँ? बिना सख़्त Diet के आसान तरीके #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+```
 
 ---
 

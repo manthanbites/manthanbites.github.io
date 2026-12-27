@@ -1,7 +1,16 @@
 {
   "updated": "2026-12-27",
-  "count": 33,
+  "count": 34,
   "posts": [
+    {
+      "url": "new-year-party-mein-kya-khayein.html",
+      "title": "New Year Party में क्या खाएँ? बिना सख़्त Diet के आसान तरीके",
+      "description": "नए साल की पार्टी का मज़ा लें, बिना सख़्त डाइट के। थाली, Snacks, पेय और घर के खाने की सुरक्षा के आसान तरीके जानें।",
+      "image": "assets/img/articles/new-year-party-food.jpg",
+      "date": "2026-12-27",
+      "category": "सेहत",
+      "minutes": 3
+    },
     {
       "url": "sardiyon-mein-pani-kaise-yaad-rakhein.html",
       "title": "सर्दियों में पानी कम पीते हैं? ऐसे याद रखें",
