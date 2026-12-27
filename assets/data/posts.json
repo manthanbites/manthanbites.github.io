@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-26",
-  "count": 31,
+  "updated": "2026-12-27",
+  "count": 32,
   "posts": [
+    {
+      "url": "sardiyon-mein-vajan-kyon-badhta-hai.html",
+      "title": "सर्दियों में वज़न क्यों बढ़ता है? कारण और आसान उपाय",
+      "description": "सर्दियों में वज़न बढ़ने के आम कारण, Research क्या कहती है, और भूख, थाली, सैर और नींद से जुड़ी आसान आदतें जानें।",
+      "image": "assets/img/articles/sardiyon-mein-vajan.jpg",
+      "date": "2026-12-27",
+      "category": "वज़न संतुलन",
+      "minutes": 3
+    },
     {
       "url": "new-year-healthy-habits.html",
       "title": "New Year पर Crash Diet नहीं, ये 7 छोटी आदतें अपनाएँ",
