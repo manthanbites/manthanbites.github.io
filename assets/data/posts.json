@@ -1,7 +1,16 @@
 {
   "updated": "2026-12-27",
-  "count": 32,
+  "count": 33,
   "posts": [
+    {
+      "url": "sardiyon-mein-pani-kaise-yaad-rakhein.html",
+      "title": "सर्दियों में पानी कम पीते हैं? ऐसे याद रखें",
+      "description": "सर्दी में प्यास कम क्यों लगती है, दिन में कितना पानी पिएँ और पानी याद रखने के आसान तरीके जानें।",
+      "image": "assets/img/articles/sardiyon-mein-pani.jpg",
+      "date": "2026-12-27",
+      "category": "पानी की आदत",
+      "minutes": 3
+    },
     {
       "url": "sardiyon-mein-vajan-kyon-badhta-hai.html",
       "title": "सर्दियों में वज़न क्यों बढ़ता है? कारण और आसान उपाय",

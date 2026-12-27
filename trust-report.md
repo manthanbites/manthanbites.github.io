@@ -1,6 +1,6 @@
 # Health Trust Report (apne aap banti hai)
 
-Aakhri jaanch: 2026-12-27 | Articles: 32
+Aakhri jaanch: 2026-12-27 | Articles: 33
 
 Ye jaanch sirf yaad dilati hai. Ye nahi bata sakti ki sandarbh daave ko sach me support karte hain ya nahi, wo aap dekhein.
 
@@ -34,6 +34,7 @@ Ye jaanch sirf yaad dilati hai. Ye nahi bata sakti ki sandarbh daave ko sach me 
 | phal-khane-ka-sahi-samay | ✅ | ✅ | ✅ 5 | ✅ | ✅ | ✅ |
 | raat-ko-late-khana-sahi-ya-galat | ✅ | ✅ | ✅ 4 | ✅ | ✅ | ✅ |
 | santulit-bharatiya-thali-kaise-banayein | ✅ | ✅ | ✅ 2 | ✅ | ✅ | ✅ |
+| sardiyon-mein-pani-kaise-yaad-rakhein | ✅ | ⚠️ | ⚠️ 1 | ✅ | ✅ | ✅ |
 | sardiyon-mein-vajan-kyon-badhta-hai | ✅ | ⚠️ | ✅ 2 | ✅ | ✅ | ✅ |
 | time-restricted-eating-research-kya-kehti-hai | ✅ | ✅ | ✅ 2 | ✅ | ✅ | ✅ |
 | vegetarian-protein-kaise-badhaye | ✅ | ✅ | ✅ 4 | ✅ | ✅ | ✅ |
@@ -50,6 +51,10 @@ Ye jaanch sirf yaad dilati hai. Ye nahi bata sakti ki sandarbh daave ko sach me 
 
 ### new-year-healthy-habits.html
 - sirf 0 bharose layak sandarbh link (kam se kam 2 chahiye)
+
+### sardiyon-mein-pani-kaise-yaad-rakhein.html
+- editorial-policy.html ka link nahi hai
+- sirf 1 bharose layak sandarbh link (kam se kam 2 chahiye)
 
 ### sardiyon-mein-vajan-kyon-badhta-hai.html
 - editorial-policy.html ka link nahi hai
