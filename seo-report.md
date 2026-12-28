@@ -2,14 +2,10 @@
 
 Aakhri jaanch: 2026-12-28 | Pages: 52 | Articles: 34
 
-## Sudhaar layak (3 pages)
+## Sudhaar layak (1 pages)
 
-- **new-year-healthy-habits.html**
-  - lekh chhota (614 shabd)
 - **new-year-party-mein-kya-khayein.html**
-  - lekh chhota (519 shabd)
-- **sardiyon-mein-pani-kaise-yaad-rakhein.html**
-  - lekh chhota (676 shabd)
+  - lekh chhota (589 shabd)
 
 ## Toote hue internal links
 

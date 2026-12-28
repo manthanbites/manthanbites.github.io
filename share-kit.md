@@ -66,7 +66,7 @@ Category: पानी की आदत | Date: 2026-12-27
 इसमें पढ़ें:
 • 1. सर्दी में प्यास कम क्यों लगती है?
 • 2. पानी याद रखने के 5 तरीके
-• संबंधित लेख
+• 3. एक दिन में पानी कैसे बाँटें?
 
 👉 पूरा लेख पढ़ें: https://manthanbites.github.io/sardiyon-mein-pani-kaise-yaad-rakhein.html
 
@@ -89,7 +89,7 @@ Hook (pehli line): सर्दियों में पानी कम पी
 Points:
 1. 1. सर्दी में प्यास कम क्यों लगती है?
 2. 2. पानी याद रखने के 5 तरीके
-3. संबंधित लेख
+3. 3. एक दिन में पानी कैसे बाँटें?
 Aakhri line: पूरा लेख पढ़ने के लिए link description में है।
 Caption: सर्दियों में पानी कम पीते हैं? ऐसे याद रखें #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
 ```
