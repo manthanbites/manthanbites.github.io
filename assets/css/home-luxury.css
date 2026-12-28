@@ -45,16 +45,22 @@ body.mb-home .hero-stats span{color:#d1ded5}
 
 /* Section rhythm and headings */
 body.mb-home .section{padding-top:clamp(66px,7.5vw,100px);padding-bottom:clamp(66px,7.5vw,100px)}
-/* Desktop Hindi heading clipping fix */
+/* Desktop Hindi matra protection */
 @media (min-width: 769px) {
     body.mb-home .hero h1 {
-        line-height: 1.5 !important;
+        line-height: 1.65 !important;
+        letter-spacing: 0 !important;
         height: auto !important;
-        min-height: 0 !important;
+        min-height: max-content !important;
         max-height: none !important;
         overflow: visible !important;
-        padding-top: 12px !important;
-        padding-bottom: 16px !important;
-        box-sizing: content-box !important;
+        padding: 0.18em 0 0.30em !important;
+        box-sizing: border-box !important;
+        transform: none !important;
+    }
+
+    body.mb-home .hero-grid,
+    body.mb-home .hero-grid > * {
+        min-height: 0;
     }
 }
