@@ -1,6 +1,6 @@
 # SEO Report (apne aap banti hai)
 
-Aakhri jaanch: 2026-12-27 | Pages: 52 | Articles: 34
+Aakhri jaanch: 2026-12-28 | Pages: 52 | Articles: 34
 
 ## Sudhaar layak (4 pages)
 
@@ -18,3 +18,9 @@ Aakhri jaanch: 2026-12-27 | Pages: 52 | Articles: 34
 ## Toote hue internal links
 
 Koi nahi.
+
+## Toote hue bahar ke links (404)
+
+- phal-khane-ka-sahi-samay.html -> https://www.nin.res.in/dietaryguidelines/pdfjs/DGI07052024P.pdf (404)
+- chai-ke-saath-kya-dhyan-rakhein.html -> https://www.nin.res.in/dietaryguidelines/pdfjs/locale/DGI07052024P.pdf (404)
+- vegetarian-protein-kaise-badhaye.html -> https://www.nin.res.in/dietaryguidelines/pdfjs/locale/DGI24thJune2024fin.pdf (404)
