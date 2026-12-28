@@ -593,6 +593,7 @@
   <p class="mbx-updated" style="margin:6px 0 16px;font-size:14px;opacity:.85">अपडेट: <time datetime="2026-12-27">27 दिसंबर 2026</time></p>
 <div class="article-meta"><span>लेखक: <a href="author.html">Rajni Pant</a></span><span>•</span><span>5 मिनट का लेख</span><span>•</span><span>प्रकाशित: <time datetime="2026-12-27">27 दिसंबर 2026</time></span></div>
 <div class="trust-strip"><span>🔬 2 Research Studies</span><span>📖 आसान भाषा</span><span>⚕️ सामान्य जानकारी, Medical Advice नहीं</span></div>
+<div class="quick-jump"><strong>⏱️ जल्दी में हैं? सीधे यहाँ जाएँ:</strong><a href="#self-check">🔍 अपनी आदतें जाँचें</a><a href="#practical-habits">🥗 आसान आदतें</a><a href="#mindful-challenge">✅ 7-Day Challenge</a></div>
 <figure class="hero-image"><img src="assets/img/articles/sardiyon-mein-vajan.jpg" alt="सर्दियों की संतुलित भारतीय थाली" width="1200" height="675" fetchpriority="high" decoding="async" onerror="this.closest('figure').style.display='none'"><figcaption>सांकेतिक तस्वीर: AI से बनाई गई</figcaption></figure>
 <div class="box tldr"><h3>सीधी बात</h3><p>सर्दियों में कम गतिविधि, त्योहार का खाना और बदली दिनचर्या से कुछ लोगों का वज़न थोड़ा बढ़ सकता है। सख़्त डाइट के बजाय छोटी आदतें अपनाएँ।</p></div>
 <div class="toc"><div class="toc-heading"><h2>इस लेख में</h2><button class="toc-toggle" type="button" id="toc-toggle" aria-expanded="true" aria-controls="toc-list">छिपाएँ</button></div><ol id="toc-list"><li><a href="#research">Research क्या कहती है?</a></li><li><a href="#reasons">5 आम कारण</a></li><li><a href="#practical-habits">आसान आदतें</a></li><li><a href="#myth-fact">Myth vs Fact</a></li><li><a href="#self-check">अपनी जाँच</a></li><li><a href="#mindful-challenge">7-Day Challenge</a></li><li><a href="#faq">सवाल-जवाब</a></li></ol></div>
@@ -1091,19 +1092,6 @@ article .quick-jump a:hover{background:#eaf3ed}
 
 <script>
 document.addEventListener("DOMContentLoaded", function () {
-
-  /* 1. QUICK JUMP BOX (hero image ke upar) */
-  var hero = document.querySelector(".hero-image");
-  if (hero && !document.querySelector(".quick-jump")) {
-    var qj = document.createElement("div");
-    qj.className = "quick-jump";
-    qj.innerHTML =
-      '<strong>⏱️ जल्दी में हैं? सीधे यहाँ जाएँ:</strong>' +
-      '<a href="#self-check">🔍 अपनी आदतें जाँचें</a>' +
-      '<a href="#practical-habits">🥗 आसान आदतें</a>' +
-      '<a href="#mindful-challenge">✅ 7-Day Challenge</a>';
-    hero.parentNode.insertBefore(qj, hero);
-  }
 
   /* 2. REPEAT CTA CARD HATANA */
   document.querySelectorAll(".cta-card").forEach(function (card) {

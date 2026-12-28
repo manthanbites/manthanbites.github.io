@@ -647,7 +647,8 @@
         <span>⚕️ सामान्य जानकारी, Medical Advice नहीं</span>
       </div>
 
-      <figure class="hero-image">
+      <div class="quick-jump"><strong>⏱️ जल्दी में हैं? सीधे यहाँ जाएँ:</strong><a href="#self-check">🔍 अपनी आदतें जाँचें</a><a href="#practical-habits">🥗 आसान आदतें</a><a href="#mindful-challenge">✅ 7-Day Challenge</a></div>
+<figure class="hero-image">
         <img src="assets/img/articles/dheere-hero.jpg"
           alt="परिवार के साथ घर पर शांति से भोजन करते हुए तीन पीढ़ियाँ"
           fetchpriority="high" decoding="async" width="1200" height="675">
@@ -1756,19 +1757,6 @@ article .quick-jump a:hover{background:#eaf3ed}
 
 <script>
 document.addEventListener("DOMContentLoaded", function () {
-
-  /* 1. QUICK JUMP BOX (hero image ke upar) */
-  var hero = document.querySelector(".hero-image");
-  if (hero && !document.querySelector(".quick-jump")) {
-    var qj = document.createElement("div");
-    qj.className = "quick-jump";
-    qj.innerHTML =
-      '<strong>⏱️ जल्दी में हैं? सीधे यहाँ जाएँ:</strong>' +
-      '<a href="#self-check">🔍 अपनी Eating Pace जाँचें</a>' +
-      '<a href="#practical-habits">🥗 5 आसान आदतें</a>' +
-      '<a href="#mindful-challenge">✅ 7-Day Challenge</a>';
-    hero.parentNode.insertBefore(qj, hero);
-  }
 
   /* 2. REPEAT CTA CARD HATANA */
   document.querySelectorAll(".cta-card").forEach(function (card) {

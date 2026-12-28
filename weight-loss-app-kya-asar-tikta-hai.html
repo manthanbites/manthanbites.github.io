@@ -490,6 +490,7 @@
   <p class="mbx-updated" style="margin:6px 0 16px;font-size:14px;opacity:.85">अपडेट: <time datetime="2026-12-21">21 दिसंबर 2026</time></p>
 <div class="article-meta"><span>लेखक: <a href="author.html">Rajni Pant</a></span><span>•</span><span>4 मिनट का लेख</span><span>•</span><span>प्रकाशित: <time datetime="2026-12-21">21 दिसंबर 2026</time></span></div>
 <div class="trust-strip"><span>🔬 BMC Medicine Research</span><span>📖 आसान भाषा</span><span>⚕️ सामान्य जानकारी, Medical Advice नहीं</span></div>
+<div class="quick-jump"><strong>⏱️ जल्दी में हैं? सीधे यहाँ जाएँ:</strong><a href="#mindful-challenge">✅ 7-Day Challenge</a></div>
 <figure class="hero-image"><img src="assets/img/articles/app-hero.jpg" alt="भोजन की थाली के साथ बैठी महिला फ़ोन पर Health App देखती हुई" fetchpriority="high" decoding="async" width="1200" height="675"><figcaption>AI से बनाई गई सांकेतिक तस्वीर।</figcaption></figure>
 <p class="hero-intro">क्या आपने भी जोश में कोई Weight Loss App डाउनलोड किया है और सोचा है कि इससे घटा वज़न टिकेगा या नहीं?</p>
 <p>इस लेख में हम 18 महीने की एक स्टडी के नतीजे, उसकी सीमाएँ और आपके काम की बातें आसान भाषा में समझेंगे।</p>
@@ -1013,19 +1014,6 @@ article .quick-jump a:hover{background:#eaf3ed}
 
 <script>
 document.addEventListener("DOMContentLoaded", function () {
-
-  /* 1. QUICK JUMP BOX (hero image ke upar) */
-  var hero = document.querySelector(".hero-image");
-  if (hero && !document.querySelector(".quick-jump")) {
-    var qj = document.createElement("div");
-    qj.className = "quick-jump";
-    qj.innerHTML =
-      '<strong>⏱️ जल्दी में हैं? सीधे यहाँ जाएँ:</strong>' +
-      '<a href="#results">📊 नतीजे</a>' +
-      '<a href="#habits">🥗 काम की बातें</a>' +
-      '<a href="#mindful-challenge">✅ 7-Day Challenge</a>';
-    hero.parentNode.insertBefore(qj, hero);
-  }
 
   /* 2. REPEAT CTA CARD HATANA */
   document.querySelectorAll(".cta-card").forEach(function (card) {
