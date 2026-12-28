@@ -9,7 +9,7 @@ Aakhri jaanch: 2026-12-28 | Pages: 52 | Articles: 34
 - **new-year-party-mein-kya-khayein.html**
   - lekh chhota (519 shabd)
 - **sardiyon-mein-pani-kaise-yaad-rakhein.html**
-  - lekh chhota (659 shabd)
+  - lekh chhota (676 shabd)
 
 ## Toote hue internal links
 
