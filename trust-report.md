@@ -27,8 +27,8 @@ Ye jaanch sirf yaad dilati hai. Ye nahi bata sakti ki sandarbh daave ko sach me 
 | mobile-dekhte-hue-khane-se-motapa-badhta-hai-kya | ✅ | ✅ | ✅ 2 | ✅ | ✅ | ✅ |
 | mobile-dekhte-hue-khane-se-pachan-gas-bloating | ✅ | ✅ | ✅ 2 | ✅ | ✅ | ⚠️ 1 |
 | nashta-chhodna-sahi-ya-galat | ✅ | ✅ | ✅ 2 | ✅ | ✅ | ✅ |
-| new-year-healthy-habits | ✅ | ✅ | ⚠️ 0 | ✅ | ✅ | ✅ |
-| new-year-party-mein-kya-khayein | ✅ | ⚠️ | ⚠️ 0 | ✅ | ✅ | ✅ |
+| new-year-healthy-habits | ✅ | ✅ | ✅ 2 | ✅ | ✅ | ✅ |
+| new-year-party-mein-kya-khayein | ✅ | ⚠️ | ✅ 2 | ✅ | ✅ | ✅ |
 | office-tiffin-mein-kya-rakhein | ✅ | ✅ | ✅ 2 | ✅ | ✅ | ✅ |
 | paani-peene-ka-sahi-tarika | ✅ | ✅ | ✅ 3 | ✅ | ✅ | ✅ |
 | packaged-food-label-kaise-padhein | ✅ | ✅ | ✅ 3 | ✅ | ✅ | ✅ |
@@ -50,13 +50,8 @@ Ye jaanch sirf yaad dilati hai. Ye nahi bata sakti ki sandarbh daave ko sach me 
 - gair-suchi wale sandarbh (aap khud dekh lein): my.clevelandclinic.org
 - daave ki jaanch ("ilaaj/cure" shabd): "इसलिए अगर आदतें सुधारने पर भी तकलीफ़ बनी रहे, तो अंदाज़े से इलाज न करें"
 
-### new-year-healthy-habits.html
-- sirf 0 bharose layak sandarbh link (kam se kam 2 chahiye)
-
 ### new-year-party-mein-kya-khayein.html
 - editorial-policy.html ka link nahi hai
-- "References / संदर्भ" wala heading nahi mila
-- sirf 0 bharose layak sandarbh link (kam se kam 2 chahiye)
 
 ### sardiyon-mein-pani-kaise-yaad-rakhein.html
 - editorial-policy.html ka link nahi hai
