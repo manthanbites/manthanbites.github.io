@@ -85,5 +85,34 @@
         "seo": 100
       }
     }
+  },
+  {
+    "date": "2026-12-28",
+    "pages": {
+      "https://manthanbites.github.io/": {
+        "perf": 61,
+        "a11y": 98,
+        "bp": 96,
+        "seo": 100
+      },
+      "https://manthanbites.github.io/articles.html": {
+        "perf": 74,
+        "a11y": 94,
+        "bp": 100,
+        "seo": 100
+      },
+      "https://manthanbites.github.io/new-year-party-mein-kya-khayein.html": {
+        "perf": 92,
+        "a11y": 94,
+        "bp": 100,
+        "seo": 100
+      },
+      "https://manthanbites.github.io/sardiyon-mein-pani-kaise-yaad-rakhein.html": {
+        "perf": 86,
+        "a11y": 95,
+        "bp": 100,
+        "seo": 100
+      }
+    }
   }
 ]
