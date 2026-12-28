@@ -64,3 +64,29 @@ body.mb-home .section{padding-top:clamp(66px,7.5vw,100px);padding-bottom:clamp(6
         min-height: 0;
     }
 }
+/* Final desktop fix for Hindi matras */
+@media (min-width: 981px) {
+
+    body.mb-home .hero {
+        overflow: visible !important;
+    }
+
+    body.mb-home .hero-grid {
+        overflow: visible !important;
+        align-items: start !important;
+    }
+
+    body.mb-home .hero h1 {
+        font-family: "Noto Sans Devanagari", sans-serif !important;
+        font-size: clamp(2.9rem, 5.5vw, 4.8rem) !important;
+        font-weight: 700 !important;
+        line-height: 1.65 !important;
+        letter-spacing: 0 !important;
+        height: auto !important;
+        max-height: none !important;
+        min-height: auto !important;
+        overflow: visible !important;
+        padding: 12px 0 18px !important;
+        box-sizing: border-box !important;
+    }
+}
