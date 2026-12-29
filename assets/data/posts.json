@@ -1,7 +1,16 @@
 {
-  "updated": "2026-12-27",
-  "count": 34,
+  "updated": "2026-12-29",
+  "count": 35,
   "posts": [
+    {
+      "url": "doston-ke-saath-zyada-khana.html",
+      "title": "दोस्तों के साथ खाते समय हम ज़्यादा क्यों खा लेते हैं?",
+      "description": "पार्टी या दोस्तों के साथ ज़्यादा क्यों खा लेते हैं? 42 studies की समीक्षा क्या कहती है, और बिना मज़ा खोए 5 आसान तरीके।",
+      "image": "assets/img/share/og-doston-ke-saath-zyada-khana.jpg",
+      "date": "2026-12-29",
+      "category": "Mindful Eating",
+      "minutes": 3
+    },
     {
       "url": "new-year-party-mein-kya-khayein.html",
       "title": "New Year Party में क्या खाएँ? बिना सख़्त Diet के आसान तरीके",

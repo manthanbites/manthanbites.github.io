@@ -1,6 +1,6 @@
 # Health Trust Report (apne aap banti hai)
 
-Aakhri jaanch: 2026-12-28 | Articles: 34
+Aakhri jaanch: 2026-12-29 | Articles: 35
 
 Ye jaanch sirf yaad dilati hai. Ye nahi bata sakti ki sandarbh daave ko sach me support karte hain ya nahi, wo aap dekhein.
 
@@ -13,6 +13,7 @@ Ye jaanch sirf yaad dilati hai. Ye nahi bata sakti ki sandarbh daave ko sach me 
 | chai-ke-saath-kya-dhyan-rakhein | ✅ | ✅ | ✅ 3 | ✅ | ✅ | ✅ |
 | dheere-chabakar-khane-ki-aadat | ✅ | ✅ | ✅ 3 | ✅ | ✅ | ✅ |
 | diet-and-sleep-quality | ✅ | ✅ | ✅ 3 | ✅ | ✅ | ✅ |
+| doston-ke-saath-zyada-khana | ✅ | ⚠️ | ⚠️ 1 | ✅ | ✅ | ✅ |
 | fal-khane-ka-sahi-samay | ✅ | ✅ | ✅ 3 | ✅ | ✅ | ✅ |
 | indian-diet-protein-gap | ✅ | ✅ | ✅ 4 | ✅ | ✅ | ✅ |
 | khana-khate-samay-mobile-dekhne-se-kya-hota-hai | ✅ | ✅ | ✅ 2 | ✅ | ✅ | ✅ |
@@ -42,6 +43,10 @@ Ye jaanch sirf yaad dilati hai. Ye nahi bata sakti ki sandarbh daave ko sach me 
 | weight-loss-app-kya-asar-tikta-hai | ✅ | ✅ | ✅ 2 | ✅ | ✅ | ⚠️ 2 |
 
 ## Kya dekhna hai
+
+### doston-ke-saath-zyada-khana.html
+- editorial-policy.html ka link nahi hai
+- sirf 1 bharose layak sandarbh link (kam se kam 2 chahiye)
 
 ### makar-sankranti-til-gud-kitna-khayein.html
 - sirf 1 bharose layak sandarbh link (kam se kam 2 chahiye)

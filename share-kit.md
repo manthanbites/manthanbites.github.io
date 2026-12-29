@@ -2,7 +2,52 @@
 
 Har article ke liye ready WhatsApp message, Pinterest text aur Short ka hook. Bas copy-paste karein.
 
-Aakhri update: 2026-12-28 | Articles: 34
+Aakhri update: 2026-12-29 | Articles: 35
+
+---
+
+## दोस्तों के साथ खाते समय हम ज़्यादा क्यों खा लेते हैं?
+
+Link: https://manthanbites.github.io/doston-ke-saath-zyada-khana.html
+Category: Mindful Eating | Date: 2026-12-29
+
+### 1) WhatsApp Channel message
+
+```
+📖 नया लेख: दोस्तों के साथ खाते समय हम ज़्यादा क्यों खा लेते हैं?
+
+पार्टी या दोस्तों के साथ ज़्यादा क्यों खा लेते हैं? 42 studies की समीक्षा क्या कहती है, और बिना मज़ा खोए 5 आसान तरीके।
+
+इसमें पढ़ें:
+• 1. ऐसा क्यों होता है?
+• 2. Research क्या कहती है?
+• 3. मज़ा भी, संतुलन भी: 5 आसान तरीके
+
+👉 पूरा लेख पढ़ें: https://manthanbites.github.io/doston-ke-saath-zyada-khana.html
+
+🔔 ऐसे और लेख पाने के लिए हमारा चैनल फ़ॉलो करें:
+https://whatsapp.com/channel/0029Vb9auDaGehEKg9tXzT3p
+```
+
+### 2) Pinterest
+
+```
+Title: दोस्तों के साथ खाते समय हम ज़्यादा क्यों खा लेते हैं?
+Description: पार्टी या दोस्तों के साथ ज़्यादा क्यों खा लेते हैं? 42 studies की समीक्षा क्या कहती है, और बिना मज़ा खोए 5 आसान तरीके। #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+Link: https://manthanbites.github.io/doston-ke-saath-zyada-khana.html
+```
+
+### 3) YouTube Short / Reel ka hook aur points
+
+```
+Hook (pehli line): दोस्तों के साथ खाते समय हम ज़्यादा क्यों खा लेते हैं?
+Points:
+1. 1. ऐसा क्यों होता है?
+2. 2. Research क्या कहती है?
+3. 3. मज़ा भी, संतुलन भी: 5 आसान तरीके
+Aakhri line: पूरा लेख पढ़ने के लिए link description में है।
+Caption: दोस्तों के साथ खाते समय हम ज़्यादा क्यों खा लेते हैं? #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+```
 
 ---
 
