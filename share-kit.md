@@ -466,7 +466,7 @@ Category: NUTRITION • फल और पोषण | Date: 2026-12-18
 ```
 📖 नया लेख: रोज कितना फल खाना चाहिए? सेब, केला, अमरूद, पपीता, अनार और संतरे की आसान गाइड
 
-फल खाने का सही समय क्या है? सुबह, शाम, खाने से पहले या बाद में: आसान भाषा में जवाब पढ़ें।
+रोज कितना फल खाना चाहिए? ICMR-NIN के अनुसार मात्रा, 100 ग्राम का अंदाज़ा और सेब, केला, अमरूद जैसे फल चुनने की आसान गाइड।
 
 इसमें पढ़ें:
 • 1. रोज कितना फल खाना चाहिए?
@@ -483,7 +483,7 @@ https://whatsapp.com/channel/0029Vb9auDaGehEKg9tXzT3p
 
 ```
 Title: रोज कितना फल खाना चाहिए? सेब, केला, अमरूद, पपीता, अनार और संतरे की आसान गाइड
-Description: फल खाने का सही समय क्या है? सुबह, शाम, खाने से पहले या बाद में: आसान भाषा में जवाब पढ़ें। #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
+Description: रोज कितना फल खाना चाहिए? ICMR-NIN के अनुसार मात्रा, 100 ग्राम का अंदाज़ा और सेब, केला, अमरूद जैसे फल चुनने की आसान गाइड। #ManthanBites #HealthyHabits #MindfulEating #DesiDiet #HealthTips
 Link: https://manthanbites.github.io/fal-khane-ka-sahi-samay.html
 ```
 
